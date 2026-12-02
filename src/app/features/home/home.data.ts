@@ -1,46 +1,24 @@
 // Fotos enviadas pela cliente (originais em docs/cliente). O conteúdo de cada kit é o que aparece na foto.
-export const kits = [
-  {
-    nome: 'Malbec',
-    marca: 'O Boticário',
-    conteudo: 'Eau de parfum 100 ml, loção hidratante 200 ml e body spray',
-    imagem: '/images/kits/boticario-malbec.webp',
-    busca: 'Malbec',
-  },
-  {
-    nome: 'Ilía Completa',
-    marca: 'Natura',
-    conteudo: 'Desodorante colônia 50 ml e creme hidratante corporal 80 ml',
-    imagem: '/images/kits/natura-ilia-completa.webp',
-    busca: 'Ilía Completa',
-  },
+
+/** As três fotos ao lado do título, no topo. */
+export const vitrine = [
+  { nome: 'Malbec', marca: 'O Boticário', imagem: '/images/kits/boticario-malbec.webp' },
+  { nome: 'Ilía Completa', marca: 'Natura', imagem: '/images/kits/natura-ilia-completa.webp' },
   {
     nome: 'Tododia Morango e Baunilha Dourada',
     marca: 'Natura',
-    conteudo: 'Hidratante 400 ml, body splash 200 ml e 5 sabonetes',
     imagem: '/images/kits/natura-tododia-morango.webp',
-    busca: 'Tododia Morango',
   },
+] as const;
+
+/** "Para presentear": os kits em destaque, com link para a busca na loja. */
+export const destaques = [
   {
     nome: 'Clash',
     marca: 'O Boticário',
     conteudo: 'Colônia 100 ml e gel hidratante facial 50 ml',
     imagem: '/images/kits/boticario-clash.webp',
     busca: 'Clash',
-  },
-  {
-    nome: 'Cuide-se Bem Nuvem Cloud',
-    marca: 'O Boticário',
-    conteudo: 'Body splash 200 ml e loção hidratante 400 ml',
-    imagem: '/images/kits/cuide-se-bem-nuvem.webp',
-    busca: 'Nuvem',
-  },
-  {
-    nome: 'Arbo',
-    marca: 'O Boticário',
-    conteudo: 'Colônia 100 ml e body spray desodorante 100 ml',
-    imagem: '/images/kits/boticario-arbo-natal.webp',
-    busca: 'Arbo',
   },
   {
     nome: 'Biografia',
@@ -57,20 +35,30 @@ export const kits = [
     busca: 'UDV',
   },
   {
-    nome: 'Ilía',
-    marca: 'Natura',
-    conteudo: 'Desodorante colônia e body splash',
-    imagem: '/images/kits/natura-ilia.webp',
-    busca: 'Ilía',
-  },
-  {
-    nome: 'Arbo',
+    nome: 'Cuide-se Bem Nuvem Cloud',
     marca: 'O Boticário',
-    conteudo: 'Colônia e shower gel para cabelo e corpo',
-    imagem: '/images/kits/boticario-arbo.webp',
-    busca: 'Arbo',
+    conteudo: 'Body splash 200 ml e loção hidratante 400 ml',
+    imagem: '/images/kits/cuide-se-bem-nuvem.webp',
+    busca: 'Nuvem',
   },
 ] as const;
+
+/**
+ * Marcas em "Para presentear", cada uma com o filtro dela na loja (ids das marcas no
+ * catálogo; a Ulric de Varens não tem marca cadastrada, então vai pela busca).
+ * Logos em public/images/marcas, do Wikimedia Commons: Natura e O Boticário em domínio
+ * público, Avon em CC0. As outras marcas não têm logo lá, então aparece o nome.
+ */
+export const marcasDaLoja: { nome: string; logo?: string; filtro: Record<string, string> }[] = [
+  { nome: 'Natura', logo: '/images/marcas/natura.svg', filtro: { marcas: '1' } },
+  { nome: 'O Boticário', logo: '/images/marcas/boticario.svg', filtro: { marcas: '7' } },
+  { nome: 'Eudora', filtro: { marcas: '5' } },
+  { nome: 'Avon', logo: '/images/marcas/avon.svg', filtro: { marcas: '2' } },
+  { nome: 'Quem Disse, Berenice?', filtro: { marcas: '57' } },
+  { nome: 'O.U.i', filtro: { marcas: '222' } },
+  { nome: 'Ulric de Varens', filtro: { busca: 'Ulric' } },
+  { nome: 'Rommanel', filtro: { marcas: '8959' } },
+];
 
 /** Atalhos para categorias da loja (ids do catálogo no Estoque Próprio). */
 export const categorias = [

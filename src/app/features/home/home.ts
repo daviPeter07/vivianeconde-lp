@@ -10,7 +10,14 @@ import { Eyebrow } from '../../shared/ui/eyebrow/eyebrow';
 import { Icon } from '../../shared/ui/icon/icon';
 import { Logo } from '../../shared/ui/logo/logo';
 import { Marquee } from '../../shared/ui/marquee/marquee';
-import { categorias, categoriasDeKits, kits, passos } from './home.data';
+import {
+  categorias,
+  categoriasDeKits,
+  destaques,
+  marcasDaLoja,
+  passos,
+  vitrine,
+} from './home.data';
 
 @Component({
   selector: 'app-home',
@@ -18,9 +25,9 @@ import { categorias, categoriasDeKits, kits, passos } from './home.data';
   templateUrl: './home.html',
 })
 export class Home {
-  protected readonly kits = kits;
-  /** As três fotos ao lado do título. */
-  protected readonly vitrine = kits.slice(0, 3);
+  protected readonly vitrine = vitrine;
+  protected readonly destaques = destaques;
+  protected readonly marcasDaLoja = marcasDaLoja;
   protected readonly categorias = categorias;
   protected readonly passos = passos;
   protected readonly marcas = marcas;

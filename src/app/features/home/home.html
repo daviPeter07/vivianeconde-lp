@@ -105,9 +105,9 @@
       </a>
     </div>
 
-    <ul class="mt-12 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4 xl:grid-cols-5">
-      @for (kit of kits; track kit.imagem) {
-        <li [appReveal]="($index % 5) * 60">
+    <ul class="mt-12 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
+      @for (kit of destaques; track kit.imagem) {
+        <li [appReveal]="$index * 60">
           <a
             routerLink="/loja"
             [queryParams]="{ busca: kit.busca }"
@@ -135,6 +135,32 @@
         </li>
       }
     </ul>
+
+    <div class="mt-16 border-t border-border pt-10">
+      <h3 class="text-center text-xs font-medium tracking-[0.22em] text-muted-foreground uppercase">
+        As marcas da loja
+      </h3>
+      <ul class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        @for (marca of marcasDaLoja; track marca.nome) {
+          <li>
+            <a
+              routerLink="/loja"
+              [queryParams]="marca.filtro"
+              [attr.aria-label]="'Ver produtos ' + marca.nome"
+              class="flex h-20 items-center justify-center rounded-2xl border border-border bg-white px-5 transition-colors hover:border-vinho focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none"
+            >
+              @if (marca.logo) {
+                <img [src]="marca.logo" alt="" loading="lazy" class="max-h-10 w-auto max-w-[70%]" />
+              } @else {
+                <span class="text-center font-display text-lg text-vinho italic">{{
+                  marca.nome
+                }}</span>
+              }
+            </a>
+          </li>
+        }
+      </ul>
+    </div>
   </div>
 </section>
 

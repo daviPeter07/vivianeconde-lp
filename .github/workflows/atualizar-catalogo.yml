@@ -1,12 +1,12 @@
-# Toda segunda-feira de manhã, atualiza o catálogo com a loja da Vivi no Estoque Próprio.
+# Todo dia, às 12h e às 18h de Manaus, atualiza o catálogo com a loja da Vivi no Estoque Próprio.
 # Se algo mudou (preço, estoque, produto novo), faz o commit em catalogo/produtos.json, e a
 # Vercel publica o site de novo sozinha. Também dá para rodar na mão, na aba Actions.
 name: Atualizar catálogo
 
 on:
   schedule:
-    # 10h UTC = 6h em Manaus
-    - cron: '0 10 * * 1'
+    # 16h e 22h UTC = 12h e 18h em Manaus (UTC-4, sem horário de verão)
+    - cron: '0 16,22 * * *'
   workflow_dispatch:
 
 permissions:

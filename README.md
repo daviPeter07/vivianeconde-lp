@@ -26,7 +26,7 @@ pnpm sincronizar
 
 O script lê só as páginas públicas da loja, uma por segundo, e abre de novo apenas os produtos novos ou alterados.
 
-Isso também roda sozinho toda segunda-feira de manhã (`.github/workflows/atualizar-catalogo.yml`): se algo mudou na loja, o GitHub faz o commit do catálogo novo e a Vercel publica o site. Para atualizar na hora, rode o workflow "Atualizar catálogo" na aba Actions do repositório.
+Isso também roda sozinho todo dia, às 12h e às 18h de Manaus (`.github/workflows/atualizar-catalogo.yml`): se algo mudou na loja, o GitHub faz o commit do catálogo novo e a Vercel publica o site. Para atualizar na hora, rode o workflow "Atualizar catálogo" na aba Actions do repositório.
 
 ## Tecnologias
 

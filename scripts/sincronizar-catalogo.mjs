@@ -6,7 +6,7 @@
 // robots.txt libera), uma requisição por segundo. Produto que não mudou desde a última
 // sincronização reaproveita a descrição já salva, então só os novos ou alterados abrem.
 //
-//   node scripts/sincronizar-catalogo.mjs            atualiza o catálogo (toda semana, sozinho,
+//   node scripts/sincronizar-catalogo.mjs            atualiza o catálogo (todo dia às 12h e 18h,
 //                                                    pelo .github/workflows/atualizar-catalogo.yml)
 //   node scripts/sincronizar-catalogo.mjs --cache d  guarda (e reaproveita) o HTML baixado em d/
 

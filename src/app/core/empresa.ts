@@ -7,8 +7,8 @@ export const empresa = {
   nome: 'Espaço da Vivi',
   responsavel: 'Viviane Conde',
   cidade: 'Manaus - AM',
-  // A CONFIRMAR: o site vai para a Vercel e o domínio ainda não foi definido
-  site: 'https://www.espacodavivi.com.br',
+  // Endereço na Vercel; com domínio próprio, troque aqui, em scripts/pos-build.mjs e em public/robots.txt
+  site: 'https://vivianeconde.vercel.app',
 } as const;
 
 export const contato = {

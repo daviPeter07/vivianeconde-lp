@@ -56,7 +56,7 @@
       }
 
       h1 {
-        font: 500 76px/1 'Playfair Display';
+        font: 500 68px/1 'Playfair Display';
         letter-spacing: -0.02em;
       }
 
@@ -72,21 +72,39 @@
       }
 
       .fotos {
-        display: grid;
-        grid-template-columns: 220px 220px;
-        gap: 16px;
+        position: relative;
+        width: 470px;
+        height: 470px;
+        flex-shrink: 0;
       }
 
       .fotos img {
-        width: 220px;
-        height: 460px;
-        object-fit: cover;
-        border-radius: 999px 999px 32px 32px;
+        position: absolute;
+        border-radius: 28px;
+        box-shadow: 0 24px 48px -16px rgb(82 24 39 / 35%);
       }
 
-      .fotos img + img {
-        margin-top: 60px;
-        border-radius: 32px 32px 110px 32px;
+      .principal {
+        top: 40px;
+        left: 0;
+        width: 330px;
+      }
+
+      .menor {
+        width: 210px;
+        border: 5px solid #fff;
+      }
+
+      .menor.um {
+        top: 0;
+        right: 0;
+        rotate: 3deg;
+      }
+
+      .menor.dois {
+        right: 14px;
+        bottom: 0;
+        rotate: -3deg;
       }
     </style>
   </head>
@@ -97,8 +115,9 @@
       <p>Cosméticos, perfumes e kits de presente em Manaus</p>
     </div>
     <div class="fotos">
-      <img src="../public/images/kits/boticario-malbec.webp" alt="" />
-      <img src="../public/images/kits/natura-ilia-completa.webp" alt="" />
+      <img class="principal" src="../public/images/kits/boticario-malbec.webp" alt="" />
+      <img class="menor um" src="../public/images/kits/natura-ilia-completa.webp" alt="" />
+      <img class="menor dois" src="../public/images/kits/natura-tododia-morango.webp" alt="" />
     </div>
   </body>
 </html>

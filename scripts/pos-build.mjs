@@ -3,7 +3,7 @@ import { copyFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
 
 // Domínio do site (o mesmo de empresa.site em src/app/core/empresa.ts)
-const SITE = 'https://vivianeconde.vercel.app';
+const SITE = 'https://espacodavivi.com.br';
 const PASTA = 'dist/vivianeconde-lp/browser';
 
 // Endereço que não existe abre o app no navegador, que mostra a página de não encontrado

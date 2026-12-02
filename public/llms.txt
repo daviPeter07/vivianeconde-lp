@@ -18,8 +18,8 @@ O site está em português do Brasil.
 
 ## Páginas
 
-- [Início](https://vivianeconde.vercel.app/): kits em destaque, categorias e como comprar.
-- [Loja](https://vivianeconde.vercel.app/loja): catálogo com busca e filtros por categoria, marca, preço, promoção e estoque.
-- [Sobre](https://vivianeconde.vercel.app/sobre): o que a loja vende e como funciona o atendimento.
-- [Dúvidas](https://vivianeconde.vercel.app/duvidas): perguntas frequentes sobre pedidos, preços e marcas.
-- [Contato](https://vivianeconde.vercel.app/contato): WhatsApp, Instagram e formulário.
+- [Início](https://espacodavivi.com.br/): kits em destaque, categorias e como comprar.
+- [Loja](https://espacodavivi.com.br/loja): catálogo com busca e filtros por categoria, marca, preço, promoção e estoque.
+- [Sobre](https://espacodavivi.com.br/sobre): o que a loja vende e como funciona o atendimento.
+- [Dúvidas](https://espacodavivi.com.br/duvidas): perguntas frequentes sobre pedidos, preços e marcas.
+- [Contato](https://espacodavivi.com.br/contato): WhatsApp, Instagram e formulário.

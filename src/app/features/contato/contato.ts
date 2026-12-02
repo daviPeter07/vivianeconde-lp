@@ -1,9 +1,10 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { DomSanitizer } from '@angular/platform-browser';
 
+import { contato } from '../../core/empresa';
 import { whatsappLink } from '../../core/whatsapp';
 import { Icon } from '../../shared/ui/icon/icon';
-import { Logo } from '../../shared/ui/logo/logo';
 import { PageHero } from '../../shared/ui/page-hero/page-hero';
 import { assuntos, canais } from './contato.data';
 
@@ -11,12 +12,16 @@ const obrigatorio = [Validators.required, Validators.pattern(/\S/)];
 
 @Component({
   selector: 'app-contato',
-  imports: [Icon, Logo, PageHero, ReactiveFormsModule],
+  imports: [Icon, PageHero, ReactiveFormsModule],
   templateUrl: './contato.html',
 })
 export class Contato {
   protected readonly canais = canais;
   protected readonly assuntos = assuntos;
+  /** Endereço fixo do próprio site, por isso pode ser marcado como seguro. */
+  protected readonly mapa = inject(DomSanitizer).bypassSecurityTrustResourceUrl(
+    contato.mapaEmbutido,
+  );
 
   protected readonly form = new FormGroup({
     nome: new FormControl('', { nonNullable: true, validators: obrigatorio }),

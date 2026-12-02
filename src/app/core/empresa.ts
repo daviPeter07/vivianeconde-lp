@@ -16,6 +16,9 @@ export const contato = {
   whatsapp: '5592991140294',
   endereco: 'Rua Paraíso do Norte, 845 - Coroado II',
   mapa: 'https://www.google.com/maps/search/?api=1&query=Rua+Para%C3%ADso+do+Norte%2C+845%2C+Coroado%2C+Manaus+-+AM',
+  /** O mesmo endereço no mapa embutido da página de contato. */
+  mapaEmbutido:
+    'https://www.google.com/maps?q=Rua+Para%C3%ADso+do+Norte%2C+845%2C+Coroado%2C+Manaus+-+AM&hl=pt-BR&z=16&output=embed',
   instagram: {
     usuario: '@espaco_da_viviconde',
     url: 'https://www.instagram.com/espaco_da_viviconde/',

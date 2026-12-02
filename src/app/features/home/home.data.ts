@@ -46,8 +46,8 @@ export const destaques = [
 /**
  * Marcas em "Para presentear", cada uma com o filtro dela na loja (ids das marcas no
  * catálogo; a Ulric de Varens não tem marca cadastrada, então vai pela busca).
- * Logos em public/images/marcas, do Wikimedia Commons: Natura e O Boticário em domínio
- * público, Avon em CC0. As outras marcas não têm logo lá, então aparece o nome.
+ * Logos em public/images/marcas. Natura e O Boticário (domínio público) e Avon (CC0) vêm do
+ * Wikimedia Commons; Rommanel, do cabeçalho do site da marca. Sem logo, aparece o nome.
  */
 export const marcasDaLoja: { nome: string; logo?: string; filtro: Record<string, string> }[] = [
   { nome: 'Natura', logo: '/images/marcas/natura.svg', filtro: { marcas: '1' } },
@@ -57,7 +57,7 @@ export const marcasDaLoja: { nome: string; logo?: string; filtro: Record<string,
   { nome: 'Quem Disse, Berenice?', filtro: { marcas: '57' } },
   { nome: 'O.U.i', filtro: { marcas: '222' } },
   { nome: 'Ulric de Varens', filtro: { busca: 'Ulric' } },
-  { nome: 'Rommanel', filtro: { marcas: '8959' } },
+  { nome: 'Rommanel', logo: '/images/marcas/rommanel.png', filtro: { marcas: '8959' } },
 ];
 
 /** Atalhos para categorias da loja (ids do catálogo no Estoque Próprio). */

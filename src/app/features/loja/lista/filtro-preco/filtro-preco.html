@@ -1,0 +1,98 @@
+@if (preco()?.min !== null && preco()) {
+  <fieldset>
+    <legend class="text-sm font-semibold text-foreground">{{ texto.preco }}</legend>
+    <div class="mt-2 space-y-0.5">
+      <label class="faixa-preco cursor-pointer text-foreground hover:bg-rosa/60">
+        <input
+          type="radio"
+          class="mt-0.5 size-4 cursor-pointer accent-vinho"
+          [name]="id"
+          [checked]="valor() === null"
+          (change)="escolher(null)"
+        />
+        <span>{{ texto.qualquerPreco }}</span>
+      </label>
+      @for (faixa of faixas(); track faixa.rotulo) {
+        <label
+          class="faixa-preco"
+          [class]="
+            faixa.desativada
+              ? 'cursor-not-allowed text-muted-foreground'
+              : 'cursor-pointer text-foreground hover:bg-rosa/60'
+          "
+        >
+          <input
+            type="radio"
+            class="mt-0.5 size-4 cursor-pointer accent-vinho disabled:cursor-not-allowed"
+            [name]="id"
+            [checked]="faixa.marcada"
+            [disabled]="faixa.desativada"
+            (change)="escolher(faixa.intervalo)"
+          />
+          <span class="min-w-0">
+            <span class="flex items-baseline justify-between gap-3">
+              <span class="truncate">{{ faixa.rotulo }}</span>
+              <span class="text-xs text-muted-foreground tabular-nums">{{ faixa.quantidade }}</span>
+            </span>
+            <span
+              aria-hidden="true"
+              class="mt-1.5 block h-1.5 overflow-hidden rounded-full bg-rosa"
+            >
+              <span
+                class="block h-full rounded-full transition-[width] duration-300 motion-reduce:transition-none"
+                [style.width.%]="faixa.largura"
+                [class]="faixa.marcada ? 'bg-vinho' : 'bg-rose/40'"
+              ></span>
+            </span>
+          </span>
+        </label>
+      }
+    </div>
+    <form novalidate class="mt-4" (submit)="aplicar($event)">
+      <p class="text-xs font-medium text-muted-foreground">{{ texto.faixaDigitada }}</p>
+      <div class="mt-2 grid grid-cols-2 gap-2">
+        <label class="min-w-0">
+          <span class="text-xs text-muted-foreground">{{ texto.minimo }}</span>
+          <span class="relative mt-1 block">
+            <span aria-hidden="true" class="moeda-campo">R$</span>
+            <input
+              #campoMin
+              inputmode="decimal"
+              class="campo-preco"
+              [placeholder]="sugestaoMinimo()"
+              [value]="minimo()"
+              [attr.aria-invalid]="erro() ? true : null"
+              [attr.aria-describedby]="erro() ? id + '-erro' : null"
+              (input)="minimo.set(campoMin.value)"
+            />
+          </span>
+        </label>
+        <label class="min-w-0">
+          <span class="text-xs text-muted-foreground">{{ texto.maximo }}</span>
+          <span class="relative mt-1 block">
+            <span aria-hidden="true" class="moeda-campo">R$</span>
+            <input
+              #campoMax
+              inputmode="decimal"
+              class="campo-preco"
+              [placeholder]="sugestaoMaximo()"
+              [value]="maximo()"
+              [attr.aria-invalid]="erro() ? true : null"
+              [attr.aria-describedby]="erro() ? id + '-erro' : null"
+              (input)="maximo.set(campoMax.value)"
+            />
+          </span>
+        </label>
+      </div>
+      <p role="alert" class="mt-1.5 text-xs text-red-700 empty:hidden" [id]="id + '-erro'">
+        {{ erro() }}
+      </p>
+      <button
+        type="submit"
+        class="mt-2 h-10 w-full cursor-pointer rounded-full border border-vinho text-vinho text-sm font-medium transition-colors outline-none hover:bg-vinho hover:text-rosa focus-visible:ring-2 focus-visible:ring-ring/50"
+      >
+        {{ texto.aplicar }}
+      </button>
+    </form>
+  </fieldset>
+}

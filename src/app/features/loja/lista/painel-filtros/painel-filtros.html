@@ -1,0 +1,63 @@
+@if (facetas(); as f) {
+  <div class="space-y-7">
+    <fieldset>
+      <legend class="text-sm font-semibold text-foreground">{{ texto.mostrar }}</legend>
+      <ul class="mt-2 space-y-0.5">
+        <li>
+          <label class="opcao-filtro" [class.desativada]="!f.promocoes && !filtros().promocao">
+            <input
+              type="checkbox"
+              class="size-4 shrink-0 cursor-pointer accent-vinho disabled:cursor-not-allowed"
+              [checked]="filtros().promocao"
+              [disabled]="!f.promocoes && !filtros().promocao"
+              (change)="alternarPromocao()"
+            />
+            <span class="min-w-0 flex-1 truncate">{{ texto.soPromocoes }}</span>
+            <span class="text-xs text-muted-foreground tabular-nums">{{ f.promocoes }}</span>
+          </label>
+        </li>
+        <li>
+          <label class="opcao-filtro">
+            <input
+              type="checkbox"
+              class="size-4 shrink-0 cursor-pointer accent-vinho"
+              [checked]="filtros().disponiveis"
+              (change)="alternarDisponiveis()"
+            />
+            <span class="min-w-0 flex-1 truncate">{{ texto.soDisponiveis }}</span>
+            <span class="text-xs text-muted-foreground tabular-nums">{{ f.disponiveis }}</span>
+          </label>
+        </li>
+      </ul>
+    </fieldset>
+    <app-grupo-facetas
+      [titulo]="texto.categoria"
+      [opcoes]="f.categorias"
+      [selecionados]="filtros().categorias"
+      (alternou)="categoria($event)"
+    />
+    <app-grupo-facetas
+      [titulo]="texto.marca"
+      [opcoes]="f.marcas"
+      [selecionados]="filtros().marcas"
+      (alternou)="marca($event)"
+    />
+    <app-filtro-preco [preco]="f.preco" [valor]="filtros().preco" (mudou)="preco($event)" />
+  </div>
+} @else {
+  <div aria-hidden="true" class="space-y-7">
+    @for (grupo of esqueleto; track $index) {
+      <div>
+        <div class="h-4 w-24 animate-pulse rounded-md bg-rosa"></div>
+        <div class="mt-4 space-y-3.5">
+          @for (opcao of grupo; track opcao) {
+            <div class="flex items-center gap-2.5">
+              <div class="size-4 shrink-0 animate-pulse rounded-md bg-rosa"></div>
+              <div class="h-4 w-2/3 animate-pulse rounded-md bg-rosa"></div>
+            </div>
+          }
+        </div>
+      </div>
+    }
+  </div>
+}

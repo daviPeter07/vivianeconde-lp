@@ -1,0 +1,42 @@
+<div class="min-w-0">
+  <h1 class="text-3xl font-medium tracking-tight text-vinho sm:text-4xl">{{ titulo() }}</h1>
+  <p aria-live="polite" class="mt-1 min-h-5 text-sm text-muted-foreground">
+    @if (total() !== undefined) {
+      {{ contarProdutos(total()!) }}
+    }
+  </p>
+</div>
+<div class="flex w-full items-center gap-2 sm:w-auto">
+  <button
+    type="button"
+    class="inline-flex h-10 flex-1 cursor-pointer items-center justify-center gap-2 rounded-full border border-input px-4 text-sm font-medium outline-none hover:border-vinho focus-visible:ring-2 focus-visible:ring-ring/50 sm:flex-none lg:hidden"
+    (click)="abrirFiltros.emit()"
+  >
+    <app-icon name="sliders-horizontal" />
+    {{ texto.filtrar }}
+    @if (filtrosAtivos() > 0) {
+      <span class="rounded-full bg-vinho px-1.5 text-xs leading-5 text-rosa tabular-nums">
+        {{ filtrosAtivos() }}
+      </span>
+    }
+  </button>
+  <label class="flex flex-1 items-center gap-2 text-sm text-muted-foreground sm:flex-none">
+    <span class="hidden whitespace-nowrap sm:inline">{{ texto.ordenar }}</span>
+    <span class="relative w-full">
+      <select
+        #campoOrdem
+        class="h-10 w-full cursor-pointer appearance-none rounded-full border border-input bg-white pr-9 pl-4 text-sm font-medium text-foreground outline-none hover:border-vinho focus-visible:ring-2 focus-visible:ring-ring/50"
+        [attr.aria-label]="texto.ordenar"
+        (change)="mudarOrdem(campoOrdem.value)"
+      >
+        @for (o of ordens; track o.valor) {
+          <option [value]="o.valor" [selected]="o.valor === ordem()">{{ o.rotulo }}</option>
+        }
+      </select>
+      <app-icon
+        name="chevron-down"
+        class="pointer-events-none absolute top-1/2 right-3 -translate-y-1/2 text-muted-foreground"
+      />
+    </span>
+  </label>
+</div>

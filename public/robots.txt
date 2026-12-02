@@ -1,0 +1,7 @@
+# Espaço da Vivi
+# A CONFIRMAR: domínio do site (também em src/app/core/empresa.ts e scripts/pos-build.mjs)
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.espacodavivi.com.br/sitemap.xml

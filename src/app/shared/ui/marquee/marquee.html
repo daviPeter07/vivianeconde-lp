@@ -1,0 +1,9 @@
+@for (i of copias(); track i) {
+  <div
+    class="flex shrink-0 animate-marquee flex-row justify-around gap-(--gap)"
+    [class.group-hover:[animation-play-state:paused]]="pauseOnHover()"
+    [attr.aria-hidden]="i > 0 ? 'true' : null"
+  >
+    <ng-container [ngTemplateOutlet]="conteudo()" />
+  </div>
+}

@@ -1,0 +1,100 @@
+<header class="border-b border-border bg-background/90 text-foreground backdrop-blur-md">
+  <div class="container-site flex h-16 items-center justify-between gap-6">
+    <a
+      routerLink="/"
+      aria-label="Espaço da Vivi, página inicial"
+      class="flex items-center gap-2.5 rounded-md text-vinho focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none"
+    >
+      <app-logo class="h-9" />
+      <span class="font-display text-xl leading-none font-semibold tracking-tight">
+        Espaço da Vivi
+      </span>
+    </a>
+
+    <nav aria-label="Principal" class="hidden lg:block">
+      <ul class="flex items-center gap-1">
+        @for (item of navegacao; track item.href) {
+          <li>
+            <a
+              [routerLink]="item.href"
+              routerLinkActive
+              #link="routerLinkActive"
+              ariaCurrentWhenActive="page"
+              [routerLinkActiveOptions]="{ exact: item.href === '/' }"
+              class="flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[15px] transition-colors focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none"
+              [class]="
+                link.isActive ? 'bg-rosa text-vinho' : 'text-muted-foreground hover:text-vinho'
+              "
+            >
+              {{ item.label }}
+            </a>
+          </li>
+        }
+      </ul>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <a
+        [href]="whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-vinho hidden h-10 px-4 text-sm sm:inline-flex"
+      >
+        <app-icon name="whatsapp" />
+        Falar com a Vivi
+      </a>
+      <button
+        type="button"
+        aria-label="Abrir menu"
+        class="btn size-10 text-vinho hover:bg-rosa lg:hidden"
+        (click)="menuAberto.set(true)"
+      >
+        <app-icon name="menu" class="size-5!" />
+      </button>
+    </div>
+  </div>
+</header>
+
+<app-folha
+  titulo="Menu"
+  lado="direita"
+  classe="border-l border-border bg-background text-foreground"
+  [(aberta)]="menuAberto"
+>
+  <div class="flex flex-1 flex-col gap-8 px-6 pb-6">
+    <nav aria-label="Principal (celular)">
+      <ul class="flex flex-col">
+        @for (item of navegacao; track item.href) {
+          <li class="border-b border-border">
+            <a
+              [routerLink]="item.href"
+              routerLinkActive
+              #link="routerLinkActive"
+              ariaCurrentWhenActive="page"
+              [routerLinkActiveOptions]="{ exact: item.href === '/' }"
+              class="flex items-center gap-3 py-4 font-display text-xl"
+              [class.text-vinho]="link.isActive"
+            >
+              <span
+                class="estrela text-sm text-dourado"
+                [class.opacity-0]="!link.isActive"
+                aria-hidden="true"
+              ></span>
+              {{ item.label }}
+            </a>
+          </li>
+        }
+      </ul>
+    </nav>
+    <app-logo completo class="mx-auto h-40 text-vinho/15" />
+    <a
+      [href]="whatsapp"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-vinho mt-auto h-12 text-base"
+    >
+      <app-icon name="whatsapp" />
+      Falar com a Vivi
+    </a>
+  </div>
+</app-folha>

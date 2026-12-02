@@ -1,0 +1,103 @@
+<app-page-hero eyebrow="Contato" titulo="Fale com a Vivi">
+  <p>Tire uma dúvida sobre um produto, peça uma sugestão de presente ou acompanhe o seu pedido.</p>
+</app-page-hero>
+
+<section class="py-20 md:py-28">
+  <div class="container-site grid gap-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)]">
+    <div class="order-2 flex flex-col gap-8 lg:order-1">
+      <ul class="grid gap-6">
+        @for (canal of canais; track canal.rotulo) {
+          <li>
+            <a
+              [href]="canal.href"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group flex gap-4 rounded-2xl outline-none focus-visible:ring-3 focus-visible:ring-ring/50"
+            >
+              <span
+                class="flex size-12 shrink-0 items-center justify-center rounded-full bg-vinho text-rosa"
+              >
+                <app-icon [name]="canal.icone" class="size-5!" />
+              </span>
+              <span class="min-w-0">
+                <span class="block text-xs tracking-[0.18em] text-muted-foreground uppercase">
+                  {{ canal.rotulo }}
+                </span>
+                <span
+                  class="text-lg font-medium break-words text-vinho group-hover:underline group-hover:underline-offset-4"
+                  >{{ canal.valor }}</span
+                >
+              </span>
+            </a>
+          </li>
+        }
+      </ul>
+      <div class="flex items-center justify-center rounded-3xl bg-rosa p-10">
+        <app-logo completo class="h-56 text-vinho" />
+      </div>
+    </div>
+
+    <div class="order-1 lg:order-2">
+      <h2 class="text-3xl font-medium text-vinho sm:text-4xl">Mande uma mensagem</h2>
+      <form [formGroup]="form" (ngSubmit)="enviar()" class="mt-10 grid gap-8" novalidate>
+        <div class="grid gap-8 sm:grid-cols-2">
+          <div>
+            <label for="nome" class="campo-rotulo">Nome</label>
+            <input
+              id="nome"
+              formControlName="nome"
+              autocomplete="name"
+              placeholder="Seu nome"
+              class="campo"
+              [attr.aria-invalid]="invalido('nome')"
+              [attr.aria-describedby]="invalido('nome') ? 'erro-nome' : null"
+            />
+            @if (invalido('nome')) {
+              <p id="erro-nome" class="mt-2 text-sm text-destructive">Informe seu nome.</p>
+            }
+          </div>
+          <div>
+            <label for="bairro" class="campo-rotulo">Bairro (opcional)</label>
+            <input id="bairro" formControlName="bairro" placeholder="Seu bairro" class="campo" />
+          </div>
+        </div>
+
+        <div>
+          <label for="assunto" class="campo-rotulo">Assunto (opcional)</label>
+          <select
+            id="assunto"
+            formControlName="assunto"
+            class="campo cursor-pointer"
+            [class.text-muted-foreground]="!form.controls.assunto.value"
+          >
+            <option value="">Escolha um assunto</option>
+            @for (a of assuntos; track a) {
+              <option [value]="a" class="text-foreground">{{ a }}</option>
+            }
+          </select>
+        </div>
+
+        <div>
+          <label for="mensagem" class="campo-rotulo">Mensagem</label>
+          <textarea
+            id="mensagem"
+            formControlName="mensagem"
+            rows="4"
+            placeholder="Ex.: queria um kit de presente para o Dia das Mães"
+            class="campo resize-none"
+            [attr.aria-invalid]="invalido('mensagem')"
+            [attr.aria-describedby]="invalido('mensagem') ? 'erro-mensagem' : null"
+          ></textarea>
+          @if (invalido('mensagem')) {
+            <p id="erro-mensagem" class="mt-2 text-sm text-destructive">Escreva sua mensagem.</p>
+          }
+        </div>
+
+        <button type="submit" class="btn btn-vinho h-12 justify-self-start px-8 text-base">
+          <app-icon name="whatsapp" />
+          Enviar pelo WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+</section>

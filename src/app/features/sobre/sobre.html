@@ -1,0 +1,97 @@
+<app-page-hero eyebrow="Sobre o Espaço da Vivi" titulo="Beleza para usar e para presentear">
+  <p>
+    O Espaço da Vivi é a loja de cosméticos de {{ empresa.responsavel }}, em Manaus. Perfumes,
+    cuidados para o corpo, maquiagem e kits das marcas que você já conhece, com atendimento direto
+    com ela.
+  </p>
+</app-page-hero>
+
+<section class="py-20 md:py-28">
+  <div class="container-site grid items-center gap-12 lg:grid-cols-2">
+    <div class="flex flex-col gap-6 text-lg">
+      <app-eyebrow>Como funciona</app-eyebrow>
+      <h2 class="text-3xl leading-tight font-medium tracking-tight text-vinho sm:text-4xl">
+        Escolha com calma, converse com quem entende
+      </h2>
+      <p class="text-muted-foreground">
+        O catálogo completo fica na loja do site, com busca, filtros e o preço de cada produto.
+        Quando decidir, o carrinho manda o pedido pelo WhatsApp e a Vivi confirma tudo com você.
+      </p>
+      <p class="text-muted-foreground">
+        No Instagram
+        <a
+          [href]="contato.instagram.url"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-medium text-vinho underline-offset-4 hover:underline"
+          >{{ contato.instagram.usuario }}</a
+        >
+        você acompanha as novidades e os kits da temporada.
+      </p>
+      <a routerLink="/loja" class="btn btn-vinho mt-2 h-12 w-fit px-6 text-base">
+        Ver a loja
+        <app-icon name="arrow-right" />
+      </a>
+    </div>
+    <div class="grid grid-cols-2 gap-4">
+      <img
+        ngSrc="/images/kits/natura-biografia.webp"
+        alt="Kit Biografia, da Natura, com colônia, versão de bolso e creme para as mãos"
+        width="800"
+        height="800"
+        class="aspect-[3/4] w-full rounded-t-full rounded-b-3xl bg-white object-cover"
+      />
+      <img
+        ngSrc="/images/kits/udv-for-men.webp"
+        alt="Kit UDV For Men, da Ulric de Varens, com eau de toilette e body spray"
+        width="800"
+        height="800"
+        class="mt-12 aspect-[3/4] w-full rounded-3xl rounded-tr-[6rem] bg-white object-cover"
+      />
+    </div>
+  </div>
+</section>
+
+<section class="bg-rosa py-20 md:py-28">
+  <div class="container-site">
+    <app-eyebrow>O que você encontra</app-eyebrow>
+    <h2
+      class="mt-4 max-w-3xl text-3xl leading-tight font-medium tracking-tight text-vinho sm:text-5xl"
+    >
+      Do dia a dia às datas especiais
+    </h2>
+    <ul class="mt-12 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+      @for (linha of linhas; track linha.titulo) {
+        <li [appReveal]="($index % 3) * 60" class="border-t border-vinho/25 pt-5">
+          <h3 class="flex items-center gap-2.5 text-xl font-medium text-vinho">
+            <span aria-hidden="true" class="estrela text-xs text-dourado"></span>
+            {{ linha.titulo }}
+          </h3>
+          <p class="mt-2 text-muted-foreground">{{ linha.texto }}</p>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="py-20 md:py-28">
+  <div class="container-site grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
+    <div>
+      <app-eyebrow>Marcas</app-eyebrow>
+      <h2 class="mt-4 text-3xl leading-tight font-medium tracking-tight text-vinho sm:text-5xl">
+        As marcas que você já conhece
+      </h2>
+    </div>
+    <ul class="flex flex-wrap content-start gap-3">
+      @for (marca of marcas; track marca) {
+        <li
+          class="rounded-full border border-rosa-forte bg-card px-5 py-2.5 font-display text-lg text-vinho italic"
+        >
+          {{ marca }}
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<app-cta-atendimento />

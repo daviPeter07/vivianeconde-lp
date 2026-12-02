@@ -1,0 +1,66 @@
+@let p = produto();
+<a
+  [routerLink]="rota()"
+  class="block h-full rounded-2xl outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4"
+>
+  <div class="group relative flex h-full flex-col">
+    <div class="relative overflow-hidden rounded-2xl border border-border bg-white">
+      @if (p.foto) {
+        <img
+          [src]="p.foto"
+          [alt]="p.nome"
+          loading="lazy"
+          decoding="async"
+          class="aspect-square w-full object-contain p-2 transition duration-300 group-hover:scale-[1.03]"
+          [class.opacity-50]="esgotado()"
+        />
+      } @else {
+        <app-foto-vazia icone="size-10 sm:size-12" class="aspect-square" />
+      }
+      <div class="absolute top-2.5 left-2.5 flex flex-col items-start gap-1.5">
+        @if (esgotado()) {
+          <span
+            class="rounded-full bg-foreground/80 px-2.5 py-1 text-[11px] font-semibold text-white"
+          >
+            {{ texto.esgotado }}
+          </span>
+        } @else if (desconto(); as d) {
+          <span class="rounded-full bg-vinho px-2.5 py-1 text-[11px] font-semibold text-rosa">
+            -{{ d }}%
+          </span>
+        }
+        @if (p.kit) {
+          <span
+            class="rounded-full border border-rosa-forte bg-white/90 px-2.5 py-1 text-[11px] font-semibold text-vinho"
+          >
+            {{ texto.kit }}
+          </span>
+        }
+      </div>
+    </div>
+    <div class="flex flex-1 flex-col pt-3">
+      @if (nomeMarca(); as marca) {
+        <p class="truncate text-[11px] font-medium tracking-[0.14em] text-rose uppercase">
+          {{ marca }}
+        </p>
+      }
+      <p
+        class="mt-0.5 line-clamp-2 text-sm leading-snug text-foreground group-hover:underline group-hover:underline-offset-2"
+      >
+        {{ p.nome }}
+      </p>
+      <p class="mt-auto flex flex-wrap items-baseline gap-x-2 pt-2">
+        @if (sobConsulta()) {
+          <span class="text-sm font-medium text-muted-foreground">{{ texto.sobConsulta }}</span>
+        } @else {
+          <span class="text-base font-semibold text-vinho">{{ p.preco | currency: 'BRL' }}</span>
+          @if (p.precoOriginal) {
+            <span class="text-xs text-muted-foreground line-through">
+              {{ p.precoOriginal | currency: 'BRL' }}
+            </span>
+          }
+        }
+      </p>
+    </div>
+  </div>
+</a>

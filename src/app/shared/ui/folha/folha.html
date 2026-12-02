@@ -1,0 +1,24 @@
+<dialog
+  #dialogo
+  closedby="any"
+  class="folha"
+  [attr.data-lado]="lado()"
+  [class]="classe()"
+  [attr.aria-label]="titulo()"
+  (close)="fechar()"
+>
+  <div class="flex min-h-0 flex-1 flex-col">
+    <div class="flex items-center justify-between gap-4 px-4 py-4">
+      <h2 class="text-base font-semibold">{{ titulo() }}</h2>
+      <button
+        type="button"
+        aria-label="Fechar"
+        class="flex size-10 cursor-pointer items-center justify-center rounded-lg outline-none hover:bg-black/5 focus-visible:ring-2 focus-visible:ring-current"
+        (click)="fechar()"
+      >
+        <app-icon name="x" class="size-5!" />
+      </button>
+    </div>
+    <ng-content />
+  </div>
+</dialog>

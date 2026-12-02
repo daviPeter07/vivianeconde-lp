@@ -1,0 +1,25 @@
+<div
+  aria-live="polite"
+  class="pointer-events-none fixed inset-x-4 bottom-4 z-50 flex justify-center sm:inset-x-auto sm:right-6 sm:bottom-6"
+>
+  @if (avisos.atual(); as aviso) {
+    <div
+      class="pointer-events-auto flex w-full max-w-sm items-center gap-3 rounded-2xl border bg-white px-4 py-3 text-sm shadow-lg shadow-vinho/10"
+      [class]="
+        aviso.tipo === 'erro' ? 'border-red-200 text-red-800' : 'border-border text-foreground'
+      "
+      [attr.role]="aviso.tipo === 'erro' ? 'alert' : 'status'"
+    >
+      <p class="flex-1 font-medium">{{ aviso.texto }}</p>
+      @if (aviso.acao; as acao) {
+        <button
+          type="button"
+          class="h-8 shrink-0 cursor-pointer rounded-full bg-vinho px-3.5 text-xs font-semibold text-rosa outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+          (click)="executar(acao.executar)"
+        >
+          {{ acao.rotulo }}
+        </button>
+      }
+    </div>
+  }
+</div>

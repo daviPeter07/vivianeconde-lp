@@ -1,0 +1,44 @@
+<app-page-hero eyebrow="Dúvidas" titulo="Perguntas frequentes">
+  <p>
+    Não achou o que procurava?
+    <a routerLink="/contato" class="font-medium text-vinho underline underline-offset-4"
+      >Fale com a gente</a
+    >.
+  </p>
+</app-page-hero>
+
+<section class="py-20 md:py-28">
+  <div class="container-site grid gap-14">
+    @for (g of grupos; track g.titulo) {
+      <div class="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.2fr)] lg:gap-12">
+        <h2
+          class="flex items-center gap-3 self-start text-2xl font-medium text-vinho lg:sticky lg:top-24"
+        >
+          <span aria-hidden="true" class="estrela text-sm text-dourado"></span>
+          {{ g.titulo }}
+        </h2>
+        <div class="border-t border-border">
+          @for (q of g.perguntas; track q.p) {
+            <details class="pergunta group border-b border-border" [attr.name]="g.titulo">
+              <summary
+                class="flex cursor-pointer list-none items-start justify-between gap-4 rounded-lg py-5 text-base font-medium outline-none focus-visible:ring-3 focus-visible:ring-ring/50 sm:text-lg [&::-webkit-details-marker]:hidden"
+              >
+                {{ q.p }}
+                <app-icon
+                  name="chevron-down"
+                  class="mt-1 text-muted-foreground transition-transform group-open:rotate-180"
+                />
+              </summary>
+              <p class="pb-5 text-base text-muted-foreground">{{ q.r }}</p>
+            </details>
+          }
+        </div>
+      </div>
+    }
+  </div>
+</section>
+
+<app-cta-atendimento
+  titulo="Ainda com dúvida?"
+  texto="Mande sua pergunta para a Vivi no WhatsApp."
+/>

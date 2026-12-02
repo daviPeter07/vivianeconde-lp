@@ -1,0 +1,195 @@
+<section class="relative isolate overflow-hidden bg-rosa">
+  <app-logo
+    completo
+    class="pointer-events-none absolute -top-24 -right-24 -z-10 h-[34rem] text-vinho/[0.05] sm:h-[44rem]"
+  />
+  <div
+    class="container-site grid items-center gap-12 pt-14 pb-16 md:pt-20 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:pb-24"
+  >
+    <div class="flex flex-col gap-7">
+      <app-eyebrow>Revendedora de cosméticos em Manaus</app-eyebrow>
+      <h1
+        class="text-[2.6rem] leading-[1.02] font-medium tracking-tight text-vinho min-[400px]:text-5xl sm:text-6xl xl:text-7xl"
+      >
+        <span class="block [animation:word-in_900ms_cubic-bezier(.22,1,.36,1)_both]"
+          >Presentes que</span
+        >
+        <span
+          class="block font-normal text-rose italic [animation:word-in_900ms_cubic-bezier(.22,1,.36,1)_120ms_both]"
+          >perfumam e encantam</span
+        >
+      </h1>
+      <p class="max-w-xl text-lg text-foreground/80">
+        Perfumes, hidratantes, maquiagem e kits de presente de Natura, O Boticário, Eudora, Avon e
+        outras marcas. Escolha na loja do site e finalize o pedido com a Vivi pelo WhatsApp.
+      </p>
+      <div class="flex flex-wrap gap-3">
+        <a routerLink="/loja" class="btn btn-vinho h-12 px-6 text-base">
+          Ver a loja
+          <app-icon name="arrow-right" />
+        </a>
+        <a
+          [href]="whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-contorno h-12 px-6 text-base text-vinho"
+        >
+          <app-icon name="whatsapp" />
+          Falar com a Vivi
+        </a>
+      </div>
+    </div>
+
+    <div class="relative mx-auto grid w-full max-w-md grid-cols-2 gap-4 lg:max-w-none">
+      <img
+        [ngSrc]="vitrine[0].imagem"
+        [alt]="'Kit ' + vitrine[0].nome + ', ' + vitrine[0].marca"
+        width="800"
+        height="800"
+        priority
+        class="row-span-2 h-full w-full rounded-t-full rounded-b-3xl object-cover shadow-xl shadow-vinho/10 [animation:fade-zoom-in_1s_ease-out_both]"
+      />
+      <img
+        [ngSrc]="vitrine[1].imagem"
+        [alt]="'Kit ' + vitrine[1].nome + ', ' + vitrine[1].marca"
+        width="800"
+        height="800"
+        priority
+        class="aspect-square w-full rounded-3xl object-cover shadow-lg shadow-vinho/10 [animation:fade-zoom-in_1s_ease-out_150ms_both]"
+      />
+      <img
+        [ngSrc]="vitrine[2].imagem"
+        [alt]="'Kit ' + vitrine[2].nome + ', ' + vitrine[2].marca"
+        width="800"
+        height="800"
+        priority
+        class="aspect-square w-full rounded-3xl rounded-br-[5rem] object-cover shadow-lg shadow-vinho/10 [animation:fade-zoom-in_1s_ease-out_300ms_both]"
+      />
+      <span
+        aria-hidden="true"
+        class="estrela absolute -top-3 left-[46%] text-4xl text-dourado [animation:word-in_1s_ease-out_500ms_both]"
+      ></span>
+    </div>
+  </div>
+</section>
+
+<div class="escuro overflow-hidden bg-background py-4 text-foreground">
+  <app-marquee [repeat]="3" class="[--duration:40s] [--gap:2.5rem]">
+    <ng-template>
+      @for (marca of marcas; track marca) {
+        <span class="flex items-center gap-10 font-display text-lg whitespace-nowrap italic">
+          {{ marca }}
+          <span aria-hidden="true" class="estrela text-sm text-dourado"></span>
+        </span>
+      }
+    </ng-template>
+  </app-marquee>
+</div>
+
+<section id="kits" class="scroll-mt-20 py-20 md:py-28">
+  <div class="container-site">
+    <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <div class="max-w-2xl">
+        <app-eyebrow>Kits em destaque</app-eyebrow>
+        <h2 class="mt-4 text-3xl leading-tight font-medium tracking-tight text-vinho sm:text-5xl">
+          Para presentear <span class="text-rose italic">(ou se presentear)</span>
+        </h2>
+      </div>
+      <a
+        routerLink="/loja"
+        [queryParams]="{ categorias: categoriasDeKits }"
+        class="inline-flex items-center gap-2 font-medium text-vinho underline-offset-4 hover:underline"
+      >
+        Ver todos os kits
+        <app-icon name="arrow-right" />
+      </a>
+    </div>
+
+    <ul class="mt-12 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4 xl:grid-cols-5">
+      @for (kit of kits; track kit.imagem) {
+        <li [appReveal]="($index % 5) * 60">
+          <a
+            routerLink="/loja"
+            [queryParams]="{ busca: kit.busca }"
+            class="group block rounded-3xl outline-none focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:ring-offset-4"
+          >
+            <div class="overflow-hidden rounded-3xl bg-rosa">
+              <img
+                [ngSrc]="kit.imagem"
+                [alt]="'Kit ' + kit.nome + ', ' + kit.marca"
+                width="800"
+                height="800"
+                class="aspect-square w-full object-cover transition duration-500 group-hover:scale-105"
+              />
+            </div>
+            <p class="mt-4 text-xs font-medium tracking-[0.18em] text-rose uppercase">
+              {{ kit.marca }}
+            </p>
+            <h3
+              class="mt-1 font-display text-lg leading-snug text-vinho group-hover:underline group-hover:underline-offset-4"
+            >
+              {{ kit.nome }}
+            </h3>
+            <p class="mt-1 text-sm text-muted-foreground">{{ kit.conteudo }}</p>
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="bg-rosa py-20 md:py-28">
+  <div class="container-site">
+    <app-eyebrow>Categorias</app-eyebrow>
+    <h2
+      class="mt-4 max-w-3xl text-3xl leading-tight font-medium tracking-tight text-vinho sm:text-5xl"
+    >
+      Do perfume à maquiagem
+    </h2>
+    <ul class="mt-12 grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-4">
+      @for (categoria of categorias; track categoria.id) {
+        <li>
+          <a
+            routerLink="/loja"
+            [queryParams]="{ categorias: categoria.id }"
+            class="group flex h-full items-center justify-between gap-3 rounded-2xl border border-rosa-forte bg-white/70 px-5 py-5 text-vinho transition-colors hover:border-vinho hover:bg-white focus-visible:ring-3 focus-visible:ring-ring/60 focus-visible:outline-none sm:px-6 sm:py-6"
+          >
+            <span class="font-display text-base sm:text-xl">{{ categoria.nome }}</span>
+            <app-icon
+              name="arrow-up-right"
+              class="shrink-0 text-rose transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+            />
+          </a>
+        </li>
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="py-20 md:py-28">
+  <div class="container-site grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.5fr)]">
+    <div>
+      <app-eyebrow>Como comprar</app-eyebrow>
+      <h2 class="mt-4 text-3xl leading-tight font-medium tracking-tight text-vinho sm:text-5xl">
+        Seu pedido em três passos
+      </h2>
+      <p class="mt-5 max-w-md text-muted-foreground">
+        Não tem pagamento pelo site: você monta o pedido e conversa direto com a Vivi.
+      </p>
+    </div>
+    <ol class="grid gap-4 sm:grid-cols-3">
+      @for (passo of passos; track passo.titulo) {
+        <li
+          [appReveal]="$index * 80"
+          class="flex flex-col gap-3 rounded-3xl border border-border bg-card p-6"
+        >
+          <span class="font-display text-4xl text-rose italic">{{ $index + 1 }}</span>
+          <h3 class="text-lg font-medium text-vinho">{{ passo.titulo }}</h3>
+          <p class="text-sm text-muted-foreground">{{ passo.texto }}</p>
+        </li>
+      }
+    </ol>
+  </div>
+</section>
+
+<app-cta-atendimento />

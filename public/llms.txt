@@ -1,0 +1,25 @@
+# Espaço da Vivi
+
+> O Espaço da Vivi é a loja de cosméticos de Viviane Conde, em Manaus (AM). Vende perfumes, hidratantes, maquiagem, produtos para cabelo e barba, skincare, semijoias e kits de presente de marcas como Natura, O Boticário, Eudora, Avon, Quem Disse, Berenice?, O.U.i, Ulric de Varens e Rommanel.
+
+O site está em português do Brasil.
+
+## Contato
+
+- WhatsApp: (92) 99114-0294
+- Endereço: Rua Paraíso do Norte, 845 - Coroado II, Manaus - AM
+- Entrega: sim, combinada com a Vivi pelo WhatsApp
+- Instagram: [@espaco_da_viviconde](https://www.instagram.com/espaco_da_viviconde/)
+
+## Como funciona
+
+- Pedidos: o cliente escolhe os produtos na loja do site, monta o carrinho e envia o pedido pelo WhatsApp. Não há pagamento pelo site.
+- Preços e estoque: vêm do catálogo da loja; a Vivi confirma valores e disponibilidade antes de fechar o pedido.
+
+## Páginas
+
+- [Início](https://www.espacodavivi.com.br/): kits em destaque, categorias e como comprar.
+- [Loja](https://www.espacodavivi.com.br/loja): catálogo com busca e filtros por categoria, marca, preço, promoção e estoque.
+- [Sobre](https://www.espacodavivi.com.br/sobre): o que a loja vende e como funciona o atendimento.
+- [Dúvidas](https://www.espacodavivi.com.br/duvidas): perguntas frequentes sobre pedidos, preços e marcas.
+- [Contato](https://www.espacodavivi.com.br/contato): WhatsApp, Instagram e formulário.

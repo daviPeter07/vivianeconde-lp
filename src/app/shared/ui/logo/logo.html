@@ -1,0 +1,9 @@
+<!-- Os desenhos ficam em public/logo.svg; o navegador baixa o arquivo uma vez só. -->
+<svg
+  [attr.viewBox]="completo() ? '0 0 354 354' : '0 0 196 200'"
+  fill="currentColor"
+  class="block h-full w-auto"
+  aria-hidden="true"
+>
+  <use [attr.href]="completo() ? '/logo.svg#emblema' : '/logo.svg#monograma'" />
+</svg>

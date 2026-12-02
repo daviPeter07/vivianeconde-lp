@@ -1,0 +1,13 @@
+<app-logo
+  completo
+  class="pointer-events-none absolute -top-16 -right-20 h-96 text-vinho/[0.05] sm:h-[30rem]"
+/>
+<div class="container-site relative flex flex-col gap-6 pt-16 pb-14 md:pt-24 md:pb-20">
+  <app-eyebrow>{{ eyebrow() }}</app-eyebrow>
+  <h1
+    class="max-w-4xl text-4xl leading-[1.05] font-medium tracking-tight text-vinho sm:text-5xl md:text-6xl"
+  >
+    {{ titulo() }}
+  </h1>
+  <div class="max-w-2xl text-lg text-foreground/80 empty:hidden"><ng-content /></div>
+</div>

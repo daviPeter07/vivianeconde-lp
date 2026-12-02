@@ -1,0 +1,55 @@
+@if (opcoes().length) {
+  <fieldset>
+    <legend class="text-sm font-semibold text-foreground">{{ titulo() }}</legend>
+    @if (comBusca()) {
+      <label class="relative mt-3 block">
+        <span class="sr-only">{{ texto.buscarOpcao(titulo()) }}</span>
+        <app-icon
+          name="search"
+          class="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-muted-foreground"
+        />
+        <input
+          #campo
+          type="search"
+          class="h-9 w-full rounded-full border border-input bg-white pr-3 pl-9 text-sm outline-none placeholder:text-muted-foreground focus:border-vinho focus:ring-2 focus:ring-ring/50"
+          [placeholder]="texto.buscarOpcao(titulo())"
+          [value]="busca()"
+          (input)="busca.set(campo.value)"
+        />
+      </label>
+    }
+    <ul class="mt-2 space-y-0.5" [id]="id">
+      @for (opcao of visiveis(); track opcao.id) {
+        @let marcado = selecionados().includes(opcao.id);
+        @let desativado = opcao.quantidade === 0 && !marcado;
+        <li>
+          <label class="opcao-filtro" [class.desativada]="desativado">
+            <input
+              type="checkbox"
+              class="size-4 shrink-0 cursor-pointer rounded border-input accent-vinho disabled:cursor-not-allowed"
+              [checked]="marcado"
+              [disabled]="desativado"
+              (change)="alternou.emit(opcao.id)"
+            />
+            <span class="min-w-0 flex-1 truncate">{{ opcao.nome }}</span>
+            <span class="text-xs text-muted-foreground tabular-nums">{{ opcao.quantidade }}</span>
+          </label>
+        </li>
+      }
+    </ul>
+    @if (nadaEncontrado()) {
+      <p class="px-1 py-2 text-sm text-muted-foreground">{{ texto.nenhumaOpcao }}</p>
+    }
+    @if (mostrarAlternar()) {
+      <button
+        type="button"
+        class="link-loja mt-1 px-1"
+        [attr.aria-expanded]="expandido()"
+        [attr.aria-controls]="id"
+        (click)="expandido.set(!expandido())"
+      >
+        {{ expandido() ? texto.verMenos : texto.verMaisOpcoes(escondidas()) }}
+      </button>
+    }
+  </fieldset>
+}

@@ -1,0 +1,113 @@
+<app-folha
+  [titulo]="texto.titulo"
+  lado="adaptavel"
+  classe="bg-background text-foreground md:border-l md:border-border"
+  [aberta]="sacola.aberta()"
+  (abertaChange)="sacola.aberta.set($event)"
+>
+  @if (avisos().length) {
+    <ul
+      aria-live="polite"
+      class="mx-4 mb-2 grid gap-1 rounded-xl bg-amber-50 p-3 text-[13px] text-amber-900"
+    >
+      @for (aviso of avisos(); track aviso) {
+        <li>{{ aviso }}</li>
+      }
+    </ul>
+  }
+
+  @if (!sacola.linhas().length) {
+    <div class="flex flex-1 flex-col items-center justify-center gap-4 p-8 text-center">
+      <app-icon name="shopping-bag" class="size-10! text-rose" />
+      <p class="text-sm text-muted-foreground">{{ texto.vazia }}</p>
+      <a
+        routerLink="/loja"
+        class="btn btn-contorno h-11 px-5 text-sm text-vinho"
+        (click)="fechar()"
+      >
+        {{ texto.verProdutos }}
+      </a>
+    </div>
+  } @else {
+    <div class="min-h-0 flex-1 overflow-y-auto px-4">
+      <ul class="divide-y divide-border">
+        @for (linha of sacola.linhas(); track linha.id) {
+          @if (dados.porId().get(linha.id); as produto) {
+            <li>
+              <app-linha-sacola
+                [linha]="linha"
+                [produto]="produto"
+                (quantidade)="sacola.mudarQuantidade($event.id, $event.quantidade)"
+                (remover)="sacola.remover($event)"
+                (navegou)="fechar()"
+              />
+            </li>
+          } @else {
+            <li aria-hidden="true" class="flex items-center gap-3 py-6">
+              <span class="size-16 shrink-0 animate-pulse rounded-xl bg-rosa"></span>
+              <span class="h-4 w-2/3 animate-pulse rounded bg-rosa"></span>
+            </li>
+          }
+        }
+      </ul>
+    </div>
+
+    <div class="border-t border-border p-4">
+      @if (enviou()) {
+        <div class="grid gap-3">
+          <p class="text-center font-semibold">{{ texto.enviou }}</p>
+          <button type="button" class="btn btn-vinho h-12 text-base" (click)="limpar()">
+            {{ texto.enviouSim }}
+          </button>
+          <button
+            type="button"
+            class="btn btn-contorno h-11 text-sm text-vinho"
+            (click)="enviou.set(false)"
+          >
+            {{ texto.enviouNao }}
+          </button>
+        </div>
+      } @else {
+        <div class="grid gap-3">
+          <div class="flex items-baseline justify-between gap-3">
+            <p class="text-sm text-muted-foreground">{{ texto.total }}</p>
+            <p aria-live="polite" class="text-xl font-semibold tabular-nums">
+              {{ sacola.total() | currency: 'BRL' }}
+            </p>
+          </div>
+          <p class="text-xs text-muted-foreground">{{ texto.confirmacao }}</p>
+          @if (dados.estado() === 'erro') {
+            <div role="alert" class="rounded-xl bg-amber-50 p-3 text-sm text-amber-900">
+              <p>{{ erroCarregar }}</p>
+              <button
+                type="button"
+                class="mt-1 h-9 cursor-pointer font-semibold underline underline-offset-2 outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
+                (click)="dados.carregar()"
+              >
+                Tentar de novo
+              </button>
+            </div>
+          } @else {
+            <button
+              type="button"
+              class="btn btn-vinho h-12 text-base disabled:cursor-not-allowed disabled:opacity-50"
+              [disabled]="!podeEnviar()"
+              [attr.aria-busy]="dados.estado() === 'carregando'"
+              (click)="enviar()"
+            >
+              <app-icon name="whatsapp" class="size-5!" />
+              {{ texto.enviar }}
+            </button>
+          }
+          <button
+            type="button"
+            class="inline-flex h-11 cursor-pointer items-center justify-center text-sm text-muted-foreground underline-offset-2 outline-none hover:text-vinho hover:underline focus-visible:ring-2 focus-visible:ring-ring/50"
+            (click)="fechar()"
+          >
+            {{ texto.continuar }}
+          </button>
+        </div>
+      }
+    </div>
+  }
+</app-folha>

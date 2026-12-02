@@ -1,0 +1,105 @@
+<footer class="escuro bg-background text-foreground">
+  <div class="container-site grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.2fr]">
+    <div class="flex flex-col gap-5">
+      <a routerLink="/" aria-label="Espaço da Vivi, página inicial" class="w-fit">
+        <app-logo completo class="h-32" />
+      </a>
+      <p class="max-w-xs text-sm text-muted-foreground">
+        Perfumes, cuidados para o corpo, maquiagem e kits de presente com a Vivi, em
+        {{ empresa.cidade }}.
+      </p>
+    </div>
+
+    <div>
+      <h2 class="mb-4 text-xs font-medium tracking-[0.22em] text-muted-foreground uppercase">
+        Páginas
+      </h2>
+      <ul class="grid gap-2 text-sm">
+        @for (item of navegacao; track item.href) {
+          <li>
+            <a [routerLink]="item.href" class="hover:text-white">{{ item.label }}</a>
+          </li>
+        }
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="mb-4 text-xs font-medium tracking-[0.22em] text-muted-foreground uppercase">
+        Atendimento
+      </h2>
+      <ul class="grid gap-3 text-sm">
+        <li>
+          <a
+            [href]="whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 hover:text-white"
+          >
+            <app-icon name="whatsapp" />
+            WhatsApp {{ contato.telefone }}
+          </a>
+        </li>
+        <li>
+          <a
+            [href]="contato.instagram.url"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 hover:text-white"
+          >
+            <app-icon name="instagram" />
+            Instagram {{ contato.instagram.usuario }}
+          </a>
+        </li>
+        <li>
+          <a
+            [href]="contato.mapa"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-start gap-2 hover:text-white"
+          >
+            <app-icon name="map-pin" class="mt-0.5" />
+            <span>{{ contato.endereco }}<br />{{ empresa.cidade }}</span>
+          </a>
+        </li>
+        <li class="inline-flex items-center gap-2 text-muted-foreground">
+          <app-icon name="truck" />
+          Fazemos entrega
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-border">
+    <div
+      class="container-site flex flex-col gap-3 py-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between"
+    >
+      <p>{{ empresa.nome }} · {{ empresa.cidade }} · Todos os direitos reservados</p>
+      <p class="flex items-center gap-2">
+        Desenvolvido por
+        <a
+          href="https://syncforge-business.vercel.app/"
+          target="_blank"
+          rel="noopener"
+          class="inline-flex items-center gap-1.5 text-sm font-semibold text-foreground transition-colors hover:text-[#77a7ff]"
+        >
+          <svg viewBox="0 0 430 439" class="size-4" aria-hidden="true">
+            <defs>
+              <linearGradient id="syncforge-gradiente" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#77a7ff" />
+                <stop offset="100%" stop-color="#2459f5" />
+              </linearGradient>
+            </defs>
+            <g fill="url(#syncforge-gradiente)">
+              <path
+                d="M155,0 L425,0 L343,104 L317,141 L317,75 L315,72 L187,72 L104,170 L178,229 L213,253 L224,256 L239,256 L275,248 L244,285 L224,299 L205,305 L175,304 L154,294 L0,176 Z"
+              />
+              <path
+                d="M245,139 L264,140 L281,147 L424,257 L429,263 L279,438 L6,438 L118,297 L118,367 L120,370 L249,370 L331,275 L334,269 L327,262 L246,200 L228,189 L217,186 L203,186 L167,195 L190,166 L203,154 L224,143 Z"
+              />
+            </g>
+          </svg>
+          SyncForge
+        </a>
+      </p>
+    </div>
+  </div>
+</footer>

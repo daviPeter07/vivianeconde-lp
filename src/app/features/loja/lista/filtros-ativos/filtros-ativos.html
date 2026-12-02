@@ -1,0 +1,24 @@
+@if (etiquetas().length) {
+  <div
+    role="region"
+    class="flex flex-wrap items-center gap-2"
+    [attr.aria-label]="texto.filtrosAplicados"
+  >
+    @for (etiqueta of etiquetas(); track etiqueta.chave) {
+      <button
+        type="button"
+        class="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-full bg-rosa pr-2 pl-3 text-sm text-foreground transition-colors outline-none hover:bg-rosa-forte focus-visible:ring-2 focus-visible:ring-ring/50"
+        [attr.aria-label]="texto.removerFiltro(etiqueta.rotulo)"
+        (click)="mudou.emit(etiqueta.proximos)"
+      >
+        <span class="max-w-48 truncate">{{ etiqueta.rotulo }}</span>
+        <app-icon name="x" class="size-3.5! text-muted-foreground" />
+      </button>
+    }
+    @if (etiquetas().length > 1) {
+      <button type="button" class="link-loja h-8 px-1" (click)="mudou.emit(vazios)">
+        {{ texto.limparTudo }}
+      </button>
+    }
+  </div>
+}

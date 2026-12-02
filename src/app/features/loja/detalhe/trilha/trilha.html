@@ -1,0 +1,17 @@
+<nav aria-label="Você está em">
+  <ol class="flex min-w-0 items-center gap-1.5 text-sm text-muted-foreground">
+    <li class="shrink-0">
+      <a routerLink="/loja" class="link-trilha">{{ texto.inicio }}</a>
+    </li>
+    @if (meio(); as m) {
+      <li class="flex min-w-0 shrink-0 items-center gap-1.5">
+        <app-icon name="chevron-right" class="size-3.5!" />
+        <a routerLink="/loja" [queryParams]="m.query" class="link-trilha">{{ m.rotulo }}</a>
+      </li>
+    }
+    <li class="flex min-w-0 items-center gap-1.5">
+      <app-icon name="chevron-right" class="size-3.5!" />
+      <span aria-current="page" class="truncate text-foreground">{{ produto().nome }}</span>
+    </li>
+  </ol>
+</nav>

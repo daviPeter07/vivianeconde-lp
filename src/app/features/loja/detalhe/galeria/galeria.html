@@ -1,0 +1,45 @@
+@if (mostrada(); as foto) {
+  <div class="flex flex-col-reverse gap-3 lg:flex-row">
+    @if (fotos().length > 1) {
+      <ul class="flex gap-2 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible lg:pb-0">
+        @for (f of fotos(); track f) {
+          <li class="shrink-0">
+            <button
+              type="button"
+              class="block size-16 cursor-pointer overflow-hidden rounded-xl border-2 bg-white outline-none focus-visible:ring-2 focus-visible:ring-ring/50 sm:size-20"
+              [class]="
+                $index === atual()
+                  ? 'border-vinho'
+                  : 'border-transparent opacity-75 hover:opacity-100'
+              "
+              [attr.aria-label]="'Ver foto ' + ($index + 1) + ' de ' + fotos().length"
+              [attr.aria-pressed]="$index === atual()"
+              (click)="atual.set($index)"
+              (mouseenter)="atual.set($index)"
+            >
+              <img [src]="f" alt="" loading="lazy" class="size-full object-contain" />
+            </button>
+          </li>
+        }
+      </ul>
+    }
+    <div
+      class="relative aspect-square min-w-0 flex-1 overflow-hidden rounded-3xl border border-border bg-white sm:aspect-[4/3]"
+      [class.cursor-zoom-in]="zoom()"
+      (pointermove)="seguir($event)"
+      (pointerleave)="zoom.set(null)"
+    >
+      <img
+        draggable="false"
+        fetchpriority="high"
+        class="size-full object-contain transition-transform duration-200 ease-out motion-reduce:transition-none"
+        [src]="foto"
+        [alt]="nome()"
+        [style.transform]="zoom() ? 'scale(' + escala + ')' : null"
+        [style.transform-origin]="zoom() ? zoom()!.x + '% ' + zoom()!.y + '%' : null"
+      />
+    </div>
+  </div>
+} @else {
+  <app-foto-vazia icone="size-16 sm:size-20" class="aspect-square rounded-3xl sm:aspect-[4/3]" />
+}

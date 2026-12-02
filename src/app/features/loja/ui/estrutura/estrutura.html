@@ -1,0 +1,49 @@
+<aside aria-label="Avisos da loja">
+  <p class="bg-vinho px-4 py-2 text-center text-xs font-medium text-rosa sm:text-[13px]">
+    {{ texto.aviso }}
+  </p>
+</aside>
+
+<header class="sticky top-16 z-30 border-b border-border bg-background/95 backdrop-blur-md">
+  <div class="container-site flex h-16 items-center gap-3">
+    <a
+      routerLink="/loja"
+      class="hidden shrink-0 items-center gap-2 font-display text-lg text-vinho md:flex"
+    >
+      <span aria-hidden="true" class="estrela text-sm text-dourado"></span>
+      {{ texto.inicio }}
+    </a>
+    <app-busca [texto]="busca()" class="min-w-0 flex-1 md:mx-auto md:max-w-xl" />
+    <app-botao-sacola />
+  </div>
+</header>
+
+<div class="container-site flex-1 pt-6 pb-16 lg:pt-8">
+  <ng-content />
+</div>
+
+<footer class="border-t border-border bg-rosa/60">
+  <div
+    class="container-site flex flex-col gap-6 py-10 md:flex-row md:items-center md:justify-between"
+  >
+    <div class="flex items-center gap-3">
+      <app-logo class="h-11 text-vinho" />
+      <div>
+        <p class="font-display text-lg text-vinho">{{ nome }}</p>
+        <p class="text-sm text-muted-foreground">{{ texto.rodapePedido }}</p>
+      </div>
+    </div>
+    <a
+      [href]="contato"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn btn-contorno h-11 w-fit bg-white px-5 text-sm text-vinho"
+    >
+      <app-icon name="whatsapp" />
+      {{ texto.falar }}
+    </a>
+  </div>
+</footer>
+
+<app-painel-sacola />
+<app-aviso />

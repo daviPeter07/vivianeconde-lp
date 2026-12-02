@@ -1,0 +1,10 @@
+<a
+  target="_blank"
+  rel="noopener noreferrer"
+  class="btn font-semibold"
+  [class]="classe() + (disponivel() ? ' btn-contorno bg-white text-vinho' : ' btn-vinho')"
+  [href]="link()"
+>
+  <app-icon [name]="disponivel() ? 'shopping-bag' : 'whatsapp'" class="size-5!" />
+  {{ rotulo() }}
+</a>

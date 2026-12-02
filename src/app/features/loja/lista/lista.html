@@ -1,0 +1,88 @@
+<app-estrutura-loja [busca]="rascunho">
+  <div
+    class="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[16rem_minmax(0,1fr)]"
+  >
+    <aside class="hidden lg:block" [attr.aria-label]="texto.filtros">
+      <div
+        class="sticky top-36 max-h-[calc(100dvh-10rem)] overflow-y-auto pr-2 pb-6 [scrollbar-width:thin]"
+      >
+        <div class="mb-5 flex items-baseline justify-between gap-3">
+          <h2 class="text-lg font-semibold">{{ texto.filtros }}</h2>
+          @if (filtrosAtivos() > 0) {
+            <button type="button" class="link-loja" (click)="limparFiltros()">
+              {{ texto.limparFiltros }}
+            </button>
+          }
+        </div>
+        <app-painel-filtros
+          [facetas]="facetas()"
+          [filtros]="filtros()"
+          (mudou)="mudarFiltros($event)"
+        />
+      </div>
+    </aside>
+
+    <div #resultados class="min-w-0 scroll-mt-36 lg:min-h-[calc(100dvh-8rem)] lg:scroll-mt-36">
+      <app-barra-lista
+        [titulo]="titulo()"
+        [total]="total()"
+        [ordem]="ordem()"
+        [filtrosAtivos]="filtrosAtivos()"
+        (ordemMudou)="ordem.set($event)"
+        (abrirFiltros)="filtrosAbertos.set(true)"
+      />
+      <app-filtros-ativos
+        class="mt-4 block empty:hidden"
+        [facetas]="facetas()"
+        [filtros]="filtros()"
+        (mudou)="mudarFiltros($event)"
+      />
+      <app-grade
+        class="mt-6"
+        [produtos]="produtos()"
+        [marcas]="marcasDaVitrine"
+        [estado]="estado()"
+        [total]="total() ?? 0"
+        [temMais]="temMais()"
+        [podeLimpar]="podeLimpar()"
+        (carregarMais)="paginas.set(paginas() + 1)"
+        (limpar)="limparTudo()"
+        (tentarDeNovo)="dados.carregar()"
+      />
+    </div>
+  </div>
+</app-estrutura-loja>
+
+<app-folha
+  [titulo]="texto.filtrarProdutos"
+  lado="baixo"
+  classe="bg-background text-foreground lg:hidden"
+  [(aberta)]="filtrosAbertos"
+>
+  <div class="min-h-0 flex-1 overflow-y-auto px-4 pb-6">
+    <app-painel-filtros
+      [facetas]="facetas()"
+      [filtros]="filtros()"
+      (mudou)="mudarFiltros($event)"
+    />
+  </div>
+  <div
+    class="flex gap-3 border-t border-border px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]"
+  >
+    <button
+      type="button"
+      class="h-12 flex-1 cursor-pointer rounded-full border border-input text-sm font-semibold outline-none focus-visible:ring-2 focus-visible:ring-ring/50 disabled:cursor-not-allowed disabled:opacity-50"
+      [disabled]="filtrosAtivos() === 0"
+      (click)="limparFiltros()"
+    >
+      {{ texto.limparFiltros }}
+    </button>
+    <button
+      type="button"
+      class="btn btn-vinho h-12 flex-[1.4] text-sm font-semibold"
+      (click)="filtrosAbertos.set(false)"
+    >
+      {{ total() === undefined ? texto.carregando : texto.verResultados(total()!) }}
+    </button>
+  </div>
+</app-folha>

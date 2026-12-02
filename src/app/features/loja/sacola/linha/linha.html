@@ -1,0 +1,57 @@
+@let l = linha();
+@let p = produto();
+<div class="size-16 shrink-0 overflow-hidden rounded-xl border border-border bg-white">
+  @if (p.foto) {
+    <img [src]="p.foto" alt="" loading="lazy" class="size-full object-contain" />
+  } @else {
+    <app-foto-vazia class="size-full" />
+  }
+</div>
+<div class="min-w-0 flex-1">
+  <a
+    [routerLink]="rota()"
+    class="line-clamp-2 rounded-sm text-sm leading-snug font-medium outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring/50"
+    (click)="navegou.emit()"
+  >
+    {{ p.nome }}
+  </a>
+  <p class="mt-0.5 text-xs text-muted-foreground">
+    @if (p.sku) {
+      {{ ref }} {{ p.sku }} ·
+    }
+    {{ p.preco | currency: 'BRL' }}
+  </p>
+  <div class="mt-2 flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+    <div class="flex items-center gap-1">
+      <button
+        type="button"
+        class="passo-sacola"
+        [attr.aria-label]="texto.diminuir + ': ' + p.nome"
+        [disabled]="l.quantidade <= 1"
+        (click)="mudar(-1)"
+      >
+        <app-icon name="minus" />
+      </button>
+      <span class="w-8 text-center text-sm font-semibold tabular-nums">{{ l.quantidade }}</span>
+      <button
+        type="button"
+        class="passo-sacola"
+        [attr.aria-label]="texto.aumentar + ': ' + p.nome"
+        [disabled]="l.quantidade >= maximo()"
+        (click)="mudar(1)"
+      >
+        <app-icon name="plus" />
+      </button>
+      <button
+        type="button"
+        class="ml-2 h-11 cursor-pointer rounded-sm px-1 text-sm text-muted-foreground underline-offset-2 outline-none hover:text-vinho hover:underline focus-visible:ring-2 focus-visible:ring-ring/50"
+        (click)="remover.emit(l.id)"
+      >
+        {{ texto.remover }}
+      </button>
+    </div>
+    <p class="text-sm font-semibold whitespace-nowrap tabular-nums">
+      {{ subtotal() | currency: 'BRL' }}
+    </p>
+  </div>
+</div>

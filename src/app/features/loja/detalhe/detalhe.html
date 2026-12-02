@@ -1,0 +1,54 @@
+<app-estrutura-loja>
+  @if (produto(); as p) {
+    <app-trilha [produto]="p" [categoria]="categoria()" />
+
+    <article
+      class="mt-6 grid gap-8 lg:mt-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-x-14 lg:gap-y-10"
+    >
+      <app-galeria [nome]="p.nome" [fotos]="fotos()" />
+      <div class="lg:row-span-2">
+        <app-caixa-compra [produto]="p" [marca]="marca()" />
+      </div>
+      <section class="border-t border-border pt-6 lg:border-t-0 lg:pt-0">
+        <h2 class="text-xl font-medium text-vinho">{{ texto.descricao }}</h2>
+        @if (descricao()) {
+          <p class="mt-3 max-w-prose leading-relaxed whitespace-pre-line text-foreground/80">
+            {{ descricao() }}
+          </p>
+        } @else {
+          <p class="mt-3 text-sm text-muted-foreground">{{ texto.semDescricao }}</p>
+        }
+      </section>
+    </article>
+
+    <app-relacionados [categoria]="categoria()" [produtos]="relacionados()" [marcas]="marcas()" />
+    @if (comBarra()) {
+      <app-barra-compra [produto]="p" />
+    }
+  } @else {
+    <div class="flex min-h-[50vh] flex-col items-start justify-center gap-5 py-20">
+      @switch (dados.estado()) {
+        @case ('carregando') {
+          <p role="status" class="text-muted-foreground">{{ texto.carregando }}</p>
+        }
+        @case ('erro') {
+          <h1 class="text-3xl font-medium text-vinho">{{ texto.erroCarregar }}</h1>
+          <button
+            type="button"
+            class="btn btn-contorno h-11 px-6 text-sm text-vinho"
+            (click)="dados.carregar()"
+          >
+            Tentar de novo
+          </button>
+        }
+        @default {
+          <h1 class="text-3xl font-medium text-vinho">Produto não encontrado</h1>
+          <p class="text-muted-foreground">Ele pode ter saído da loja.</p>
+          <a routerLink="/loja" class="btn btn-contorno h-11 px-6 text-sm text-vinho">
+            {{ texto.verTodos }}
+          </a>
+        }
+      }
+    </div>
+  }
+</app-estrutura-loja>

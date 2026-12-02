@@ -40,14 +40,15 @@
       </div>
     </div>
 
-    <div class="relative mx-auto grid w-full max-w-md grid-cols-2 gap-4 lg:max-w-none">
+    <!-- As fotos inteiras (são artes quadradas): a principal à esquerda e duas menores sobrepostas -->
+    <div class="relative mx-auto aspect-square w-full max-w-md lg:max-w-lg">
       <img
         [ngSrc]="vitrine[0].imagem"
         [alt]="'Kit ' + vitrine[0].nome + ', ' + vitrine[0].marca"
         width="800"
         height="800"
         priority
-        class="row-span-2 h-full w-full rounded-t-full rounded-b-3xl object-cover shadow-xl shadow-vinho/10 [animation:fade-zoom-in_1s_ease-out_both]"
+        class="absolute top-[7%] left-0 w-[70%] rounded-[2rem] shadow-2xl shadow-vinho/20 [animation:fade-zoom-in_1s_ease-out_both]"
       />
       <img
         [ngSrc]="vitrine[1].imagem"
@@ -55,7 +56,7 @@
         width="800"
         height="800"
         priority
-        class="aspect-square w-full rounded-3xl object-cover shadow-lg shadow-vinho/10 [animation:fade-zoom-in_1s_ease-out_150ms_both]"
+        class="absolute top-0 right-0 w-[45%] rotate-3 rounded-3xl border-4 border-white shadow-xl shadow-vinho/20 [animation:fade-zoom-in_1s_ease-out_150ms_both]"
       />
       <img
         [ngSrc]="vitrine[2].imagem"
@@ -63,11 +64,15 @@
         width="800"
         height="800"
         priority
-        class="aspect-square w-full rounded-3xl rounded-br-[5rem] object-cover shadow-lg shadow-vinho/10 [animation:fade-zoom-in_1s_ease-out_300ms_both]"
+        class="absolute right-[3%] bottom-0 w-[45%] -rotate-3 rounded-3xl border-4 border-white shadow-xl shadow-vinho/20 [animation:fade-zoom-in_1s_ease-out_300ms_both]"
       />
       <span
         aria-hidden="true"
-        class="estrela absolute -top-3 left-[46%] text-4xl text-dourado [animation:word-in_1s_ease-out_500ms_both]"
+        class="estrela absolute top-0 left-[3%] text-4xl text-dourado [animation:word-in_1s_ease-out_500ms_both]"
+      ></span>
+      <span
+        aria-hidden="true"
+        class="estrela absolute bottom-[8%] left-[60%] text-xl text-rose [animation:word-in_1s_ease-out_650ms_both]"
       ></span>
     </div>
   </div>

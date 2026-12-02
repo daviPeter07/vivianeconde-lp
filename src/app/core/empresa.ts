@@ -1,8 +1,7 @@
 // Dados do Espaço da Vivi usados em mais de uma página.
 //
-// Confirmado com a cliente: faz entrega, não divulga horário e não tem e-mail.
-// A CONFIRMAR (fica fora do site até ter a resposta): bairros, taxa e prazo da entrega,
-// formas de pagamento e a história da loja.
+// Combinado com a cliente: o site mostra que faz entrega, sem horário, e-mail, formas de
+// pagamento, taxa ou prazo de entrega, nem história da loja (isso é tratado no WhatsApp).
 
 export const empresa = {
   nome: 'Espaço da Vivi',

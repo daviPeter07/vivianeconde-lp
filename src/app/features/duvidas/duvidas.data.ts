@@ -1,7 +1,6 @@
 import { contato, empresa, marcas } from '../../core/empresa';
 
-// Só perguntas com resposta confirmada. A CONFIRMAR com a cliente antes de entrar aqui:
-// formas de pagamento, bairros, taxa e prazo da entrega, trocas e embalagem de presente.
+// Só perguntas com resposta confirmada pela cliente.
 
 export const grupos = [
   {

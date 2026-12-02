@@ -1,7 +1,5 @@
-// Textos da página Sobre. Só o que se sabe pelo catálogo e pelos canais da loja.
-//
-// A CONFIRMAR com a cliente: como e quando a loja começou, se ela é consultora
-// oficial das marcas, se tem ponto físico. Quando vier, entra numa seção "Nossa história".
+// Textos da página Sobre. Só o que se sabe pelo catálogo e pelos canais da loja
+// (a cliente preferiu não contar a história da loja no site).
 
 /** O que a loja vende, a partir das categorias do catálogo. */
 export const linhas = [

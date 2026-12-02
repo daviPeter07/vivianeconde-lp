@@ -40,26 +40,20 @@
     <div class="order-1 lg:order-2">
       <h2 class="text-3xl font-medium text-vinho sm:text-4xl">Mande uma mensagem</h2>
       <form [formGroup]="form" (ngSubmit)="enviar()" class="mt-10 grid gap-8" novalidate>
-        <div class="grid gap-8 sm:grid-cols-2">
-          <div>
-            <label for="nome" class="campo-rotulo">Nome</label>
-            <input
-              id="nome"
-              formControlName="nome"
-              autocomplete="name"
-              placeholder="Seu nome"
-              class="campo"
-              [attr.aria-invalid]="invalido('nome')"
-              [attr.aria-describedby]="invalido('nome') ? 'erro-nome' : null"
-            />
-            @if (invalido('nome')) {
-              <p id="erro-nome" class="mt-2 text-sm text-destructive">Informe seu nome.</p>
-            }
-          </div>
-          <div>
-            <label for="bairro" class="campo-rotulo">Bairro (opcional)</label>
-            <input id="bairro" formControlName="bairro" placeholder="Seu bairro" class="campo" />
-          </div>
+        <div>
+          <label for="nome" class="campo-rotulo">Nome</label>
+          <input
+            id="nome"
+            formControlName="nome"
+            autocomplete="name"
+            placeholder="Seu nome"
+            class="campo"
+            [attr.aria-invalid]="invalido('nome')"
+            [attr.aria-describedby]="invalido('nome') ? 'erro-nome' : null"
+          />
+          @if (invalido('nome')) {
+            <p id="erro-nome" class="mt-2 text-sm text-destructive">Informe seu nome.</p>
+          }
         </div>
 
         <div>

@@ -20,7 +20,6 @@ export class Contato {
 
   protected readonly form = new FormGroup({
     nome: new FormControl('', { nonNullable: true, validators: obrigatorio }),
-    bairro: new FormControl('', { nonNullable: true }),
     assunto: new FormControl('', { nonNullable: true }),
     mensagem: new FormControl('', { nonNullable: true, validators: obrigatorio }),
   });
@@ -39,11 +38,10 @@ export class Contato {
       return;
     }
 
-    const { nome, bairro, assunto, mensagem } = this.form.getRawValue();
+    const { nome, assunto, mensagem } = this.form.getRawValue();
     const texto = [
       `Olá, Vivi! Meu nome é ${nome.trim()}.`,
       ...(assunto ? [`Assunto: ${assunto}`] : []),
-      ...(bairro.trim() ? [`Bairro: ${bairro.trim()}`] : []),
       '',
       mensagem.trim(),
     ].join('\n');

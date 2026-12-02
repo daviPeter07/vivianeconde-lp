@@ -6,7 +6,8 @@
 // robots.txt libera), uma requisição por segundo. Produto que não mudou desde a última
 // sincronização reaproveita a descrição já salva, então só os novos ou alterados abrem.
 //
-//   node scripts/sincronizar-catalogo.mjs            atualiza o catálogo
+//   node scripts/sincronizar-catalogo.mjs            atualiza o catálogo (toda semana, sozinho,
+//                                                    pelo .github/workflows/atualizar-catalogo.yml)
 //   node scripts/sincronizar-catalogo.mjs --cache d  guarda (e reaproveita) o HTML baixado em d/
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -114,7 +115,10 @@ async function main() {
   const vistos = new Set();
   let filtros = null;
   for (let pagina = 1; pagina <= MAXIMO_PAGINAS; pagina++) {
-    const props = propriedades(await baixar(`/?page=${pagina}`, `pages/${pagina}.html`), 'initialProducts');
+    const props = propriedades(
+      await baixar(`/?page=${pagina}`, `pages/${pagina}.html`),
+      'initialProducts',
+    );
     if (!props) throw new Error(`Página ${pagina} sem produtos: a loja mudou de formato?`);
     filtros ??= props.filters;
     const novos = props.initialProducts.filter((p) => !vistos.has(p.id));
@@ -141,9 +145,15 @@ async function main() {
     if (!detalhe) {
       const html = await baixar(`/produto/${p.id}`, `prod/${p.id}.html`);
       const info = propriedades(html, 'product')?.product ?? {};
-      const descricao = /<div class="product-description[^"]*">(.*?)<\/div><\/div><\/div>/s.exec(html);
+      const descricao = /<div class="product-description[^"]*">(.*?)<\/div><\/div><\/div>/s.exec(
+        html,
+      );
       const fotos = /"images":(\[.*?\]),"fallbackUrl"/.exec(payload(html));
-      const extras = fotos ? JSON.parse(fotos[1]).map((f) => f.url).filter(Boolean) : [];
+      const extras = fotos
+        ? JSON.parse(fotos[1])
+            .map((f) => f.url)
+            .filter(Boolean)
+        : [];
       detalhe = {
         descricao: descricao ? htmlParaTexto(descricao[1]) : '',
         fotos: [...new Set([p.image_url, ...extras].filter(Boolean))],
@@ -171,14 +181,28 @@ async function main() {
   }
   console.log(`\rProdutos: ${lista.length}/${lista.length} (${abertos} páginas abertas)`);
 
-  const catalogo = {
-    origem: LOJA,
-    sincronizadoEm: new Date().toISOString(),
+  const conteudo = {
     categorias: (filtros?.categories ?? []).map((c) => ({ id: c.id, nome: c.name })),
     marcas,
     produtos,
     detalhes,
   };
+  // Sem mudança na loja, o arquivo fica como está (nem a data muda), para não gerar commit à toa.
+  if (anterior) {
+    const { categorias, marcas: marcasAntes, produtos: antes, detalhes: detalhesAntes } = anterior;
+    const igual =
+      JSON.stringify({
+        categorias,
+        marcas: marcasAntes,
+        produtos: antes,
+        detalhes: detalhesAntes,
+      }) === JSON.stringify(conteudo);
+    if (igual) {
+      console.log('Nada mudou na loja desde a última sincronização.');
+      return;
+    }
+  }
+  const catalogo = { origem: LOJA, sincronizadoEm: new Date().toISOString(), ...conteudo };
   mkdirSync(dirname(ARQUIVO), { recursive: true });
   writeFileSync(ARQUIVO, JSON.stringify(catalogo, null, 1) + '\n');
   console.log(`Catálogo salvo em catalogo/produtos.json: ${produtos.length} produtos.`);

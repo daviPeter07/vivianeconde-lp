@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-02T18:12:01.536Z",
+ "sincronizadoEm": "2026-12-02T19:24:31.617Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,174 @@
   }
  ],
  "produtos": [
+  {
+   "id": 1456070,
+   "nome": "Egeo Choc High Desodorante Colônia 90ml",
+   "sku": "59436",
+   "preco": 165,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dmccghktld.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 2339826,
+   "nome": "Egeo Vanilla Ubesession Desodorante Colônia 90Ml",
+   "sku": "89653",
+   "preco": 165,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i2z1o4tyci.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 4,
+   "kit": false
+  },
+  {
+   "id": 1456097,
+   "nome": "Egeo Spicy Vibe Desodorante Colônia 90ml",
+   "sku": "84214",
+   "preco": 165,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6xyxd3crq3.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1452115,
+   "nome": "Egeo Red Desodorante Colônia 90ml",
+   "sku": "82690",
+   "preco": 165,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a5x70t7xih.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1452122,
+   "nome": "Egeo Hit Desodorante Colônia 90Ml",
+   "sku": "48700",
+   "preco": 165,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mhasqdgjar.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1452107,
+   "nome": "Egeo Dolce Illusion Desodorante Colônia 90ml",
+   "sku": "85054",
+   "preco": 165,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7zi1q6ap7u.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1456090,
+   "nome": "Egeo Dolce Desodorante Colônia 90ml",
+   "sku": "82688",
+   "preco": 165,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jn0o5skcsb.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1456076,
+   "nome": "Egeo Cogu Desodorante Colônia 90ml",
+   "sku": "87139",
+   "preco": 160,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x9meuonoao.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1696955,
+   "nome": "Egeo Choc Desodorante Colônia 90ml",
+   "sku": "82689",
+   "preco": 165,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/edcaor7sjh.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1829706,
+   "nome": "Desodorante Body Spray Egeo Blue 100ml",
+   "sku": "73367",
+   "preco": 52.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kmurvwhewa.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1572034,
+   "nome": "Egeo Bomb Black Desodorante Colônia 90Ml",
+   "sku": "82685",
+   "preco": 164.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yffdue5wnl.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 1486979,
+   "nome": "Egeo Blue Desodorante Colônia 90ml",
+   "sku": "82686",
+   "preco": 164.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h26u2j5r8g.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1510251,
+   "nome": "Egeo Original Desodorante Colônia 90ml",
+   "sku": "49812",
+   "preco": 164.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cm10iepxjh.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461987,
+   "nome": "Refil Celebre Sua Força Desodorante Colônia Masculino 100ml",
+   "sku": "83211",
+   "preco": 82.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yqtb79fwqt.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 3399572,
    "nome": "Egeo Melancia Desodorante Colônia 90Ml",
@@ -1291,18 +1459,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oylc01vdcw.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1456097,
-   "nome": "Egeo Spicy Vibe Desodorante Colônia 90ml",
-   "sku": "84214",
-   "preco": 150,
-   "precoOriginal": 165,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6xyxd3crq3.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
    "estoque": 1,
    "kit": false
   },
@@ -3224,18 +3380,6 @@
    "categoriaId": 60058,
    "marcaId": 1,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 2339826,
-   "nome": "Egeo Vanilla Ubesession Desodorante Colônia 90Ml",
-   "sku": "89653",
-   "preco": 160,
-   "precoOriginal": 165,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i2z1o4tyci.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 4,
    "kit": false
   },
   {
@@ -8795,30 +8939,6 @@
    "kit": true
   },
   {
-   "id": 1456076,
-   "nome": "Egeo Cogu Desodorante Colônia 90ml",
-   "sku": "87139",
-   "preco": 110,
-   "precoOriginal": 160,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x9meuonoao.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1456070,
-   "nome": "Egeo Choc High Desodorante Colônia 90ml",
-   "sku": "59436",
-   "preco": 110,
-   "precoOriginal": 160,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dmccghktld.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 1572264,
    "nome": "Body Splash Desodorante Colônia Cuide-Se Bem Deleite Caramelizado 200Ml",
    "sku": "90219",
@@ -14291,18 +14411,6 @@
    "kit": false
   },
   {
-   "id": 1696955,
-   "nome": "Egeo Choc Desodorante Colônia 90ml",
-   "sku": "82689",
-   "preco": 160,
-   "precoOriginal": 165,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/edcaor7sjh.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 2407488,
    "nome": "Kit Presente Glamour Secrets Black (2 Itens)",
    "sku": "89311",
@@ -15209,30 +15317,6 @@
    "preco": 290,
    "precoOriginal": 310,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i7wgahbk72.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1452122,
-   "nome": "Egeo Hit Desodorante Colônia 90Ml",
-   "sku": "48700",
-   "preco": 150,
-   "precoOriginal": 160,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mhasqdgjar.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1456090,
-   "nome": "Egeo Dolce Desodorante Colônia 90ml",
-   "sku": "82688",
-   "preco": 160,
-   "precoOriginal": 165,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jn0o5skcsb.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 1,
@@ -23279,18 +23363,6 @@
    "kit": false
   },
   {
-   "id": 1829706,
-   "nome": "Desodorante Body Spray Egeo Blue 100ml",
-   "sku": "73367",
-   "preco": 50,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kmurvwhewa.jpg",
-   "categoriaId": 60053,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1456371,
    "nome": "Coffee Woman Duo Desodorante Colônia 100ml",
    "sku": "73613",
@@ -26471,18 +26543,6 @@
    "kit": false
   },
   {
-   "id": 1572034,
-   "nome": "Egeo Bomb Black Desodorante Colônia 90Ml",
-   "sku": "82685",
-   "preco": 160,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yffdue5wnl.jpg",
-   "categoriaId": 60053,
-   "marcaId": 7,
-   "estoque": 3,
-   "kit": false
-  },
-  {
    "id": 1572013,
    "nome": "Sabonete Em Barra Cuide-Bem Cereja Livre 2X80G",
    "sku": "51231",
@@ -27920,18 +27980,6 @@
    "categoriaId": 60053,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1510251,
-   "nome": "Egeo Original Desodorante Colônia 90ml",
-   "sku": "49812",
-   "preco": 160,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cm10iepxjh.jpg",
-   "categoriaId": 60053,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -29504,18 +29552,6 @@
    "categoriaId": 60308,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1486979,
-   "nome": "Egeo Blue Desodorante Colônia 90ml",
-   "sku": "82686",
-   "preco": 160,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h26u2j5r8g.jpg",
-   "categoriaId": 60053,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -32027,18 +32063,6 @@
    "kit": false
   },
   {
-   "id": 1461987,
-   "nome": "Refil Celebre Sua Força Desodorante Colônia Masculino 100ml",
-   "sku": "83211",
-   "preco": 75,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yqtb79fwqt.jpg",
-   "categoriaId": 60053,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1461985,
    "nome": "Refil Clash Desodorante Colônia 100Ml",
    "sku": "50678",
@@ -32651,30 +32675,6 @@
    "kit": false
   },
   {
-   "id": 1452115,
-   "nome": "Egeo Red Desodorante Colônia 90ml",
-   "sku": "82690",
-   "preco": 160,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a5x70t7xih.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1452107,
-   "nome": "Egeo Dolce Illusion Desodorante Colônia 90ml",
-   "sku": "85054",
-   "preco": 160,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7zi1q6ap7u.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 1455346,
    "nome": "Desodorante hidratante corporal perfumado una artisan",
    "sku": "140595",
@@ -33024,21 +33024,21 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/7zi1q6ap7u.jpg"
    ],
-   "atualizadoEm": "2026-04-03T18:28:31.692Z"
+   "atualizadoEm": "2026-12-02T19:17:20.486Z"
   },
   "1452115": {
    "descricao": "Fragrância feminina que esbanja sensualidade com o cheiro licoroso do Rum e o doce das frutas e das flores.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/a5x70t7xih.jpg"
    ],
-   "atualizadoEm": "2026-04-03T18:31:39.120Z"
+   "atualizadoEm": "2026-12-02T19:18:45.636Z"
   },
   "1452122": {
    "descricao": "Fragrância irresistível com explosão de Frutas Amarelas, o doce do Pêssego e Madeiras Cremosas.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/mhasqdgjar.jpg"
    ],
-   "atualizadoEm": "2026-08-05T05:12:40.525Z"
+   "atualizadoEm": "2026-12-02T19:18:36.073Z"
   },
   "1452365": {
    "descricao": "O Condicionador Hidratante Tododia Maçã Verde e Aloe Vera promove uma hidratação profunda e sem pesar. Sua textura cremosa desliza entre os fios, deixando eles soltinhos e brilhantes. Tododia é dia de cuidar dos seus cabelos com produtos gostosos e fragrâncias deliciosas que trazem bem-estar para sua rotina de um jeito simples e descomplicado. Essa linha conta com a exclusiva Tecnologia Prebiótica, que cuida da raiz às pontas.",
@@ -33183,28 +33183,28 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/dmccghktld.jpg"
    ],
-   "atualizadoEm": "2026-09-19T15:36:02.295Z"
+   "atualizadoEm": "2026-12-02T19:19:56.336Z"
   },
   "1456076": {
    "descricao": "Conheça o mundo surreal de Egeo Cogu, a primeira fragrância do mundo criada com cogumelo Boletus edulis*",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/x9meuonoao.jpg"
    ],
-   "atualizadoEm": "2026-09-19T15:36:27.809Z"
+   "atualizadoEm": "2026-12-02T19:16:35.098Z"
   },
   "1456090": {
    "descricao": "A fragrância feminina que é tão irresistível quanto um doce te convida a seduzir com um toque de diversão.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/jn0o5skcsb.jpg"
    ],
-   "atualizadoEm": "2026-08-05T05:12:23.304Z"
+   "atualizadoEm": "2026-12-02T19:17:08.960Z"
   },
   "1456097": {
    "descricao": "Fragrância masculina que traz a doçura da baunilha artesanal combinada ao toque picante da Pimenta Preta. Compre online e receba rápido!",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/6xyxd3crq3.jpg"
    ],
-   "atualizadoEm": "2026-11-24T03:25:02.217Z"
+   "atualizadoEm": "2026-12-02T19:19:04.680Z"
   },
   "1456102": {
    "descricao": "Fragrância feminina que traz a doçura da baunilha artesanal combinada ao toque picante da Pimenta Rosa.",
@@ -33918,7 +33918,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/yqtb79fwqt.jpg"
    ],
-   "atualizadoEm": "2026-04-03T21:47:22.878Z"
+   "atualizadoEm": "2026-12-02T19:08:55.144Z"
   },
   "1461996": {
    "descricao": "Ideal para usar no banho, entrega nutrição profunda com óleos de Quinoa e Amêndoas, além de perfumação.",
@@ -36375,7 +36375,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/h26u2j5r8g.jpg"
    ],
-   "atualizadoEm": "2026-04-08T21:20:48.718Z"
+   "atualizadoEm": "2026-12-02T19:10:06.430Z"
   },
   "1486996": {
    "descricao": "O Antitranspirante Aerosol Cuide-se Bem Zero Alumínio garante proteção, perfumação e hidratação para pele.",
@@ -37642,7 +37642,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/cm10iepxjh.jpg"
    ],
-   "atualizadoEm": "2026-04-13T15:26:56.082Z"
+   "atualizadoEm": "2026-12-02T19:09:50.100Z"
   },
   "1510266": {
    "descricao": "O Malbec Sport Desodorante Colônia envolve sua pele com uma fragrância suave e inesquecível diariamente.",
@@ -39049,7 +39049,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/yffdue5wnl.jpg"
    ],
-   "atualizadoEm": "2026-04-22T20:11:02.465Z"
+   "atualizadoEm": "2026-12-02T19:10:38.568Z"
   },
   "1572076": {
    "descricao": "Sem lágrimas e com o cheirinho Boti Baby que você já conhece, condiciona os cabelos com suavidade.",
@@ -39973,7 +39973,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/edcaor7sjh.jpg"
    ],
-   "atualizadoEm": "2026-08-13T22:22:54.752Z"
+   "atualizadoEm": "2026-12-02T19:12:13.429Z"
   },
   "1696991": {
    "descricao": "O dulçor da rosa e do algodão doce de framboesa segregado na versão fragrância do seu batom favorito.",
@@ -41233,7 +41233,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/kmurvwhewa.jpg"
    ],
-   "atualizadoEm": "2026-06-01T14:19:11.333Z"
+   "atualizadoEm": "2026-12-02T19:11:09.677Z"
   },
   "1829724": {
    "descricao": "O Desodorante Antitranspirante Aerosol Eudora tem proteção prolongada por até 48 horas e fragrância única.",
@@ -45275,7 +45275,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/i2z1o4tyci.jpg"
    ],
-   "atualizadoEm": "2026-11-09T22:30:15.840Z"
+   "atualizadoEm": "2026-12-02T19:19:37.284Z"
   },
   "2339917": {
    "descricao": "O cheiro da baunilha roxa que promete ser a nova obsessão do brasil, para quem ama baunilha e matchá!",

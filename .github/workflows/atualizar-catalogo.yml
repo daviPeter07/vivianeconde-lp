@@ -1,0 +1,44 @@
+# Toda segunda-feira de manhã, atualiza o catálogo com a loja da Vivi no Estoque Próprio.
+# Se algo mudou (preço, estoque, produto novo), faz o commit em catalogo/produtos.json, e a
+# Vercel publica o site de novo sozinha. Também dá para rodar na mão, na aba Actions.
+name: Atualizar catálogo
+
+on:
+  schedule:
+    # 10h UTC = 6h em Manaus
+    - cron: '0 10 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-catalogo
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # O script só usa o Node, sem dependências do projeto.
+      - name: Sincronizar com a loja
+        run: node scripts/sincronizar-catalogo.mjs
+
+      - name: Salvar se mudou
+        run: |
+          if git diff --quiet -- catalogo/produtos.json; then
+            echo "Catálogo sem mudanças."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogo/produtos.json
+          git commit -m "chore: atualiza o catálogo da loja"
+          git push

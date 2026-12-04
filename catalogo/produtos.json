@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-03T21:20:09.764Z",
+ "sincronizadoEm": "2026-12-04T10:54:54.220Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,18 @@
   }
  ],
  "produtos": [
+  {
+   "id": 3265643,
+   "nome": "Creme Hidratante Desodorante Corporal Eudora Noir 250G",
+   "sku": "88687",
+   "preco": 100,
+   "precoOriginal": 119.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9lfc8vq3wv.jpg",
+   "categoriaId": 60056,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 3078366,
    "nome": "Kit Lily L'or",
@@ -2886,18 +2898,6 @@
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/el41osm5di.jpg",
    "categoriaId": 60063,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3265643,
-   "nome": "Creme Hidratante Desodorante Corporal Eudora Noir 250G",
-   "sku": "88687",
-   "preco": 91.9,
-   "precoOriginal": 119.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9lfc8vq3wv.jpg",
-   "categoriaId": 60056,
    "marcaId": 5,
    "estoque": 1,
    "kit": false
@@ -7771,7 +7771,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ycb0a018ua.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9955,7 +9955,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -51267,7 +51267,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/9lfc8vq3wv.jpg"
    ],
-   "atualizadoEm": "2026-11-18T19:13:20.958Z"
+   "atualizadoEm": "2026-12-03T23:59:53.194Z"
   },
   "3265690": {
    "descricao": "O Batom Cremoso Eudora Metals traz uma combinação entre luxo e sofisticação para você brilhar! Inspirada na tendência do mix de metais ouro e prata, ela transforma sua maquiagem em uma verdadeira jóia.Pensada para realçar a beleza única dos seus lábios, a cor nude do Batom Cremoso Glam Metals une atemporalidade à sofisticação do ouro 24K, proporcionando um acabamento elegante e hidratante para você brilhar em qualquer ocasião.Sua fórmula exclusiva, enriquecida com ouro 24K, desliza suavemente nos lábios, proporcionando hidratação que dura por até 5 horas e um acabamento natural hidratante que realça a beleza natural dos seus lábios. Mais que um batom, Vermelho Precioso Glam Metals é um tratamento sofisticado para seus lábios:Possui fórmula infundida com ouro 24kPromove lábios hidratados e confortáveis Vem em embalagem com duplo acabamento dourado e prataÉ Vegano e Cruelty Free, porque beleza e consciência andam juntasSua embalagem poderosa, de duplo acabamento dourado e prateado, reflete a beleza única do brilho dos metais que você encontra dentro dela. Experimente a sensação única de vestir seus lábios com uma jóia da maquiagem Eudora Glam.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",

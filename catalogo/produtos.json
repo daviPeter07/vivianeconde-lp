@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-04T10:54:54.220Z",
+ "sincronizadoEm": "2026-12-04T22:58:25.724Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,222 @@
  ],
  "produtos": [
   {
+   "id": 3393211,
+   "nome": "Kit Presente Natal Loções Corporais Nativa Spa (3 itens)",
+   "sku": "97260",
+   "preco": 40,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1474027,
+   "nome": "Refil Creme Acetinado Hidratante Desodorante Corporal Lily 200g",
+   "sku": "48062",
+   "preco": 100,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3420529,
+   "nome": "Desodorante Antitranspirante Aerosol Men Clinical Ultra Protect 90G/150Ml",
+   "sku": "47149",
+   "preco": 39.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eci2j13anp.jpg",
+   "categoriaId": 60308,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3420520,
+   "nome": "Kit Presente Natal Cuide-Se Bem Rosa E Algodão (2 Itens)",
+   "sku": "97418",
+   "preco": 34.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g3n207oauh.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3420512,
+   "nome": "Kit Presente Malbec Cuidados (2 Itens)",
+   "sku": "97417",
+   "preco": 49.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dnu3xuwb5k.jpg",
+   "categoriaId": 60060,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3420505,
+   "nome": "Kit Presente Natal Nativa Spa Ameixa (2 Itens)",
+   "sku": "97261",
+   "preco": 29.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r9fonyjmkb.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3420482,
+   "nome": "Óleo Em Creme Siàge Nutri Acid.Complex 30Ml",
+   "sku": "88641",
+   "preco": 25.99,
+   "precoOriginal": 29.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9ny0kj0x01.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3420437,
+   "nome": "Antitranspirante Desodorante Roll-On Quasar Blue 55Ml",
+   "sku": "53680",
+   "preco": 20.9,
+   "precoOriginal": 29.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kj7ju64w93.jpg",
+   "categoriaId": 60308,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3420426,
+   "nome": "Sérum Facial Hidramake Drops Niina Secrets Skin 30Ml",
+   "sku": "90083",
+   "preco": 71.9,
+   "precoOriginal": 89.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/km7tvxpgid.jpg",
+   "categoriaId": 60066,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3420409,
+   "nome": "Loção Desodorante Hidratante Corporal Men 200Ml",
+   "sku": "56028",
+   "preco": 34.9,
+   "precoOriginal": 42.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/toiqo1ewh9.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3420324,
+   "nome": "Protetor Solar Facial Em Bastão Fps 80 Boti Sun Antioleosidade 12G",
+   "sku": "88045",
+   "preco": 87.9,
+   "precoOriginal": 109.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/97d4rzpcr9.jpg",
+   "categoriaId": 60068,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3420317,
+   "nome": "Protetor Solar Facial Em Bastão Fps 80 Boti Sun Antissinais 12G",
+   "sku": "85956",
+   "preco": 87.9,
+   "precoOriginal": 109.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/van56wy39h.jpg",
+   "categoriaId": 60068,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3420286,
+   "nome": "Loção Hidratante Desodorante Corporal Cuide-Se Bem Nuvem 200Ml",
+   "sku": "88689",
+   "preco": 56.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hfd800bea9.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461853,
+   "nome": "Creme Hidratante Desodorante Corporal Floratta Gold 200ml",
+   "sku": "71807",
+   "preco": 69.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1on1mslie7.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461818,
+   "nome": "Body Spray Desodorante Floratta Flores Secretas 100ml",
+   "sku": "85482",
+   "preco": 38.9,
+   "precoOriginal": 52.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7o1hz5c6w.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461883,
+   "nome": "Floratta Flores Secretas Desodorante Colônia 75ml",
+   "sku": "48307",
+   "preco": 175,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2n75abi8v9.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1722022,
+   "nome": "Floratta Romance de Verão Desodorante Colônia 75ml",
+   "sku": "58372",
+   "preco": 175,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uwr68aq0w0.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461873,
+   "nome": "Floratta Gold Desodorante Colônia 75ml",
+   "sku": "48315",
+   "preco": 175,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fdsz56u89j.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
    "id": 3265643,
    "nome": "Creme Hidratante Desodorante Corporal Eudora Noir 250G",
    "sku": "88687",
@@ -211,7 +427,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d5l375stc2.jpg",
    "categoriaId": 60308,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -563,18 +779,6 @@
    "kit": false
   },
   {
-   "id": 1474027,
-   "nome": "Refil Creme Acetinado Hidratante Desodorante Corporal Lily 200g",
-   "sku": "48062",
-   "preco": 99.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1474047,
    "nome": "Refil Creme Acetinado Hidratante Desodorante Corporal Lily Lumière 250g",
    "sku": "80849",
@@ -643,7 +847,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fpm6jq2j1w.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -655,7 +859,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8rsudrwsns.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1076,18 +1280,6 @@
    "categoriaId": 60056,
    "marcaId": 7,
    "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 3393211,
-   "nome": "Kit Presente Natal Loções Corporais Nativa Spa (3 itens)",
-   "sku": "97260",
-   "preco": 0,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg",
-   "categoriaId": 60061,
-   "marcaId": 7,
-   "estoque": 3,
    "kit": false
   },
   {
@@ -2971,7 +3163,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0heoca3wu6.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5251,7 +5443,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/da1cncetf7.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 5,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -6863,18 +7055,6 @@
    "kit": false
   },
   {
-   "id": 1461873,
-   "nome": "Floratta Gold Desodorante Colônia 75ml",
-   "sku": "51448",
-   "preco": 165,
-   "precoOriginal": 175,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fdsz56u89j.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 2816370,
    "nome": "PRESENTE AVENGERS C/ GARRAFA",
    "sku": "202087",
@@ -7663,7 +7843,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y8tom5rep6.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -8671,7 +8851,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9obwyx12vp.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 8,
+   "estoque": 7,
    "kit": false
   },
   {
@@ -8923,7 +9103,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k9q2b1s7s8.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -9007,7 +9187,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w6h1omh2zw.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -9955,7 +10135,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -10951,7 +11131,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lph83f27r8.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -11875,7 +12055,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yagpv8uwpu.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -12571,7 +12751,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gceejq6df4.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -13435,7 +13615,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vcejdaiu4n.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13543,7 +13723,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zt8mg5fsj4.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13567,7 +13747,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4zzk85ku5t.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13751,18 +13931,6 @@
    "kit": false
   },
   {
-   "id": 1461853,
-   "nome": "Creme Hidratante Desodorante Corporal Floratta Gold 200ml",
-   "sku": "71807",
-   "preco": 55.9,
-   "precoOriginal": 69.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1on1mslie7.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1473830,
    "nome": "Creme Acetinado Hidratante Desodorante Elysée Nuit 250G",
    "sku": "48645",
@@ -13928,18 +14096,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 3,
-   "kit": false
-  },
-  {
-   "id": 1461818,
-   "nome": "Body Spray Desodorante Floratta Flores Secretas 100ml",
-   "sku": "84057",
-   "preco": 52.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7o1hz5c6w.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -14995,7 +15151,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bvcau8nc4p.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15599,18 +15755,6 @@
    "kit": false
   },
   {
-   "id": 1722022,
-   "nome": "Floratta Romance de Verão Desodorante Colônia 75ml",
-   "sku": "55659",
-   "preco": 150,
-   "precoOriginal": 175,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uwr68aq0w0.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1461860,
    "nome": "Floratta Love Flower Desodorante Colônia 75Ml",
    "sku": "79416",
@@ -15620,18 +15764,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1461883,
-   "nome": "Floratta Flores Secretas Desodorante Colônia 75ml",
-   "sku": "48307",
-   "preco": 160,
-   "precoOriginal": 175,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2n75abi8v9.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
    "kit": false
   },
   {
@@ -16399,7 +16531,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tjewy3sc0e.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16663,7 +16795,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jkv5ka9wps.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -17635,7 +17767,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4f0jdg7os.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -20419,7 +20551,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4jincmeaz.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21955,7 +22087,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wetnklqe04.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -22123,7 +22255,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xjjd52m5zb.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -23215,7 +23347,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mjjo8bpzb3.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -23731,7 +23863,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jzysyxw1be.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -23767,7 +23899,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r3k77l8t5z.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24631,7 +24763,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jf480e1wdn.jpg",
    "categoriaId": 60063,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -26047,7 +26179,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lqtfekd91f.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -27079,7 +27211,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zb3pgtk1e9.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -27151,7 +27283,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h5kqirgo21.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -28627,7 +28759,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2zukmatv74.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -32143,7 +32275,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r41cmrkro0.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32227,7 +32359,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/346tn5gdl2.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -32419,7 +32551,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wrqk6failt.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -32611,7 +32743,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4n3h2zrsb2.jpg",
    "categoriaId": null,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -33711,7 +33843,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/7o1hz5c6w.jpg"
    ],
-   "atualizadoEm": "2026-08-17T16:30:14.866Z"
+   "atualizadoEm": "2026-12-04T15:23:52.419Z"
   },
   "1461821": {
    "descricao": "Perfumação leve e refrescante com a sofisticação do Chipre de LunaLeve com você a sensação de frescor e viva sem vergonha de ser você mesma. Luna valoriza todos os jeitos de ser mulher e convida você a expressar sua beleza de forma livre e autêntica. Uma interpretação brasileira de muita personalidade para o Chipre, caminho olfativo que é um clássico mundial. Seu tradicional fundo amadeirado se mistura à vibração das frutas vermelhas e ganha um toque floral super feminino e brilhante, resultando em uma fragrância alegre e icônica.\n\nBenefícios:\n\n•Perfumação leve e refrescante;\n\n•Fragrância sofisticada e intensa;\n\n•Ideal para manter você perfumada no dia a dia;\n\n•Body Splash exclusivo;\n\n•Combinado com a colônia, potencializa a fragrância.\n\nConteúdo: 200 ml.",
@@ -33753,7 +33885,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/1on1mslie7.jpg"
    ],
-   "atualizadoEm": "2026-08-17T17:09:42.389Z"
+   "atualizadoEm": "2026-12-04T15:24:22.482Z"
   },
   "1461860": {
    "descricao": "Floratta Love Flower é uma fragrância Floral Amadeirada, que traduz o romantismo e a ousadia em sua essência.\n\nSuas notas trazem o frescor solar do Orvalho da manhã com um cocktail de Cítricos, que cedem espaço à ousadia da Magnólia, da Rosa e da Frésia, encontrando um fundo levemente adocicado, próprio do Patchouli.\n\nO buquê de flores forma uma fragrância feminina inconfundível semelhante ao de uma flor do Caribe, Butterfly Flower, conhecida por carregar em suas pétalas mensagens secretas de amor.\n\nPara potencializar a perfumação desse desodorante colônia, experimente aplicar junto com o Creme Hidratante Desodorante Corporal Floratta Love Flower. Você vai amar o resultado!\n\nNenhum produto O Boticário é testado em animais, ou seja, este item possui o selo Cruelty Free.\n\nFamília Olfativa: Floral Amadeirada",
@@ -33781,14 +33913,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/fdsz56u89j.jpg"
    ],
-   "atualizadoEm": "2026-10-11T18:16:45.904Z"
+   "atualizadoEm": "2026-12-04T15:21:00.159Z"
   },
   "1461883": {
    "descricao": "Floratta Flores Secretas é ideal para encher os dias da mulher romântica com uma fragrância mega delicada.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/2n75abi8v9.jpg"
    ],
-   "atualizadoEm": "2026-08-05T05:15:33.157Z"
+   "atualizadoEm": "2026-12-04T15:22:14.243Z"
   },
   "1461884": {
    "descricao": "Fragrância feminina delicada e marcante da família olfativa Chipre Floral Ambarado. Um verdadeiro convite para dizer sim à simplicidade do amor! Compre Online!",
@@ -34803,7 +34935,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:47:38.689Z"
+   "atualizadoEm": "2026-12-04T17:40:32.696Z"
   },
   "1474037": {
    "descricao": "sua pele restaurada e hidratada por até 72 horas.\n\n• novo Natura Ekos Andiroba, mesma fragrância e textura, mais potência para a sua pele\n\n• versão refil mais econômica e sustentável\n\n• 70% afirmam aliviar a sensação de cansaço no corpo*\n\n• 55% afirmam aliviar a sensação de inchaço no corpo*\n\n• pele mais nutrida e com aspecto saudável\n\n• textura cremosa e rápida absorção\n\n• proporciona um ritual de cuidado e bem estar prazeroso\n\n• rica em óleo bruto de andiroba\n\n• perfuma a pele com notas verdes e frescas\n\n*estudo realizado com 120 consumidores após 7 dias de uso do produto.\n\nvocê poderá receber o produto com a embalagem antiga, mediante disponibilidade de estoque.",
@@ -40452,7 +40584,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/uwr68aq0w0.jpg"
    ],
-   "atualizadoEm": "2026-08-05T05:16:37.470Z"
+   "atualizadoEm": "2026-12-04T15:21:41.018Z"
   },
   "1722050": {
    "descricao": "O Creme Hidratante Desodorante Corporal Floratta Rose oferece hidratação e envolve a pele com delicadeza.",
@@ -52007,7 +52139,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg"
    ],
-   "atualizadoEm": "2026-12-01T21:43:21.876Z"
+   "atualizadoEm": "2026-12-04T21:47:03.753Z"
   },
   "3393342": {
    "descricao": "Creme corporal com fragrância árabe fiel ao EDP Hadiya: textura encorpada, rápida absorção e hidratação poderosa.",
@@ -52078,6 +52210,83 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/g84ex7cszg.jpg"
    ],
    "atualizadoEm": "2026-12-03T14:23:41.955Z"
+  },
+  "3420286": {
+   "descricao": "A Loção Hidratante Desodorante Corporal Cuide-se Bem Nuvem deixa sua pele macia, hidratada e envolta em uma fragrância pura e delicada.Com nova fórmula ainda mais fácil de espalhar, a loção corporal entrega maciez para sua pele ema uma fragrância irresistível e confortável como a Nuvem, garantindo um momento de autocuidado incrível em meio a sua rotina.Confira todos os benefícios:-Hidratação por até 48 horas;-Com Manteiga de Karité;-Textura leve; -Rápida absorção;-Não gruda na pele;-Nutrição imediata;-94% de ingredientes naturais.Ideal para ser usado após o banho ou quando você precisa recuperar a maciez de sua pele, essa loção corporal Cuide-se Bem é a resposta certa para um momento incrível de autocuidado.SOBRE A LINHAHidratação com benefícios que vão além do básico para trazer leveza à rotina. Com fragrâncias envolventes, os produtos da linha Cuide-se Bem promovem a hidratação que você precisa com ativos que cuidam de sua pele.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/hfd800bea9.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:32:10.262Z"
+  },
+  "3420317": {
+   "descricao": "O Boticário acredita que o sol é para todos. E a proteção também! O Protetor Solar Facial Em Bastão FPS 80 Boti Sun Antissinais será seu aliado contra o fotoenvelhecimento e outros problemas relacionados à exposição ao sol. Com ação antissinais, diminui os sinais visíveis de envelhecimento, prevenindo rugas e linhas de expressão e minimiza a perda de firmeza e colágeno causados pelo sol.O protetor solar facial bastão é uma solução prática, portátil e indispensável para o cuidadodiário. Com formato compacto, cabe na bolsa, mochila ou nécessaire e facilita a reaplicação ao longo da rotina.O que é Invisible Adapt?Em uma textura aveludada, possui um acabamento 100% invisível. Você não vai esquecer de passar, vai esquecer que passou! Além disso, não muda a cor natural da sua pele, não importa o tom, afinal, toda pele brasileira precisa de proteção. Ideal para ser usado todos os dias, dentro e fora de casa, o protetor solar Boti.Suné o que faltava para completar a sua rotina de proteção e cuidado com o seu rosto. Confira mais benefícios:-Alta proteção: UVA+UVB+Antioxidante;-Preserva o colágeno; -Não deixa a pele esbranquiçada; - Resistente à àgua e ao suor;- Toque seco-Não esfarela.SOBRE BOTI.SUNA linha Boti. Sun é especialista em cuidado diário e proteção para a pele exposta a raios solares em ambientes externos e internos. Com alta proteção, além de pensar no que a pele brasileira necessita, também pensa no meio ambiente. Boti.Sun é proteção no tom do Brasil. Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/van56wy39h.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:37:33.394Z"
+  },
+  "3420324": {
+   "descricao": "O Boticário acredita que o sol é para todos. E a proteção também! O Protetor Solar Facial Em Bastão FPS 80 Boti Sun Antioleosidade será seu aliado contra o fotoenvelhecimento e outros problemas relacionados à exposição ao sol. Reduz a oleosidade da pele , não obstrui os poros, e é ideal para peles mistas e oleosas. Confira mais benefícios: - Muita Alta proteção: UVA+UVB+;- Controla a oleosidade ao longo do dia;-Não deixa a pele esbranquiçada; - Resistente à àgua e ao suor;-Toque seco; - Ultraleve- Sensação de pele limpa- Não esfarela.﻿O protetor solar facial bastão é uma solução prática, portátil e indispensável para o cuidadodiário. Com formato compacto, cabe na bolsa, mochila ou nécessaire e facilita a reaplicação ao longo da rotina.O que é Invisible Adapt?Protetor com efeito mate, possui um acabamento 100% invisível. Você não vai esquecer de passar, vai esquecer que passou! Além disso, não muda a cor natural da sua pele, não importa o tom, afinal, toda pele brasileira precisa de proteção.Com a tecnologia exclusiva de proteção Sonnenstrahl, combina Biopeptídeos + potentes filtros solares para entregar alta proteção contra os raios UVB, UVA, além de proteção antioxidante, combate aos radicais livres, efeito antipoluição.Ideal para ser usado todos os dias, dentro e fora de casa, o protetor solar Boti.Sun stick é o que faltava para completar a sua rotina de proteção e cuidado com o seu rosto. SOBRE BOTI.SUNA linha Boti. Sun é especialista em cuidado diário e proteção para a pele exposta a raios solares em ambientes externos e internos. Com alta proteção, além de pensar no que a pele brasileira necessita, também pensa no meio ambiente. Boti.Sun é proteção no tom do Brasil. Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/97d4rzpcr9.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:38:20.337Z"
+  },
+  "3420409": {
+   "descricao": "Men leva o cuidado sem enrolação para outros momentos da rotina do homem. A Loção Desodorante Hidratante Corporal Men tem fórmula de alto desempenho, ideal para quem pratica esportes.-Textura leve e não pegajosa;-Rápida absorção e fácil de aplicar;-Hidrata por até 48 horas; -Desodoriza a pele;-Não acumula nos pelos.-Fragrância fresca Fougére Aromático.Completo, descomplicado e prático. Ideal para o homem autêntico que não abre mão do autocuidado.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/toiqo1ewh9.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:46:14.930Z"
+  },
+  "3420426": {
+   "descricao": "Conquistar uma maquiagem impecável começa por uma rotina de cuidados faciais focada em uma preparação profunda da pele. O Sérum Facial Hidramake Drops apresenta uma fórmula inovadora, desenvolvida para potencializar a hidratação e preparar a pele para uma make mais uniforme e duradoura. Desenvolvido para potencializar sua rotina de cuidados faciais, este sérum facial hidratante penetra rapidamente na pele devido à sua textura fluida e de rápida absorção.Atua preenchendo as linhas finas de expressão e suavizando a textura do rosto desde o primeiro uso, deixando a pele macia, radiante e preparada para receber a base, diminuindo a aparência de poros.Quais são os benefícios?Hidratação prolongada por até 24 horas;Ameniza a aparência de rugas e linhas finas;Diminui a aparência de poros;Uniformiza a pele, deixando-a lisa e macia;Textura leve, ideal para pele oleosa;Fórmula não comedogênica.O que o Sérum Hidramake Drops faz pela sua pele?Sua alta performance é impulsionada por um complexo exclusivo de 8 tipos de ácido hialurônico, que reabastece os níveis de água da pele de dentro para fora, promovendo um efeito firmador e radiante. A nova Tecnologia Skin Secrets conta com Hydra Colágeno + Niacinamida, uma combinação exclusiva para fórmulas de Niina. Produtos que hidratam na medida certa e revelam o segredinho para o glow natural da rotina pré e pós-make especial da Niina Secrets.Dica da Niina: \"O Hidramake Drops cuida da pele no dia a dia, garantindo maciez e aquele glow natural que a gente amaaa! Seja para um look full make ou no estilo clean girl, aplique de 3 a 4 gotas no rosto para garantir uma maquiagem impecável\".Eudora e Niina Secrets, uma linha completa em co-criação com as Secretas.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/km7tvxpgid.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:48:31.779Z"
+  },
+  "3420437": {
+   "descricao": "Ideal para a correria da rotina, o Antitranspirante Desodorante Roll-On Quasar Blue oferece proteção e perfumação para a sua pele. Com dupla eficácia, este desodorante roll-on combate os odores e o excesso de transpiração com até 48 horas de proteção e fragrância de olfativo Fougére Fresco. Formulado com um complexo de óleos essenciais e mentol, que proporciona uma sensação de frescor nas axilas, o Desodorante Quasar Blue te protege enquanto te refresca no dia a dia.Compacto e prático de carregar para todos os lugares, o Antitranspirante Desodorante Roll-On Quasar Blue vai ser seu aliado em uma vida com mais autocuidado.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/kj7ju64w93.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:49:50.965Z"
+  },
+  "3420482": {
+   "descricao": "O Óleo em Creme Siàge Nutri Acid.Complex, de Eudora, é um finalizador e tratamento intensivo formulado com Blend de Ácidos e Óleos Nutritivos, indicado para cabelos ressecados, porosos e elásticos que buscam restauração instantânea da hidratação natural. Sua fórmula atua da cutícula até o córtex para nutrir intensamente em apenas 20 segundos*. A performance de alta tecnologia garante fios 57% mais nutridos no 1º uso* e redução de 49% na quebra*, entregando brilho, maciez, proteção térmica de até 230°C e ação antirressecamento. Para quem é indicado o Óleo em Creme Siàge Nutri Acid.Complex? É ideal para quem tem fios ressecados, elásticos, com frizz em excesso ou porosos e necessita de reposição lipídica diária ou noturna sem pesar. Como usar o Óleo em Creme na rotina de cuidados? Como leave-in: aplique uma pequena quantidade nos cabelos úmidos ou secos e modele como preferir. Como tratamento overnight: aplique no comprimento antes de dormir, deixe agir durante a noite e não enxágue no dia seguinte. Quais são os benefícios do Óleo em Creme Nutri Acid.Complex?Blend de Ácidos & Óleos Nutritivos: regeneram todas as camadas do fio entregando nutrição imediata em 20 segundos;Biotecnologia Affinité 4D: garante a detecção e depósito contínuo dos ativos na fibra capilar, mesmo após o enxágue;Multibenefícios: 80% menos frizz ao acordar no uso noturno, proteção contra raios UVA/UVB e proteção térmica até 230°C;Produto consciente: vegano, sem parabenos e petrolatos.O que diz o especialista:\"Se o seu cabelo está poroso, com muito frizz, com volume excessivo, ele precisa de NUTRIÇÃO. A nutrição que vai repor os lipídios, que vão deixar as cutículas alinhadas.\" Especialista em cabelos de EudoraO que a linha Siàge Nutri Acid.Complex faz?* A linha revolucionou a nutrição capilar unindo um blend de ácidos com óleos nutritivos para regenerar os fios da cutícula até o córtex. Repõe nutrientes essenciais e garante fios nutridos, brilhantes e resistentes em 20 segundos. Siàge Nutri Acid.C",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/9ny0kj0x01.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:54:20.749Z"
+  },
+  "3420505": {
+   "descricao": "O Kit Presente Especial Nativa Spa Ameixa traz 2 itens da linha NATIVA SPA, na versão miniatura para levar na bolsa, com a fragrância deliciosa da Ameixa. Embalados em uma caixa de presente exclusiva que vai transformar o ato de presentear no Natal em uma experiência encantadora com uma ideia de presente marcante:LOÇÃO HIDRATANTEA Loção Hidratante Corporal Desodorante Nativa SPA Ameixa apresenta gotas purificadas de Quinoa, além de fragrância deliciosa de Ameixa. A quinoa é considerada a semente da beleza, já que oferece inúmeros benefícios, como uma hidratação profunda, o aumento da produção de colágeno e a prevenção da perda de elasticidade da pele. Com isso, sua pele fica macia, suave e rejuvenescida.CREME HIDRATANTE PARA AS MÃOSO Creme Hidratante Para as Mãos Nativa Spa Ameixa cuida da pele das mãos para deixá-las macias, hidratadas e perfumadas todos os dias. Além disso, ainda traz a fragrância de Ameixa, que transmite intensidade e vibração, para deixar as mãos perfumadas.CAIXA DE PRESENTEImagine uma árvore de natal vista de cima. No topo, em destaque, nossa estrela imponente: a ânfora. Essa composição harmônica termina quando chegamos nos presentes, junto à base da árvore.Um grande caleidoscópio, que cria o universo mágico da cena de natal. Nenhum produto do Boticário é testado em animais, ou seja, estes itens possuem selo Cruelty Free.O Boticário. Eleita a melhor marca para presentear sem erro entre marcas de fragrâncias, beleza e cosméticos.**Kantar Insights Brasil - Pesquisa Nacional- 400 entrevistas por onda – Homens e Mulheres/18- 60a/ Compradores de Presentes do segmento de fragrâncias, beleza e cosméticos em 2024.O kit contém:01 Loção Hidratante Desodorante Nativa Spa Ameixa 30ml01 Creme Hidratante Para as Mãos Nativa Spa Ameixa 30ml",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/r9fonyjmkb.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:56:52.756Z"
+  },
+  "3420512": {
+   "descricao": "Idealizado para homens que compreendem como o autocuidado deve fazer parte de uma rotina mais saudável, este kit proporciona cuidados para o momento de se barbear e o pós, com um ótimo custo-benefício. Assim, para o homem que sempre busca o melhor, o Kit Presente Malbec Cuidados é o presente para homem ideal que já vem embalado e pronto para presentear:CREME DE BARBEARO Creme de Barbear Malbec Sensitive possui uma fórmula, com Extrato de gengibre e Bisabolol, que protege a pele durante o barbear, minimizando as irritações causadas pela lâmina e promovendo sensação de alívio.Contém extrato de semente de uva, ativo com ação antioxidante que auxilia nos cuidados com a pele.BALM PÓS BARBACom nova fórmula, o Balm Pós Barba Malbec Sensitive possui Extrato de gengibre e Bisabolol, que minimiza o surgimento de irritações causadas pela lâmina e promove sensação de alívio na pele. Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.Este kit contém:01 Creme de Barbear Malbec Sensitive 40g01 Balm Pós Barba Malbec Sensitive 40g",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/dnu3xuwb5k.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:57:45.712Z"
+  },
+  "3420520": {
+   "descricao": "O Kit Presente Especial Natal Cuide-se Bem Rosa e Algodão leva mais conforto e bem-estar para o dia a dia. Oferece uma hidratação deliciosa com a loção corporal e cuidado para as mãos com o creme para as mãos, ambos embalados em uma caixade presente especial. O melhor presente natalino:LOÇÃO CORPORALA Loção Desodorante Hidratante Corporal Cuide-se Bem Rosa e Algodão entrega muita hidratação para uma pele bem tratada diariamente. Veja seus benefícios:- Pele macia, perfumada e desodorizada;- Rápida absorção;- Até 48h de hidratação;- Vegano e livre de parabenos, silicones e petrolatos.CREME PARA MÃOSO Creme Para Mãos Hidratante Cuide-se Bem Rosa e Algodão entrega uma solução rápida de hidratação para uma pele bem tratada. Com textura creme e toque aveludado, ele hidrata, nutre e protege as mãos da perda de água sem ficar pegajoso.Presenteie com o Natal 2026 O Boticário!Nenhum produto O Boticário é testado em animais, ou seja, estes itens possuem selo Cruelty Free.O Boticário. Eleita a melhor marca* para presentear no Natal.*Entre marcas de fragrâncias, beleza e cosméticos.Fonte: Kantar Insights Brasil - Pesquisa Nacional - 400 entrevistas por onda – Homens e Mulheres/ 18- 60a/ Compradores de presentes do segmento de fragrâncias, beleza e cosméticos em 2023.Este kit contém:01 Loção Hidratante Desodorante Corporal Cuide-se Bem Rosa e Algodão 100ml01 Creme Para As Mãos Cuide-se Bem Rosa e Algodão 30g",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/g3n207oauh.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:58:17.490Z"
+  },
+  "3420529": {
+   "descricao": "Men une tecnologia a fórmulas potentes para desenvolver o seu melhor aliado contra a transpiração.O Desodorante Antitranspirante Aerosol Men Clinical Ultra Protect garante proteção prolongada contra a transpiração e cuidados extremos com sua pele.Ideal para a rotina agitada, este desodorante aerosol promove 96 horas de proteção antibacteriana, deixando sua pele livre de maus odores. Com jato seco, seca rapidamente e não mancha suas roupas.Com a exclusiva Tecnologia Shield Control desenvolvida por experts em ciência da pele. Conta com uma potente fórmula antitranspirante, combinada a um blend de Alantoína, Bisabolol e Vitamina E, reconhecidos por proteger, acalmar e cuidar da pele.  Confira alguns de seus benefícios:96h de proteção contra o mau odor e transpiração;Sensação de frescor prolongado;Secagem rápida e toque seco;Não deixa a axila pegajosa;Sem álcool etílico ou corantes;Cápsulas ativas de fragrância com liberação prolongada;Clinicamente e dermatologicamente testado.Além disso, o Desodorante Aerosol Men Clinical Ultra Protect possui cápsulas da fragrância amadeirada de MEN que neutralizam o mau odor ao detectar suor ou movimentos do corpo.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/eci2j13anp.jpg"
+   ],
+   "atualizadoEm": "2026-12-04T15:59:08.394Z"
   }
  }
 }

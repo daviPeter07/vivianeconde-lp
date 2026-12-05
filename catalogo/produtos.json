@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-04T22:58:25.724Z",
+ "sincronizadoEm": "2026-12-05T22:35:07.825Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,150 @@
  ],
  "produtos": [
   {
+   "id": 3434770,
+   "nome": "Combo O.U.I Désir Parisien 750. Masculino",
+   "sku": "775438",
+   "preco": 430,
+   "precoOriginal": 483,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ljcxv0l2uz.jpg",
+   "categoriaId": 60060,
+   "marcaId": 222,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 3153207,
+   "nome": "Loção Firmadora Desodorante Corporal Nativa Spa Quinoa 400Ml",
+   "sku": "49954",
+   "preco": 85,
+   "precoOriginal": 89.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zf78f2i5d6.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3117184,
+   "nome": "Kit Presente Natal Scapin 245 (3 Itens)",
+   "sku": "94960",
+   "preco": 499,
+   "precoOriginal": 563,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w5kfivhk1k.jpg",
+   "categoriaId": 60061,
+   "marcaId": 222,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3117196,
+   "nome": "Calendário do Advento 2026 O Boticário (12 itens)",
+   "sku": "90613",
+   "preco": 699.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hk04iar3ct.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3420512,
+   "nome": "Kit Presente Malbec Cuidados (2 Itens)",
+   "sku": "97417",
+   "preco": 49.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h1gf916xan.jpg",
+   "categoriaId": 60060,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3309483,
+   "nome": "Presente Natura Humor elevado",
+   "sku": "264612",
+   "preco": 139.9,
+   "precoOriginal": 220.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xn7qvimsl9.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3188032,
+   "nome": "MINIATURA KAIAK URBE 25ML",
+   "sku": "441227",
+   "preco": 45,
+   "precoOriginal": 64.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3snv0ed365.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3430428,
+   "nome": "Color Trend Real Matte Pó Compacto À Prova D'Água Cor 312 F - 7 g",
+   "sku": "135471",
+   "preco": 29.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5omlzy55mh.jpg",
+   "categoriaId": 60063,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3430404,
+   "nome": "Loção Facial Matte. Média Clara 2.0 Renew",
+   "sku": "167762",
+   "preco": 59.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8nq1kfruwa.jpg",
+   "categoriaId": 60068,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3430211,
+   "nome": "Presente Chocolatudo",
+   "sku": "189764",
+   "preco": 60,
+   "precoOriginal": 71.89,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e6pcbg5d1u.jpg",
+   "categoriaId": 60061,
+   "marcaId": 57,
+   "estoque": 3,
+   "kit": true
+  },
+  {
+   "id": 2215524,
+   "nome": "Kit Boti Baby Casca (2 itens)",
+   "sku": "54887",
+   "preco": 115,
+   "precoOriginal": 117.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/47s5pm9art.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3426625,
+   "nome": "Kit Cuidados Masculino",
+   "sku": "183456",
+   "preco": 110,
+   "precoOriginal": 136.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kcj2yoj7br.jpg",
+   "categoriaId": 60060,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
    "id": 3393211,
    "nome": "Kit Presente Natal Loções Corporais Nativa Spa (3 itens)",
    "sku": "97260",
@@ -186,18 +330,6 @@
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g3n207oauh.jpg",
    "categoriaId": 60061,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3420512,
-   "nome": "Kit Presente Malbec Cuidados (2 Itens)",
-   "sku": "97417",
-   "preco": 49.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dnu3xuwb5k.jpg",
-   "categoriaId": 60060,
    "marcaId": 7,
    "estoque": 1,
    "kit": false
@@ -763,7 +895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y5va2zkn5s.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -775,7 +907,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vj78uml69f.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2759,18 +2891,6 @@
    "kit": false
   },
   {
-   "id": 3309483,
-   "nome": "Presente Natura Humor elevado",
-   "sku": "264612",
-   "preco": 139.9,
-   "precoOriginal": 220.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xn7qvimsl9.jpg",
-   "categoriaId": 60060,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3309435,
    "nome": "Body mist corpo e cabelo be sweet - 200 ml",
    "sku": "260651",
@@ -3871,7 +3991,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/js794kirsa.jpg",
    "categoriaId": 60066,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -3884,18 +4004,6 @@
    "categoriaId": 60063,
    "marcaId": 2,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3188032,
-   "nome": "MINIATURA KAIAK URBE 25ML",
-   "sku": "441227",
-   "preco": 40,
-   "precoOriginal": 64.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vwuv4deuw5.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -4487,18 +4595,6 @@
    "kit": false
   },
   {
-   "id": 3153207,
-   "nome": "Loção Firmadora Desodorante Corporal Nativa Spa Quinoa 400Ml",
-   "sku": "49954",
-   "preco": 69.9,
-   "precoOriginal": 89.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zf78f2i5d6.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3153179,
    "nome": "Lyra Desodorante Colônia 75Ml",
    "sku": "87453",
@@ -4859,30 +4955,6 @@
    "kit": false
   },
   {
-   "id": 3117196,
-   "nome": "Calendário do Advento 2026 O Boticário (12 itens)",
-   "sku": "90613",
-   "preco": 699.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h4tupjm6tu.jpg",
-   "categoriaId": 60061,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3117184,
-   "nome": "Kit Presente Natal Scapin 245 (3 Itens)",
-   "sku": "94960",
-   "preco": 499,
-   "precoOriginal": 563,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rqh0bqu8lz.jpg",
-   "categoriaId": 60061,
-   "marcaId": 222,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3117089,
    "nome": "Perfume Jeanne Arthes Rocky Man - Eau de Toilette Masculino",
    "sku": "200112",
@@ -5095,7 +5167,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/md86bw0xfu.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5251,7 +5323,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f3sqp3uz60.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5299,7 +5371,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r3btj3enj1.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -5887,7 +5959,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ke9k0t1fxh.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -6607,7 +6679,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gehxkhxmhc.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -7387,7 +7459,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/roorwcw641.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8035,7 +8107,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/aan547xs15.jpg",
    "categoriaId": 61329,
    "marcaId": 2,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -8287,7 +8359,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x2hhwytfg8.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -8575,7 +8647,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fxb2xs5ewv.jpg",
    "categoriaId": 60063,
    "marcaId": 57,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -8755,7 +8827,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egdx0obrha.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 10,
+   "estoque": 9,
    "kit": false
   },
   {
@@ -9019,7 +9091,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rqzv3x6vt4.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9187,7 +9259,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w6h1omh2zw.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -9367,7 +9439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/316j2amw5b.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10135,7 +10207,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -11239,7 +11311,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a0bqqu46ih.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -11851,7 +11923,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qukzg5mjcq.jpg",
    "categoriaId": 60066,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -12223,7 +12295,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mu9prnvvul.jpg",
    "categoriaId": 60059,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13459,7 +13531,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fh1cj63r6p.jpg",
    "categoriaId": 60066,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -14167,7 +14239,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7ao1sv6n7s.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15199,7 +15271,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ovgbfapix2.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -17435,18 +17507,6 @@
    "kit": true
   },
   {
-   "id": 2215524,
-   "nome": "Kit Boti Baby Casca (2 itens)",
-   "sku": "54887",
-   "preco": 103.9,
-   "precoOriginal": 117.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/47s5pm9art.jpg",
-   "categoriaId": 60055,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1512288,
    "nome": "Colônia Branca de Neve 70ml",
    "sku": "152071",
@@ -17695,7 +17755,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gx377gh4rd.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18751,7 +18811,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0nk3g3g80m.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21319,7 +21379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wya0eo5cfk.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -22111,7 +22171,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qjrr6e3p1c.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -22843,7 +22903,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1gftzi2i8g.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -26239,7 +26299,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1ydydl7dkk.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -26695,7 +26755,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0fvebgcaui.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -29887,7 +29947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f9xo1lbk28.jpg",
    "categoriaId": 60053,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31603,7 +31663,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mhz0iqn5dk.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -44801,7 +44861,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/47s5pm9art.jpg"
    ],
-   "atualizadoEm": "2026-07-21T14:30:01.109Z"
+   "atualizadoEm": "2026-12-05T14:03:19.680Z"
   },
   "2215537": {
    "descricao": "Kit especial com dois itens em tamanho miniatura, para presentear ou cuidar do seu bebê em todas as ocasiões.",
@@ -50603,16 +50663,16 @@
   "3117184": {
    "descricao": "O presente de Natal das mulheres intensas: este kit traz o Scapin 245 Eau de Parfum feminino em duas volumetrias, além do Crème Riche Scapin 245. Tudo isso em uma caixa presenteável para transformar o ato de presentear em um momento inesquecível.A vantagem de usar os itens juntos é potencializar a fixação do aroma ao preparar a pele com o creme corporal antes de borrifar o eau de parfum. EAU DE PARFUM 75mlUm eau de parfum oriental vivaz e repleto de personalidade que celebra os pequenos prazeres. Traz o toque frutado da bergamota unido à elegância da gardênia e à opulência das madeiras ambaradas. Seu frasco elegante é refilável e a fragrância conta com o valioso óleo L’Essence de Grasse. EAU DE PARFUM 10mlTraz a mesma fragrância inconfundível do frasco tradicional em um formato de bolso pensado para oferecer praticidade. Ideal para carregar para onde quiser na bolsa, permitindo reforçar a perfumação envolvente ao longo do dia. Ideal para acompanhar a rotina intensa da mulher moderna. CRÈME RICHE HIDRATANTE DESODORANTE CORPORAL 200gCreme corporal encorpado com fórmula de rápida absorção e alto poder hidratante. Garante proteção contra o ressecamento e deixa a pele macia, nutrida e desodorizada com o aroma oriental marcante de Scapin 245. É a escolha ideal para potencializar um momento de autocuidado. CAIXA PRESENTEÁVEL A caixa presenteável O.U.i destaca a elegância do tom vermelho com detalhes dourados em um design exclusivo. Construída em material firme e de alta qualidade, acomoda os produtos com segurança e transforma o presente em uma surpresa inesquecível. Dimensões: 22,5 x 21 x 10 cm.Eternize a essência do Natal com um presente O.U.i Paris.Nenhum produto O.U.i Paris é testado em animais, ou seja, este item possui selo Cruelty Free. Este kit contém: 01 Scapin 245 Eau de Parfum 75ml 01 Scapin 245 Eau de Parfum 10ml 01 Hidratante Desodorante Crème Riche Scapin 245 200g 01 Caixa Presenteável O.U.i (22,5 x 21 x 10 cm)",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/rqh0bqu8lz.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/w5kfivhk1k.jpg"
    ],
-   "atualizadoEm": "2026-11-02T14:44:58.065Z"
+   "atualizadoEm": "2026-12-05T20:11:48.433Z"
   },
   "3117196": {
    "descricao": "Calendário do advento, com 12 itens dentre os grandes sucessos de O Boticário, para presentear e encantar.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/h4tupjm6tu.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/hk04iar3ct.jpg"
    ],
-   "atualizadoEm": "2026-11-02T14:46:37.923Z"
+   "atualizadoEm": "2026-12-05T19:57:44.997Z"
   },
   "3117238": {
    "descricao": "O Kit Presente Uomini conta com uma fragrância expressiva e elegante que ressalta, sendo ideal para surpreender homens de muita personalidade. Ele vem com três itens de perfumação e cuidados, para fazer parte do dia a dia:DESODORANTE COLÔNIAUomini Desodorante Colônia tem fragrância masculina Fougère Aromática, combinando o frescor aromático das notas de topo frescas e suaves com a força das madeiras como o Musgo de Carvalho, que estão bem presentes no fundo.  CREME PARA BARBEAR E PÓS-BARBAO Creme Para Barbear e Pós-Barba 2 em 1 Uomini refresca e acalma a pele ao mesmo tempo que garante um barbear rente. Para o pós-barba, sua fórmula com propriedades calmantes suaviza e acalma a pele contra as irritações comuns ao barbear, restabelecendo seu equilíbrio natural. Além disso, entrega uma fragrância fougére envolvente, expressiva e elegante.BODY SPRAYO Body Spray Desodorante Uomini é a combinação ideal de fragrância e proteção para a pele. Formulado com duplo ativo desodorante, este body spray masculino combina uma fragrância irresistível com perfumação e proteção contra os odores da transpiração, com até 8 horas de ação desodorante.Família Olfativa: CAIXA DE PRESENTEA caixa para presente imprime a sofisticação aos Kits: a cor marrom forma duas faixas desenhadas na caixa. A ânfora, símbolo de O Boticário, é o grande destaque. Dimensões: 30,8 x 21 x 6 cmNenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.O Boticário. A melhor marca para presentear no dia dos paisFonte: Kantar Insights | 400 entrevistas fev'24 | TT BR .Entre 14 marcas de beleza, fragrâncias e cosméticos.Este kit contém:01 Uomini Desodorante Colônia 100ml01 Creme Para Barbear e Pós Barba 2 em 1 Uomini 100g01 Body Spray Desodorante Uomini 100ml",
@@ -50764,7 +50824,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/zf78f2i5d6.jpg"
    ],
-   "atualizadoEm": "2026-11-06T13:57:46.433Z"
+   "atualizadoEm": "2026-12-05T20:56:13.321Z"
   },
   "3153212": {
    "descricao": "O famoso Quasar Tradicional com a mesma fragrância fougére masculina, clássica e fresca, e nova embalagem.",
@@ -51014,9 +51074,9 @@
   "3188032": {
    "descricao": "Miniatura Kaiak Urbe 25ml.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/vwuv4deuw5.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/3snv0ed365.jpg"
    ],
-   "atualizadoEm": "2026-11-10T15:31:23.988Z"
+   "atualizadoEm": "2026-12-05T16:10:08.620Z"
   },
   "3188098": {
    "descricao": "• A Máscara Facial de Argila Rosa Clearskin é um tratamento de ação rápida que purifica, matifica e renova a sua pele.\n• Desenvolvida com a poderosa ação da Argila Rosa e a eficácia de ingredientes como os ácidos Glicólico e Salicílico, ela promove um controle da oleosidade e uma limpeza profunda em apenas 4 minutos.\n• Sua fórmula remove as impurezas e a oleosidade que obstruem os poros, deixando a pele com toque macio, aparência saudável e acabamento matte, sem ressecar.",
@@ -51546,7 +51606,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/xn7qvimsl9.jpg"
    ],
-   "atualizadoEm": "2026-11-23T15:14:50.184Z"
+   "atualizadoEm": "2026-12-05T17:03:24.791Z"
   },
   "3309545": {
    "descricao": "• nécessaire com formato prático e tamanho ideal para o dia a dia\n• ajuda a manter seus itens de cuidados pessoais sempre organizados\n• fechamento em zíper e abertura ampla para mais praticidade• acabamento puffer com visual moderno e funcional.\n\ntamanho\n20 centímetros de comprimento, 8 centímetros de largura e 19 centímetros de altura.",
@@ -52270,9 +52330,9 @@
   "3420512": {
    "descricao": "Idealizado para homens que compreendem como o autocuidado deve fazer parte de uma rotina mais saudável, este kit proporciona cuidados para o momento de se barbear e o pós, com um ótimo custo-benefício. Assim, para o homem que sempre busca o melhor, o Kit Presente Malbec Cuidados é o presente para homem ideal que já vem embalado e pronto para presentear:CREME DE BARBEARO Creme de Barbear Malbec Sensitive possui uma fórmula, com Extrato de gengibre e Bisabolol, que protege a pele durante o barbear, minimizando as irritações causadas pela lâmina e promovendo sensação de alívio.Contém extrato de semente de uva, ativo com ação antioxidante que auxilia nos cuidados com a pele.BALM PÓS BARBACom nova fórmula, o Balm Pós Barba Malbec Sensitive possui Extrato de gengibre e Bisabolol, que minimiza o surgimento de irritações causadas pela lâmina e promove sensação de alívio na pele. Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.Este kit contém:01 Creme de Barbear Malbec Sensitive 40g01 Balm Pós Barba Malbec Sensitive 40g",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/dnu3xuwb5k.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/h1gf916xan.jpg"
    ],
-   "atualizadoEm": "2026-12-04T15:57:45.712Z"
+   "atualizadoEm": "2026-12-05T17:07:13.453Z"
   },
   "3420520": {
    "descricao": "O Kit Presente Especial Natal Cuide-se Bem Rosa e Algodão leva mais conforto e bem-estar para o dia a dia. Oferece uma hidratação deliciosa com a loção corporal e cuidado para as mãos com o creme para as mãos, ambos embalados em uma caixade presente especial. O melhor presente natalino:LOÇÃO CORPORALA Loção Desodorante Hidratante Corporal Cuide-se Bem Rosa e Algodão entrega muita hidratação para uma pele bem tratada diariamente. Veja seus benefícios:- Pele macia, perfumada e desodorizada;- Rápida absorção;- Até 48h de hidratação;- Vegano e livre de parabenos, silicones e petrolatos.CREME PARA MÃOSO Creme Para Mãos Hidratante Cuide-se Bem Rosa e Algodão entrega uma solução rápida de hidratação para uma pele bem tratada. Com textura creme e toque aveludado, ele hidrata, nutre e protege as mãos da perda de água sem ficar pegajoso.Presenteie com o Natal 2026 O Boticário!Nenhum produto O Boticário é testado em animais, ou seja, estes itens possuem selo Cruelty Free.O Boticário. Eleita a melhor marca* para presentear no Natal.*Entre marcas de fragrâncias, beleza e cosméticos.Fonte: Kantar Insights Brasil - Pesquisa Nacional - 400 entrevistas por onda – Homens e Mulheres/ 18- 60a/ Compradores de presentes do segmento de fragrâncias, beleza e cosméticos em 2023.Este kit contém:01 Loção Hidratante Desodorante Corporal Cuide-se Bem Rosa e Algodão 100ml01 Creme Para As Mãos Cuide-se Bem Rosa e Algodão 30g",
@@ -52287,6 +52347,41 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/eci2j13anp.jpg"
    ],
    "atualizadoEm": "2026-12-04T15:59:08.394Z"
+  },
+  "3426625": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/kcj2yoj7br.jpg"
+   ],
+   "atualizadoEm": "2026-12-05T00:52:03.341Z"
+  },
+  "3430211": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/e6pcbg5d1u.jpg"
+   ],
+   "atualizadoEm": "2026-12-05T15:10:46.810Z"
+  },
+  "3430404": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/8nq1kfruwa.jpg"
+   ],
+   "atualizadoEm": "2026-12-05T15:26:38.724Z"
+  },
+  "3430428": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/5omlzy55mh.jpg"
+   ],
+   "atualizadoEm": "2026-12-05T15:28:18.820Z"
+  },
+  "3434770": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/ljcxv0l2uz.jpg"
+   ],
+   "atualizadoEm": "2026-12-05T22:02:09.560Z"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-05T22:35:07.825Z",
+ "sincronizadoEm": "2026-12-06T22:35:14.477Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,66 @@
   }
  ],
  "produtos": [
+  {
+   "id": 1969243,
+   "nome": "Condicionador Siàge Nutri Diamond 200ml",
+   "sku": "88304",
+   "preco": 41.95,
+   "precoOriginal": 52.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1i3kzuwjdc.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1969252,
+   "nome": "Shampoo Siàge Nutri Diamond 250ml",
+   "sku": "88303",
+   "preco": 41.95,
+   "precoOriginal": 49.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6jyl5p4590.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1969280,
+   "nome": "Bruma Impermeabilizante Siàge Nutri Diamond 100ml",
+   "sku": "88918",
+   "preco": 69.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/73i3vhbmzf.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3015898,
+   "nome": "Una gloss multifuncional 7g - 7 g",
+   "sku": "192148",
+   "preco": 35,
+   "precoOriginal": 49.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fzbfoo8sff.jpg",
+   "categoriaId": 60063,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3435150,
+   "nome": "Combo O.U.I Désir Parisien Feminino 750",
+   "sku": "775643",
+   "preco": 430,
+   "precoOriginal": 493,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6lur5itsyd.jpg",
+   "categoriaId": 60061,
+   "marcaId": 222,
+   "estoque": 1,
+   "kit": true
+  },
   {
    "id": 3434770,
    "nome": "Combo O.U.I Désir Parisien 750. Masculino",
@@ -1495,7 +1555,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ypluaznn7e.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -1591,7 +1651,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/5/96599.jpg?v=93589507c71b",
    "categoriaId": null,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2983,7 +3043,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jozcs54977.jpg",
    "categoriaId": 60065,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4735,7 +4795,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/crtq7vel46.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -4747,7 +4807,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j98c8ymgp.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5311,7 +5371,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4ab8r32u1s.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5987,18 +6047,6 @@
    "kit": false
   },
   {
-   "id": 3015898,
-   "nome": "Una gloss multifuncional 7g - 7 g",
-   "sku": "192148",
-   "preco": 20.46,
-   "precoOriginal": 49.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fzbfoo8sff.jpg",
-   "categoriaId": 60063,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3015885,
    "nome": "Máscara Facial Hidratante Pré Make Faces 20 ml",
    "sku": "183308",
@@ -6271,7 +6319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1wadcnycoa.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -6379,7 +6427,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o0mo2tnaz5.jpg",
    "categoriaId": 60061,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -7135,7 +7183,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/krfpvnd801.jpg",
    "categoriaId": 60055,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -7471,7 +7519,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l5h0x98sxu.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8803,7 +8851,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6qankhakat.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 8,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -9271,7 +9319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ssowyy2jp0.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9475,7 +9523,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b4y12dpk1m.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -12511,7 +12559,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7odshuxlxu.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13495,7 +13543,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/80t9amf9ye.jpg",
    "categoriaId": 60065,
    "marcaId": 292,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -16603,7 +16651,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tjewy3sc0e.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -17827,7 +17875,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4f0jdg7os.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21115,7 +21163,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g80tj4m5wk.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21959,48 +22007,12 @@
    "kit": false
   },
   {
-   "id": 1969280,
-   "nome": "Bruma Impermeabilizante Siàge Nutri Diamond 100ml",
-   "sku": "88918",
-   "preco": 55.99,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/73i3vhbmzf.jpg",
-   "categoriaId": 60064,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1969268,
    "nome": "Máscara de Blindagem Siàge Nutri Diamond 250g",
    "sku": "88917",
    "preco": 58.39,
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/skwbbhbfhd.jpg",
-   "categoriaId": 60064,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1969252,
-   "nome": "Shampoo Siàge Nutri Diamond 250ml",
-   "sku": "88303",
-   "preco": 39.99,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6jyl5p4590.jpg",
-   "categoriaId": 60064,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1969243,
-   "nome": "Condicionador Siàge Nutri Diamond 200ml",
-   "sku": "88304",
-   "preco": 42.39,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1i3kzuwjdc.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
    "estoque": 1,
@@ -22147,7 +22159,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wetnklqe04.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -26047,7 +26059,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uiq2wcxqbd.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -27283,7 +27295,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2s83a2zez2.jpg",
    "categoriaId": 60066,
    "marcaId": 292,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -27295,7 +27307,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3bk5u8saou.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -28195,7 +28207,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mg5h114k0o.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -28783,7 +28795,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ghnng5nogp.jpg",
    "categoriaId": 60064,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32023,7 +32035,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/47dm3uu8qh.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -42838,14 +42850,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/1i3kzuwjdc.jpg"
    ],
-   "atualizadoEm": "2026-06-22T13:55:42.030Z"
+   "atualizadoEm": "2026-12-06T22:22:31.872Z"
   },
   "1969252": {
    "descricao": "Shampoo Siàge Nutri Diamond: limpeza nutritiva com partículas de diamante para brilho extremo sem ressecar.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/6jyl5p4590.jpg"
    ],
-   "atualizadoEm": "2026-06-22T13:56:18.867Z"
+   "atualizadoEm": "2026-12-06T22:22:10.583Z"
   },
   "1969268": {
    "descricao": "Máscara Siàge Nutri Diamond: nutrição profunda e efeito impermeabilizante que blinda o frizz por até 4 dias.",
@@ -42859,7 +42871,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/73i3vhbmzf.jpg"
    ],
-   "atualizadoEm": "2026-06-22T13:58:17.325Z"
+   "atualizadoEm": "2026-12-06T22:21:47.535Z"
   },
   "1969367": {
    "descricao": "Chamando todas as aventureiras do infinito e além!Com o Shimmer Splash Corpo e Cabelo Sophie Toy Story 5 Brilho Intergaláctico, a aventura começa com muito brilho, diversão e imaginação! É um splash infantil ideal para usar no cabelo e no corpo, para refrescar e perfumar a pele e os fios.O Sophie Splash Shimmer Brilho Intergaláctico é inspirado de qual personagem?Inspirado no universo de Toy Story 5 do nosso astronauta Buzz Lightyear, esse splash infantil com fragrância floral frutal celebra a coragem, a amizade e a alegria de personagens inesquecíveis. -Seguro para crianças; -Splash Corpo e Cabelo: pode ser usado como splash capilar e como body splash;-Body Splash com glitter que entrega um glow imediato, para brilhar em qualquer aventura.-Olfativo co-criado com os desenvolvedores de Toy Sory 5!O Splash Shimmer é seguro?Testado e seguro para crianças esse splash tem fórmula leve e sem álcool, com brilho livre de plástico.O produto mancha na roupa ( por ter cor?)Pode ficar tranquilo(a)! Este item não colore ou mancha a roupa.Família Olfativa: Floral FrutalNenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
@@ -50167,7 +50179,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/fzbfoo8sff.jpg"
    ],
-   "atualizadoEm": "2026-10-21T14:30:18.849Z"
+   "atualizadoEm": "2026-12-06T19:56:23.738Z"
   },
   "3015914": {
    "descricao": "• hidrata a pele delicadamente\n• perfuma com fragrância frutal floral\n• ideal para ser combinado com outros produtos da linha e intensifcar a perfumação.",
@@ -52382,6 +52394,13 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/ljcxv0l2uz.jpg"
    ],
    "atualizadoEm": "2026-12-05T22:02:09.560Z"
+  },
+  "3435150": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/6lur5itsyd.jpg"
+   ],
+   "atualizadoEm": "2026-12-05T22:45:58.486Z"
   }
  }
 }

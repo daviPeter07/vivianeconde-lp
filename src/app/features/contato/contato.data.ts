@@ -1,8 +1,8 @@
-import { contato, empresa } from '../../core/empresa';
+import { contato } from '../../core/empresa';
 import { whatsappLink } from '../../core/whatsapp';
 import { IconName } from '../../shared/ui/icon/icon';
 
-// Horário e e-mail ficam de fora: a cliente não divulga horário e não tem e-mail.
+// Endereço, horário e e-mail ficam de fora: a cliente não divulga endereço nem horário e não tem e-mail.
 
 export interface Canal {
   icone: IconName;
@@ -18,12 +18,6 @@ export const canais: Canal[] = [
     rotulo: 'Instagram',
     valor: contato.instagram.usuario,
     href: contato.instagram.url,
-  },
-  {
-    icone: 'map-pin',
-    rotulo: 'Endereço',
-    valor: `${contato.endereco}, ${empresa.cidade}`,
-    href: contato.mapa,
   },
 ];
 

@@ -1,7 +1,8 @@
 // Dados do Espaço da Vivi usados em mais de uma página.
 //
-// Combinado com a cliente: o site mostra que faz entrega, sem horário, e-mail, formas de
-// pagamento, taxa ou prazo de entrega, nem história da loja (isso é tratado no WhatsApp).
+// Combinado com a cliente: o site mostra que faz entrega, sem endereço (a pedido dela), horário,
+// e-mail, formas de pagamento, taxa ou prazo de entrega, nem história da loja (isso é tratado no
+// WhatsApp).
 
 export const empresa = {
   nome: 'Espaço da Vivi',
@@ -14,11 +15,6 @@ export const empresa = {
 export const contato = {
   telefone: '(92) 99114-0294',
   whatsapp: '5592991140294',
-  endereco: 'Rua Paraíso do Norte, 845 - Coroado II',
-  mapa: 'https://www.google.com/maps/search/?api=1&query=Rua+Para%C3%ADso+do+Norte%2C+845%2C+Coroado%2C+Manaus+-+AM',
-  /** O mesmo endereço no mapa embutido da página de contato. */
-  mapaEmbutido:
-    'https://www.google.com/maps?q=Rua+Para%C3%ADso+do+Norte%2C+845%2C+Coroado%2C+Manaus+-+AM&hl=pt-BR&z=16&output=embed',
   instagram: {
     usuario: '@espaco_da_viviconde',
     url: 'https://www.instagram.com/espaco_da_viviconde/',
@@ -36,3 +32,13 @@ export const marcas = [
   'Ulric de Varens',
   'Rommanel',
 ] as const;
+
+/** Episódio do podcast Vozes da Beleza em que a Vivi foi a convidada (destaque no início). */
+export const podcast = {
+  programa: 'Vozes da Beleza',
+  episodio: 21,
+  titulo: 'O poder de recomeçar',
+  canal: 'Revenda Grupo Boticário Manaus e Municípios',
+  youtubeId: 'vQgDFlLvDBs',
+  capa: '/images/podcast/vozes-da-beleza-21.webp',
+} as const;

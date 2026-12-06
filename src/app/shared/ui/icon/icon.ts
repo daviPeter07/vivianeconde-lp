@@ -8,7 +8,7 @@ export type IconName =
   | 'chevron-right'
   | 'image'
   | 'instagram'
-  | 'map-pin'
+  | 'play'
   | 'truck'
   | 'menu'
   | 'minus'
@@ -34,10 +34,7 @@ const tracos: Record<Exclude<IconName, 'whatsapp'>, string[]> = {
     'M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z',
     'M17.5 6.5h.01',
   ],
-  'map-pin': [
-    'M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0',
-    'M9 10a3 3 0 1 0 6 0a3 3 0 1 0-6 0',
-  ],
+  play: ['M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z'],
   menu: ['M4 5h16', 'M4 12h16', 'M4 19h16'],
   minus: ['M5 12h14'],
   plus: ['M5 12h14', 'M12 5v14'],

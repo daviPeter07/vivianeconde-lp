@@ -32,14 +32,18 @@
           </li>
         }
       </ul>
-      <div class="overflow-hidden rounded-3xl border border-border">
-        <iframe
-          title="Mapa com a localização do Espaço da Vivi"
-          [src]="mapa"
-          class="block aspect-[4/3] w-full"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-        ></iframe>
+      <div class="flex gap-4 rounded-3xl bg-rosa p-6">
+        <span
+          class="flex size-12 shrink-0 items-center justify-center rounded-full bg-white text-vinho"
+        >
+          <app-icon name="truck" class="size-5!" />
+        </span>
+        <div>
+          <p class="text-lg font-medium text-vinho">Fazemos entrega</p>
+          <p class="mt-1 text-sm text-muted-foreground">
+            Ao mandar o pedido pelo WhatsApp, combine a entrega com a Vivi.
+          </p>
+        </div>
       </div>
     </div>
 

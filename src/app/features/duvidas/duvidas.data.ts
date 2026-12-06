@@ -1,4 +1,4 @@
-import { contato, empresa, marcas } from '../../core/empresa';
+import { contato, marcas } from '../../core/empresa';
 
 // Só perguntas com resposta confirmada pela cliente.
 
@@ -21,10 +21,6 @@ export const grupos = [
       {
         p: 'Vocês fazem entrega?',
         r: 'Sim. Ao mandar o pedido pelo WhatsApp, combine a entrega com a Vivi.',
-      },
-      {
-        p: 'Onde fica o Espaço da Vivi?',
-        r: `${contato.endereco}, ${empresa.cidade}.`,
       },
     ],
   },

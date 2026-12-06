@@ -18,10 +18,21 @@ import {
   passos,
   vitrine,
 } from './home.data';
+import { Podcast } from './podcast/podcast';
 
 @Component({
   selector: 'app-home',
-  imports: [CtaAtendimento, Eyebrow, Icon, Logo, Marquee, NgOptimizedImage, Reveal, RouterLink],
+  imports: [
+    CtaAtendimento,
+    Eyebrow,
+    Icon,
+    Logo,
+    Marquee,
+    NgOptimizedImage,
+    Podcast,
+    Reveal,
+    RouterLink,
+  ],
   templateUrl: './home.html',
 })
 export class Home {

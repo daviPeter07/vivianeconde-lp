@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-06T22:35:14.477Z",
+ "sincronizadoEm": "2026-12-08T04:46:52.602Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,90 @@
  ],
  "produtos": [
   {
+   "id": 2206992,
+   "nome": "Biografia Assinatura Desodorante Colônia Masculino Miniatura 25 ml",
+   "sku": "125664",
+   "preco": 50,
+   "precoOriginal": 72.1,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gx377gh4rd.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3367472,
+   "nome": "Paleta Multifuncional  Niina Secrets Luminous Summer Cor 1 7G",
+   "sku": "89081",
+   "preco": 90,
+   "precoOriginal": 106.99,
+   "foto": "https://revendi.s3.amazonaws.com/catalog/5/89081.jpg?v=f8374bbb489d",
+   "categoriaId": null,
+   "marcaId": 5,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3445934,
+   "nome": "Lata musical natal",
+   "sku": "261566",
+   "preco": 99.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zb331bzkq7.jpg",
+   "categoriaId": 60065,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3445870,
+   "nome": "Máscara fortalecedora patauá - 200 g",
+   "sku": "112777",
+   "preco": 84.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wp4ds1nui6.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3445732,
+   "nome": "Refil Creme Pentear Cachos e Crespos 250 ml",
+   "sku": "102405",
+   "preco": 40.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/z1o44aqjfn.jpg",
+   "categoriaId": 60055,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3443868,
+   "nome": "Hidratante Himor Elevado 120ml",
+   "sku": "457894",
+   "preco": 45,
+   "precoOriginal": 67.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/64jj602wne.jpg",
+   "categoriaId": 60056,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3443860,
+   "nome": "Humor Elevado 75ml",
+   "sku": "176534",
+   "preco": 130,
+   "precoOriginal": 164.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8tmphwp750.jpg",
+   "categoriaId": 60054,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
    "id": 1969243,
    "nome": "Condicionador Siàge Nutri Diamond 200ml",
    "sku": "88304",
@@ -259,18 +343,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h1gf916xan.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3309483,
-   "nome": "Presente Natura Humor elevado",
-   "sku": "264612",
-   "preco": 139.9,
-   "precoOriginal": 220.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xn7qvimsl9.jpg",
-   "categoriaId": 60061,
-   "marcaId": 1,
    "estoque": 1,
    "kit": false
   },
@@ -1679,18 +1751,6 @@
    "kit": false
   },
   {
-   "id": 3367472,
-   "nome": "Paleta Multifuncional  Niina Secrets Luminous Summer Cor 1 7G",
-   "sku": "89081",
-   "preco": 54.9,
-   "precoOriginal": null,
-   "foto": "https://revendi.s3.amazonaws.com/catalog/5/89081.jpg?v=f8374bbb489d",
-   "categoriaId": null,
-   "marcaId": 5,
-   "estoque": 2,
-   "kit": false
-  },
-  {
    "id": 3367471,
    "nome": "Club 6 Spotlight Desodorante Colônia 95Ml",
    "sku": "58845",
@@ -2491,7 +2551,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ssihieewkq.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2827,7 +2887,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/znc6gyll8y.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5815,7 +5875,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5qstiuhaqy.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -6247,7 +6307,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1k67s1pcyn.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -7711,7 +7771,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ocl5hfnly8.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -8287,7 +8347,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7thek6jiif.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8851,7 +8911,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6qankhakat.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 7,
    "kit": false
   },
   {
@@ -9811,7 +9871,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/odizmhxum5.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -10303,7 +10363,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zmaik9339w.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -13651,7 +13711,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iz612ulkg5.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -14791,7 +14851,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9k3z8blb9d.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -14863,7 +14923,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l2l8uiw873.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15643,7 +15703,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v71yki0d5a.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16651,7 +16711,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tjewy3sc0e.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -17792,18 +17852,6 @@
    "categoriaId": 60053,
    "marcaId": 1,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2206992,
-   "nome": "Biografia Assinatura Desodorante Colônia Masculino Miniatura 25 ml",
-   "sku": "125664",
-   "preco": 45,
-   "precoOriginal": 72.1,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gx377gh4rd.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -19867,7 +19915,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bz8i2rk17j.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -19879,7 +19927,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/md7zpageuc.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -20755,7 +20803,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v5hk8e7h7i.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -20803,7 +20851,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d2ni0radgu.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -23071,7 +23119,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lymk4qrtyq.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -30499,7 +30547,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fc7330pku7.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -31339,7 +31387,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kld1ymrmf4.jpg",
    "categoriaId": 60337,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32455,7 +32503,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eh2fup0208.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -44733,7 +44781,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/gx377gh4rd.jpg"
    ],
-   "atualizadoEm": "2026-07-20T15:12:37.509Z"
+   "atualizadoEm": "2026-12-07T22:05:38.559Z"
   },
   "2207024": {
    "descricao": "Humor a Rigor agora é Humor na Medida.\n• desodorante colônia masculino com 8 horas de duração na pele\n• exclusiva embalagem miniatura de 25 ml, ideal para levar na bolsa e reaplicar sempre que quiser\n• produzida com álcool orgânico e vidro reciclado\n• fragrância aromática amadeirada frutal\n• Humor na Medida mistura notas quentes de conhaque e rum com o frescor do cardamomo e um toque de priprioca, ingrediente natural da biodiversidade brasileira.",
@@ -51613,13 +51661,6 @@
    ],
    "atualizadoEm": "2026-11-23T15:08:14.411Z"
   },
-  "3309483": {
-   "descricao": "• calda hidratante envolvente inspirada na maçã do amor caramelizada.\n\n​\n• proporciona uma experiência sensorial única para a pele: com notas de frutas cítricas borbulhantes.\n\n​\n• textura leve e hidratante que perfuma delicadamente com notas de baunilha e madeiras cremosas.\n\n​\n• desodorante colônia com pitadas borbulhantes de cítricos e especiarias frias.\n\n​\n• fundo sensual de âmbar e baunilha.\n\n​\n• enriquecida com priprioca, ingrediente natural da biodiversidade brasileira.\n\n​\n\ncontém:\n1 deo colônia de 75 ml\n1 calda hidratante de 120 ml\n1 sacola de presente P com laço",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/xn7qvimsl9.jpg"
-   ],
-   "atualizadoEm": "2026-12-05T17:03:24.791Z"
-  },
   "3309545": {
    "descricao": "• nécessaire com formato prático e tamanho ideal para o dia a dia\n• ajuda a manter seus itens de cuidados pessoais sempre organizados\n• fechamento em zíper e abertura ampla para mais praticidade• acabamento puffer com visual moderno e funcional.\n\ntamanho\n20 centímetros de comprimento, 8 centímetros de largura e 19 centímetros de altura.",
    "fotos": [
@@ -52113,7 +52154,7 @@
    "fotos": [
     "https://revendi.s3.amazonaws.com/catalog/5/89081.jpg?v=f8374bbb489d"
    ],
-   "atualizadoEm": "2026-11-28T21:18:12.984Z"
+   "atualizadoEm": "2026-12-07T19:23:32.238Z"
   },
   "3367473": {
    "descricao": "Pulse Desodorante Colônia é um item da perfumaria masculina de Eudora que vai impulsionar o homem moderno a conquistar todos os seus objetivos. O caminho para o sucesso pode ser cheio de desafios, mas com uma fragrância que exala força e confiança, você estará preparado para encarar qualquer obstáculo com elegância.Sua fragrância traz um frescor aromático marcante da Lavanda combinado ao calor envolvente e sofisticado das madeiras ambaradas. O Elemi, um poderoso ingrediente natural, adiciona um toque surpreendente e estimulante, ideal para uma trajetória de conquistas.Uma combinação estimulante e criativa, ideal para acompanhar você no dia a dia, seja em uma reunião de trabalho ou em um momento a dois.Pulse. Desperte seu eu que vai além.Família Olfativa: Amadeirado Aromático.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free. Produto Vegano.",
@@ -52401,6 +52442,41 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/6lur5itsyd.jpg"
    ],
    "atualizadoEm": "2026-12-05T22:45:58.486Z"
+  },
+  "3443860": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/8tmphwp750.jpg"
+   ],
+   "atualizadoEm": "2026-12-07T01:52:48.559Z"
+  },
+  "3443868": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/64jj602wne.jpg"
+   ],
+   "atualizadoEm": "2026-12-07T01:54:10.715Z"
+  },
+  "3445732": {
+   "descricao": "o Creme para Pentear Naturé deixa os cachinhos ativados por até 24 horas. sua fórmula protege e nutre os fios, além de facilitar o pentear. com deliciosa fragrância frutal que tem cheirinho de criança feliz.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/z1o44aqjfn.jpg"
+   ],
+   "atualizadoEm": "2026-12-07T14:33:58.421Z"
+  },
+  "3445870": {
+   "descricao": "• máscara que acelera o fortalecimento e resistência da fibra capilar\n• recupera os fios enfraquecidos\n• evita até 9 vezes mais a queda por quebra**\n• fios encorpados, com brilho e movimento\n• feito com óleo de patauá\n• a linha Ekos Patauá contribui para a regeneração da Amazônia e ajuda a fortalecer a renda de 606 famílias guardiãs da floresta ligadas à colheita sustentável.\n\n*resultados comprovados de redução de queda por quebra.\n**resultados comprovados em testes instrumentais versus shampoo base.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/wp4ds1nui6.jpg"
+   ],
+   "atualizadoEm": "2026-12-07T14:50:49.458Z"
+  },
+  "3445934": {
+   "descricao": "• lata musical de Natal que une a beleza do design festivo à emoção de uma clássica canção natalina.\n• basta girar suavemente a base para a esquerda e a música já começa a tocar.\n• mais do que um lindo objeto de decoração, é ideal para encantar as pessoas mais especiais.\n• cabe perfeitamente um perfume regular ou duas miniaturas.\n• embalagem diferente e original, perfeita para presentear.\n• dimensões: 9,8 cm (d) x 18,8 cm (a).",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/zb331bzkq7.jpg"
+   ],
+   "atualizadoEm": "2026-12-07T14:58:23.539Z"
   }
  }
 }

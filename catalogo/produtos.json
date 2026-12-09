@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-08T04:46:52.602Z",
+ "sincronizadoEm": "2026-12-09T01:35:37.309Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,150 @@
   }
  ],
  "produtos": [
+  {
+   "id": 3456407,
+   "nome": "Zaad Eau De Parfum 50Ml",
+   "sku": "48359",
+   "preco": 219.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5tevk3zhqk.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3456335,
+   "nome": "Sabonetes Em Barra Sortidos Cuide-Se Bem Feira 4X80G",
+   "sku": "53792",
+   "preco": 29.9,
+   "precoOriginal": 38.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4r5s3odw65.jpg",
+   "categoriaId": 60058,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3456316,
+   "nome": "Esfoliante Labial Nutritivo Lip, Please! 8G",
+   "sku": "83733",
+   "preco": 51.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yrvsseg828.jpg",
+   "categoriaId": 60066,
+   "marcaId": 57,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3456299,
+   "nome": "Antitranspirante Aerosol Jato Seco Men Invisible Protect 90G/150Ml",
+   "sku": "47152",
+   "preco": 37.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1qi25ivl7c.jpg",
+   "categoriaId": 60308,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3456287,
+   "nome": "Men Sabonete Barra 2X90G",
+   "sku": "94750",
+   "preco": 22.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pdz1kfeg36.jpg",
+   "categoriaId": 60058,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3456276,
+   "nome": "Antitranspirante Roll On Men 55Ml",
+   "sku": "53933",
+   "preco": 20.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5cpkjlv97s.jpg",
+   "categoriaId": 60308,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3456265,
+   "nome": "Pomada Capilar 4 Em 1 Men 100G",
+   "sku": "55993",
+   "preco": 46.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/huu8j6n7c8.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3456261,
+   "nome": "Shampoo E Condicionador Anticaspa 2 Em 1 Men 250Ml",
+   "sku": "55968",
+   "preco": 35.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mrvjw2yn0u.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3456164,
+   "nome": "Óleo Elixir Acetinado Capilar Lily 50Ml",
+   "sku": "90502",
+   "preco": 109.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3456138,
+   "nome": "Spray Perfumado Para Cabelos Hadyia 50Ml",
+   "sku": "95166",
+   "preco": 129.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3dwtsx7lv1.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3456076,
+   "nome": "Batom Líquido Vermelho Imprescindível Eudora Glam Duo Clinical Micropigmentação 3,5G",
+   "sku": "56761",
+   "preco": 64.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jji36dhyuq.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3456068,
+   "nome": "Match Máscara Capilar Science Pré E Pós Química 250G",
+   "sku": "86306",
+   "preco": 55.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l33kkbeva9.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 2206992,
    "nome": "Biografia Assinatura Desodorante Colônia Masculino Miniatura 25 ml",
@@ -439,7 +583,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -559,7 +703,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hfd800bea9.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -835,7 +979,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iwk1wm2mj3.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -979,7 +1123,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/okq4x13ch9.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1111,7 +1255,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fpm6jq2j1w.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -4519,7 +4663,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5gt0kgvj0h.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -5455,7 +5599,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1v8zkriofm.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5635,7 +5779,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/da1cncetf7.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -6295,7 +6439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cm8008skcg.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -7759,7 +7903,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x8j3kd788.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -9367,7 +9511,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w6h1omh2zw.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -9415,7 +9559,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6u2rn6nxpd.jpg",
    "categoriaId": 60063,
    "marcaId": 57,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -9535,7 +9679,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oh53nsjyql.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -12367,7 +12511,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l8rqp7d99c.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -12403,7 +12547,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mu9prnvvul.jpg",
    "categoriaId": 60059,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13639,7 +13783,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fh1cj63r6p.jpg",
    "categoriaId": 60066,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13795,7 +13939,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vcejdaiu4n.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14191,7 +14335,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d441isymgr.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -17143,7 +17287,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1zv28fklgl.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -17443,7 +17587,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t0ezu9efvw.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -17923,7 +18067,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4f0jdg7os.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21187,7 +21331,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bn08rxtg29.jpg",
    "categoriaId": 60053,
    "marcaId": 8719,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -21871,7 +22015,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/465opa2d61.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -22387,7 +22531,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8ugkmwp913.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -22951,7 +23095,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f0k1r976g9.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -26047,7 +26191,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u65pyi57ig.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -26059,7 +26203,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/590haxv2or.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -28315,7 +28459,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vaovpiutkc.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -31147,7 +31291,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/csjgj5pooj.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -31700,18 +31844,6 @@
    "categoriaId": 60056,
    "marcaId": 1,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1474215,
-   "nome": "Refil Loção Desodorante Hidratante Cuide-Se Bem Leite E Mel 350Ml",
-   "sku": "49886",
-   "preco": 58,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zi7zwyukl3.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -35126,13 +35258,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/tvcbhy2g8r.jpg"
    ],
    "atualizadoEm": "2026-12-02T19:53:20.407Z"
-  },
-  "1474215": {
-   "descricao": "Com textura cremosa e cheirinho suave, esta loção corporal mantém a pele hidratada com toque aveludado.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/zi7zwyukl3.jpg"
-   ],
-   "atualizadoEm": "2026-04-06T20:04:42.956Z"
   },
   "1474219": {
    "descricao": "até 95% de ação calmante para a pele com a potência antiestresse do maracujá.*• seu creme para o corpo de maracujá mudou, mas continua com textura e fragrância deliciosas\n\n• pele protegida e hidratada por até 72 horas\n\n• hidratante corporal que reequilibra a pele\n\n• textura leve e rápida absorção\n\n• creme com ação desodorante\n\n• feito com óleo de maracujá, rico em ácidos graxos essenciais\n\n• a linha Ekos Maracujá fortalece a renda de 876 famílias guardiãs da natureza.\n\n*porcentagem de participantes com resultados positivos na avaliação do atributo avaliado.",
@@ -52477,6 +52602,90 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/zb331bzkq7.jpg"
    ],
    "atualizadoEm": "2026-12-07T14:58:23.539Z"
+  },
+  "3456068": {
+   "descricao": "Ideal para o seu cronograma capilar reconstrução, a Máscara Capilar Match Science Pré e Pós-Química reconstrói a fibra do fio desde o córtex, reconectando as pontes capilares perdidas pela química e recuperando a força natural dos cabelos na 1ª aplicação. O resultado? Diminuição de 54% da quebra do cabelo, além de fios mais fortes e sedosos.*Com nova fórmula, traz uma combinação inteligente de ativos de alta performance para tratar danos extremos dos fios: o Ácido Itacônico e Microinfusão De Aminoácidos ,que reintegram e reestruturam a fibra capilar, além de reparar, hidratar e proteger o fio.Uma máscara capilar com benefícios de Pré e Pós Química :-Ação anti corte químico;-Reconstrói a fibra desde o córtex;-Reconecta as pontes capilares perdidas pela química;-Recupera a força natural dos cabelos desde a 1ª aplicação;-Diminui em 54% a quebra do cabelo. • Fios mais fortes e sedosos. Match O Boticário estudou a fundo os danos da química nos fios e traz uma linha com ativos de alta performance e eficácia cientificamente comprovada para preparar os cabelos antes de receber a química, ou seja, na pré-química, além de tratar cabelos pós-química, como descoloração, coloração, relaxamento, botox capilar, progressiva e permanente. Benefícios de Pré-Química, Auxilia na prevenção do corte químico-Repara, hidrata e auxilia na proteção do fio para receber a química -Microinfusão de aminoácidos que revitaliza e fortalece todo o complexo capilar -Fios brilhosos, macios e com balanço natural Benefícios de Pós-Química :Resgate 360º, da raiz ao comprimento: -Efeito anti-quebra-Reintegra e reestrutura a fibra capilar, ideal para quem deseja recuperar o fio pós corte químico* -Restaura o cabelo elástico dos danos causados pela química -Recupera a força natural dos cabelos na 1ª aplicação **  SOBRE MATCH SCIENCE PRÉ E PÓS- QUÍMICAIdeal para preparar os cabelos para receber um tratamento químico, além de recuperar o fio pós corte químico e fios enfraquecidos por química. Match Science P",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/l33kkbeva9.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T15:51:36.420Z"
+  },
+  "3456076": {
+   "descricao": "Quer lábios lindos sem abrir mão do cuidado? Duo Clinical é o batom duo de Eudora referência em cuidado expert para os lábios.Em edição limitada, o Batom Líquido Vermelho Imprescindível Eudora Glam Duo Clinical Micropigmentação é moderno e indispensável no seu kit de maquiagem, sendo dois em um: De um lado, temos um balm labial preenchedor que entrega tratamento dia e noite com efeito gloss, entregando uma cor única. Fora isso, possui:Fórmula possui 8 tipos de Ácido Hialurônico*, tratando e proporcionando aparência de lábios rejuvenescidos e garantindo 48h de hidratação;Efeito tint micropigmentado;Preenchimento imediato e aparência de lábios naturalmente tingidos, contornados e desenhados**.Do outro lado, apresentamos um batom matte de longa duração, com um tom de vermelho intenso e sofisticado para o seu visual. De aplicação confortável e alta cobertura, mantém a hidratação dos lábios sem craquelar ou esfarelar ao longo do dia e também:Não borra nem transfere;É aprovado por dermatologistas.Prático e com cuidado avançado para os seus lábios, o Batom Líquido Vermelho Imprescindível Eudora Glam Duo Clinical Micropigmentação vai ser tornar um aliado para mais autocuidado e amor próprio. Cuidado clinical avançado é com Glam Duo Clinical!Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.*8x Hialurónico referente a 8 tipos de Ácido Hialurônico presentes na fórmula do Balm Preenchedor.**Resultado comprovado pela percepção do consumidor em uso contínuo.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/jji36dhyuq.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T15:53:20.960Z"
+  },
+  "3456138": {
+   "descricao": "O Spray Perfumado Para Cabelos Hadiya envolve os seus fios com a sofisticação da perfumaria árabe, unindo a delicadeza radiante da rosa com o poder marcante do Oud. Este produto de cabelo O Boticário cuida da fibra capilar enquanto entrega uma assinatura olfativa intensa, proporcionando um brilho quente e luminoso sem pesar ou ressecar. Sinta o cuidado que valoriza a sua beleza e te acompanha com graciosidade por onde você for.-Até 12 horas de fixação nos fios,-Proporciona brilho luxuoso e o dobro de maciez,-Textura leve que não deixa o cabelo oleoso.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/3dwtsx7lv1.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:02:43.246Z"
+  },
+  "3456164": {
+   "descricao": "A expressão máxima da excelência olfativa de Lily em um ritual de nutrição para os seus cabelos. Com a fragrância de Lily, o Óleo Elixir Acetinado Capilar Lily nutre os fios, garante brilho acetinado, blindagem contra o frizz por 150h e proteção térmica até 250°C.Confira todos os benefícios do óleo capilar Lily :-Para todos os tipos de cabelo,-150h de controle do frizz,-Brilho e perfumação prolongada,-Óleo de Lírio Dourado e Blend de Óleos Preciosos.A fusão do Óleo de Lírio Dourado com um blend de óleos preciosos garante 100% mais luminosidade nos fios¹. Uma experiência sensorial que nutre profundamente, deixando os cabelos com o toque aveludado e a fragrância intensa e duradoura de Lily.Um ritual sofisticado para os cuidados capilares.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.1. Resultados obtidos através do uso combinado dos produtos (Lily Shampoo/Champô NutriçãoIluminadora+ Lily L’Or Máscara Condicionante Nutrição Iluminadora + Lily Óleo Elixir Acetinado Capilar) em comparação a shampoo/champô sem agentes condicionantes.PERGUNTAS FREQUENTESComo usar o ritual capilar Lily para garantir 100% mais luminosidade e 72h de nutrição?Para alcançar 100% mais luminosidade e até 72 horas de nutrição, siga o ritual completo de três etapas: aplique o Shampoo Nutrição Iluminadora nos cabelos molhados massageando suavemente até formar espuma cremosa e enxágue; passe a Máscara Condicionante Nutrição Iluminadora no comprimento e pontas deixando agir pelo tempo indicado; e finalize com algumas gotas do Óleo Elixir Acetinado Capilar Lily nos fios úmidos ou secos para proteção térmica e brilho radiante.A fragrância é muito doce ou enjoativa?Não. Lily L’Or equilibra a doçura sofisticada da Vanilla de Madagascar com a luminosidade límpida do bouquet floral branco de lírios. O resultado é um dulçor acolhedor, sofisticado e maduro, sem notas pesadas ou excessivamente açucaradas.O Óleo Elixir Acetinado Capilar Lily pesa nos fios ou deixa",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:05:26.707Z"
+  },
+  "3456261": {
+   "descricao": "Men leva o cuidado sem enrolação para outros momentos da rotina do homem. O Shampoo E Condicionador Anticaspa 2 em 1 Men tem fórmula de alto desempenho e fragrância refrescante, com fórmula multifuncional.  Conheça os benefícios do Shampoo e Condicionador Anticaspa:-Elimina as caspas visíveis¹ -Controla a oleosidade sem ressecar os fios, -Ajuda a acalmar o couro cabeludo¹-Entrega fragrância fresca Fougére Aromático- 2 em 1: limpa e condiciona.Completo, descomplicado e prático. Ideal para o homem autêntico que não abre mão do autocuidado nas atividades físicas.SOBRE MEN CABELOSO Boticário Men entrega soluções multifuncionais, completas e práticas para o cuidado capilar diário do homem, trazendo a combinação ideal entre performance e fragrância refrescante..Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.1 Resultados obtidos através de teste de eficácia percebida após 21 dias de uso do produto.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/mrvjw2yn0u.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:17:43.979Z"
+  },
+  "3456265": {
+   "descricao": "Men leva o cuidado sem enrolação para outros momentos da rotina do homem. Com nova fórmulaA Pomada Capilar 4 em 1 Men tem fórmula de alto desempenho, entregando um resultado multifuncional. Os benefícios desta pomada capilar entregam uma ação 4 em 1:1.Efeito matte 2.Não deixa resíduos 3.Efeito fixador e modelador duradouro 4.Não deixa o cabelo oleoso.Completo, descomplicado e prático. Ideal para o homem autêntico que não abre mão do autocuidado nas atividades físicas.SOBRE MEN CABELOSO Boticário Men entrega soluções multifuncionais, completas e práticas para o cuidado capilar diário do homem, trazendo a combinação ideal entre performance e fragrância refrescante.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/huu8j6n7c8.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:18:27.276Z"
+  },
+  "3456276": {
+   "descricao": "A fragrância que você mais gosta também no seu desodorante.O Antitranspirante Roll On MEN evita odores e excesso de transpiração, proporcionando uma gostosa sensação de frescor por muito mais tempo.Com cápsulas que prolongam a fragrância, este desodorante:-Oferece proteção de até 48 horas,-Mantém a hidratação natural da pele-Contém extratos vegetais que acalmam e garantem frescor para as axilas. -Fórmula que não contém álcool etílico.Sua embalagem prática é ideal para levar na mochila ou mala de viagem, garantindo cuidado diário em todos os momentos.Sinta-se protegido e perfumado o dia todo!Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/5cpkjlv97s.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:20:18.073Z"
+  },
+  "3456287": {
+   "descricao": "Men leva o cuidado sem enrolação para outros momentos da rotina do homem. O Sabonete em Barra Men tem fórmula multifuncional de alto desempenho. Com nova fórmula, o sabonete em barra Men:-Limpa e perfuma a pele;-Fragrância refrescante;-Mantém a hidratação natural da pele, deixando-a com aspecto saudável e bem cuidada.Completo, descomplicado e prático. Ideal para o homem autêntico que não abre mão do autocuidado no dia a dia.SOBRE MEN CORPO E BANHOO Boticário Men entrega soluções multifuncionais, completas e práticas para o cuidado diário, trazendo a combinação ideal entre performance e fragrância refrescante, com formulações que auxiliam na rotina de alto desempenho.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/pdz1kfeg36.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:21:38.082Z"
+  },
+  "3456299": {
+   "descricao": "Men une tecnologia a fórmulas potentes para desenvolver o seu melhor aliado contra a transpiração.O Antitranspirante Aerosol Jato Seco Men Invisible Protect entrega praticidade, proteção para suas axilas sem manchar as roupas.Ideal para a rotina, este desodorante antitranspirante promove 72 horas de proteção antibacteriana, deixando sua pele livre de maus odores. Com a exclusiva Tecnologia Shield Control desenvolvida por experts em ciência da pele. Conta com uma potente fórmula antitranspirante, combinada a um blend de Alantoína, Bisabolol e Vitamina E, reconhecidos por proteger, acalmar e cuidar da pele. Confira alguns de seus benefícios:-72 horas de proteção contra o mau odor e transpiração;-Não causa manchas amarelas nas roupas coloridas, brancas e pretas;-Mata 99,9% das bactérias causadoras do mau odor axilar;-Secagem rápida e toque seco;0% de álcool etílico e corantes.Além disso, o Antitranspirante Aerosol Men Invisible Protect possui cápsulas da fragrância amadeirada de MEN que neutralizam o mau odor ao detectar suor e movimentos do corpo.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/1qi25ivl7c.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:22:45.092Z"
+  },
+  "3456316": {
+   "descricao": "O Esfoliante Nutritivo Labial Quem Disse, Berenice? Lip, Please! traz esfoliação com mais cuidado para os seus lábios. Com cristais de açúcar que removem as células mortas sem agredir a pele dos lábios, este esfoliante labial Quem disse, Berenice? vai deixar seus lábios bem cuidados e prontos para qualquer produção. Entre seus componentes, temos Colágeno Vegetal, que aumenta a elasticidade e firmeza, Ácido Hialurônico, que hidrata profundamente, Óleo de Marula, que é rico em antioxidantes, Ômegas 6 e 9 e Aminoácidos, que nutrem, hidratam e protegem a pele.Nenhum produto Quem Disse, Berenice? é testado em animais, ou seja, estes itens possuem selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/yrvsseg828.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:24:10.104Z"
+  },
+  "3456335": {
+   "descricao": "Com Cuide-se Bem Feira, a feira é diferente, está em toda parte, vai com você aonde você for, no dia e na hora que você quiser!Em edição limitada, os Sabonetes em Barra Sortidos Cuide-se Bem Feira vão deixar sua pele super macia e com um delicioso cheirinho de frutas pós-banho.Trazendo uma salada de frutas* com tangerina, coco, melancia e maçã verde para o seu banho, estes sabonetes não só higienizam, mas também proporcionam: -Espuma cremosa; -Pele perfumada e aveludada; -Limpeza delicada sem ressecar a pele; -Livre de parabenos, silicones e petrolatos.Veganos e com 97% de ingredientes naturais, os sabonetes de Cuide-se Bem Feira também são embalados com plástico vegetal, trazendo cuidado com você e com o planeta.Para uma rotina mais prática, leve e sustentável, os Sabonetes em Barra Sortidos Cuide-se Bem Feira trazem a diversidade de uma feira para você se cuidar!SOBRE CUIDE-SE BEM FEIRA:A linha Cuide-se Bem Feira traz uma variedade de frutas, cores e texturas para você aproveitar uma feira deliciosa e 100% vegana. Com diversas fragrâncias e nova fórmula mais hidratante, você tem uma mistura de deliciosas vantagens.*Produto não comestível.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/4r5s3odw65.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:26:13.012Z"
+  },
+  "3456407": {
+   "descricao": "Zaad Eau de Parfum reúne os melhores ingredientes do mundo da perfumaria e foi desenvolvido para homens contemporâneos, sofisticados e seletivos. Inspirados pela busca incessante por expandir nossa vida por meio de viagens, unimos a Bergamota da Itália e o Cedro dos Estados Unidos para inspirar a criação desta fragrância Amadeirada Fresca que vai sempre te lembrar que viajar é preciso.É um eau de parfum masculino revigorante que apresenta nuances verdes herbais e notas cítricas. Em sua evolução fica um pouco especiada e traz um leve adocicado, finalizando com as notas amadeiradas de fundo.Por ser aromática na pele, pode ser usada durante o dia a dia e em todas as estações do ano.﻿Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Família olfativa: Amadeirada Fresca",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/5tevk3zhqk.jpg"
+   ],
+   "atualizadoEm": "2026-12-08T16:35:39.770Z"
   }
  }
 }

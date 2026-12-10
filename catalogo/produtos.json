@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-09T01:35:37.309Z",
+ "sincronizadoEm": "2026-12-10T06:03:32.038Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,42 @@
  ],
  "produtos": [
   {
+   "id": 3241234,
+   "nome": "Nécessaire KAIAK MASCULINO",
+   "sku": "224024",
+   "preco": 45,
+   "precoOriginal": 75,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wwfc8caimg.jpg",
+   "categoriaId": 60065,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2917347,
+   "nome": "Sabonete Barra Trio Dr.Botica Banho do Coração 80g cada",
+   "sku": "70683",
+   "preco": 40.4,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fk5ykcbul2.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3278451,
+   "nome": "Shampoo Infantil Cabelos Lisos  1A À 2C Dr.Botica Poção Da Espuma 400Ml",
+   "sku": "52122",
+   "preco": 47.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/offonq39b3.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
    "id": 3456407,
    "nome": "Zaad Eau De Parfum 50Ml",
    "sku": "48359",
@@ -247,7 +283,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -283,18 +319,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l33kkbeva9.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 2206992,
-   "nome": "Biografia Assinatura Desodorante Colônia Masculino Miniatura 25 ml",
-   "sku": "125664",
-   "preco": 50,
-   "precoOriginal": 72.1,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gx377gh4rd.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
    "estoque": 1,
    "kit": false
   },
@@ -931,7 +955,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/prpew30d8j.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1051,7 +1075,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mcgv03baxr.jpg",
    "categoriaId": 60057,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -1075,7 +1099,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9v8n9is4jk.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2983,7 +3007,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w0937ywlto.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": true
   },
   {
@@ -3355,19 +3379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9mwsxqmimq.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 4,
-   "kit": false
-  },
-  {
-   "id": 3278451,
-   "nome": "Shampoo Infantil Cabelos Lisos  1A À 2C Dr.Botica Poção Da Espuma 400Ml",
-   "sku": "52122",
-   "preco": 47.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/offonq39b3.jpg",
-   "categoriaId": null,
-   "marcaId": 7,
-   "estoque": 1,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -3595,18 +3607,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t2tngdpw9i.jpg",
    "categoriaId": 60060,
    "marcaId": 8719,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3241234,
-   "nome": "Presente natura kaiak nécessaire - Enquanto durarem os estoques",
-   "sku": "224024",
-   "preco": 45,
-   "precoOriginal": 75,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wwfc8caimg.jpg",
-   "categoriaId": 60065,
-   "marcaId": 1,
    "estoque": 1,
    "kit": false
   },
@@ -4459,7 +4459,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yyz2v809zz.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5083,7 +5083,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r1dcnp9f04.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -5143,7 +5143,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cbzn9doy1t.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6919,7 +6919,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1ljn2yb811.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -7487,18 +7487,6 @@
    "kit": false
   },
   {
-   "id": 2917347,
-   "nome": "Sabonete Barra Trio Dr.Botica Banho do Coração 80g cada",
-   "sku": "70683",
-   "preco": 40.4,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fk5ykcbul2.jpg",
-   "categoriaId": 60058,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 2917331,
    "nome": "Dr. Botica Poção da Aventura Colônia Infantil 120ml",
    "sku": "83684",
@@ -7796,30 +7784,6 @@
    "categoriaId": 60064,
    "marcaId": 2,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2903106,
-   "nome": "Essencial desodorante parfum pimenta feminino 25ml - 25 ml",
-   "sku": "255958",
-   "preco": 99.9,
-   "precoOriginal": 114.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d3buc151g2.jpg",
-   "categoriaId": 60054,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 2903095,
-   "nome": "Essencial desodorante parfum oud vanilla feminino 25ml",
-   "sku": "255955",
-   "preco": 99.9,
-   "precoOriginal": 114.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mh7ph4v1tp.jpg",
-   "categoriaId": 60054,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -8167,7 +8131,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y8tom5rep6.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -8563,7 +8527,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h5cryw6t7o.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 8,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -13075,7 +13039,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gceejq6df4.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -20947,7 +20911,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v5hk8e7h7i.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -26179,7 +26143,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jrvd8qcyxz.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -30691,7 +30655,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fc7330pku7.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -44901,13 +44865,6 @@
    ],
    "atualizadoEm": "2026-07-20T14:47:05.434Z"
   },
-  "2206992": {
-   "descricao": "Miniatura exclusiva de Biografia Assinatura para levar sempre com você.\nEsta miniatura de 25 ml é perfeita para presentear ou para experimentar um clássico da perfumaria masculina. O Desodorante Colônia Biografia Assinatura masculino é um aromático moderado, uma fragrância com facetas aromáticas e amadeiradas que contrastam com a sofisticação do cashmeran envolvido pelo frescor único do alecrim e da sálvia, trazendo ainda mais personalidade para a fragrância.\n\nFragrância:\nAromático moderado perfeito para o dia a dia e que dura até 8 horas na pele.\nGota olfativa:\n• Saída: pimenta-rosa, pimenta-preta, violeta e mandarina.\n• Corpo: alecrim, lavanda, sálvia e couro.\n• Fundo: cashmeran, vetiver, musgo de carvalho, breu-branco, fava tonka e palo-santo.\nNatura acessou o conhecimento tradicional associado ao patrimônio genético do breu branco dos associados da Associação das Erveiras e dos Erveiros do Ver-o-Peso e da Comunidade do Iratapuru (COMARU).",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/gx377gh4rd.jpg"
-   ],
-   "atualizadoEm": "2026-12-07T22:05:38.559Z"
-  },
   "2207024": {
    "descricao": "Humor a Rigor agora é Humor na Medida.\n• desodorante colônia masculino com 8 horas de duração na pele\n• exclusiva embalagem miniatura de 25 ml, ideal para levar na bolsa e reaplicar sempre que quiser\n• produzida com álcool orgânico e vidro reciclado\n• fragrância aromática amadeirada frutal\n• Humor na Medida mistura notas quentes de conhaque e rum com o frescor do cardamomo e um toque de priprioca, ingrediente natural da biodiversidade brasileira.",
    "fotos": [
@@ -49640,20 +49597,6 @@
    ],
    "atualizadoEm": "2026-10-20T00:50:47.331Z"
   },
-  "2903095": {
-   "descricao": "• miniatura exclusiva do deo parfum feminino, perfeita para levar na bolsa.\n• dura até 14 horas na pele.\n• tem como ingrediente a vanilla bahiana, especiaria da biodiversidade brasileira lapidada à mão.\n• traz também um adocicado realçado pelo magnífico buquê floral de rosa, muguet e jasmim.\n• assinatura olfativa envolvente que cria uma experiência sensual e licorosa.\n• a escolha perfeita para mulheres que gostam de fragrâncias intensas e sofisticadas.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/mh7ph4v1tp.jpg"
-   ],
-   "atualizadoEm": "2026-10-07T18:30:35.990Z"
-  },
-  "2903106": {
-   "descricao": "• miniatura exclusiva do deo parfum feminino, perfeita para levar na bolsa.\n• dura até 14 horas na pele.\n• deo parfum feminino amadeirado intenso com alto poder de fixação.\n• une o poder do oud, madeira nobre árabe, à sensualidade da piper, pimenta da Mata Atlântica.\n• exala elegância e força, com um toque floral de íris e jasmim, para encantar os sentidos.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/d3buc151g2.jpg"
-   ],
-   "atualizadoEm": "2026-10-07T18:31:27.719Z"
-  },
   "2903262": {
    "descricao": "• Restaura a saúde e o brilho dos cabelos danificados por processos químicos.\n• Devolve o viço de salão aos cabelos opacos e sem vida.\n• Nutrição Imediata: Dose extra de óleos que deixa o cabelo nutrido, macio e visivelmente melhor desde o 1º uso.\n• Controla o frizz indesejado e sela a cutícula perfeitamente.\n• Fórmula sem parabenos que deixa os fios macios e leves ao toque.",
    "fotos": [
@@ -49848,7 +49791,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/fk5ykcbul2.jpg"
    ],
-   "atualizadoEm": "2026-10-09T02:44:55.818Z"
+   "atualizadoEm": "2026-12-09T21:24:09.807Z"
   },
   "2923676": {
    "descricao": "",
@@ -51574,7 +51517,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/wwfc8caimg.jpg"
    ],
-   "atualizadoEm": "2026-11-16T14:46:45.280Z"
+   "atualizadoEm": "2026-12-09T23:44:44.609Z"
   },
   "3244632": {
    "descricao": "Poderoso e feminino, Eudora Noir Eau de Parfum traz um Chypre Ambarado marcante para você revelar seu eu mais luxuoso.",
@@ -51693,7 +51636,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/offonq39b3.jpg"
    ],
-   "atualizadoEm": "2026-11-19T22:06:49.196Z"
+   "atualizadoEm": "2026-12-09T21:23:11.575Z"
   },
   "3278783": {
    "descricao": "",

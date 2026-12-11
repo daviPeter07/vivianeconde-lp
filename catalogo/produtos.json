@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-10T06:03:32.038Z",
+ "sincronizadoEm": "2026-12-11T07:54:59.911Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,66 @@
   }
  ],
  "produtos": [
+  {
+   "id": 3473482,
+   "nome": "Deo Parfum Feminino Una Artisan 10 ml",
+   "sku": "218356",
+   "preco": 42.11,
+   "precoOriginal": 63.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/66b7whzggq.jpg",
+   "categoriaId": 60054,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3190936,
+   "nome": "Creme Acetinado Hidratante Corporal Elysée 250g",
+   "sku": "85796",
+   "preco": 149.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ztjpzc5x24.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3473326,
+   "nome": "Tododia hidratante para mãos flores 50g - 50 ml",
+   "sku": "221573",
+   "preco": 25.54,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ygbqpsbifc.jpg",
+   "categoriaId": 60337,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3473302,
+   "nome": "Desodorante Hidratante Corporal Tukumã 100 ml",
+   "sku": "189554",
+   "preco": 15.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7nulss6vq6.jpg",
+   "categoriaId": 60056,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3473265,
+   "nome": "Sabonete em barra puro vegetal cremoso e esfoliante refrescante - 4 un de 100 g",
+   "sku": "129799",
+   "preco": 43.4,
+   "precoOriginal": 45.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2sujsrpda9.jpg",
+   "categoriaId": 60058,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
   {
    "id": 3241234,
    "nome": "Nécessaire KAIAK MASCULINO",
@@ -595,7 +655,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -607,7 +667,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -631,7 +691,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g3n207oauh.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -643,7 +703,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r9fonyjmkb.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -835,7 +895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nvxfen2vta.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1279,7 +1339,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fpm6jq2j1w.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -1375,7 +1435,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6xyxd3crq3.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1639,7 +1699,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8m7c4gprzw.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3055,7 +3115,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/znc6gyll8y.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4055,18 +4115,6 @@
    "kit": true
   },
   {
-   "id": 3190936,
-   "nome": "Creme Acetinado Hidratante Corporal Elysée 250g",
-   "sku": "85796",
-   "preco": 129.9,
-   "precoOriginal": 149.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ztjpzc5x24.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3190901,
    "nome": "Espuma De Banho Boti Baby Lua 150ml",
    "sku": "59957",
@@ -4687,7 +4735,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kru8yzqvq8.jpg",
    "categoriaId": 60065,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5083,7 +5131,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r1dcnp9f04.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5635,7 +5683,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r3btj3enj1.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5779,7 +5827,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/da1cncetf7.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -6187,7 +6235,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rs8erg9kf1.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7051,7 +7099,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3bv2lzehv1.jpg",
    "categoriaId": 60065,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8251,7 +8299,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uu03d4yvor.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -8527,7 +8575,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h5cryw6t7o.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -9019,7 +9067,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6qankhakat.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 7,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -9043,7 +9091,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egdx0obrha.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 9,
+   "estoque": 8,
    "kit": false
   },
   {
@@ -9091,7 +9139,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hr7de56swy.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9463,7 +9511,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/414vfvnrwb.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -9475,7 +9523,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w6h1omh2zw.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9583,7 +9631,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ux3ovqvfqn.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10795,7 +10843,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/90uhanaw2z.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -11887,7 +11935,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mscccahd9u.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -12427,7 +12475,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qmwfyo43lt.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -12643,7 +12691,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0113il5dr6.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14203,7 +14251,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/sffpb842h.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14815,7 +14863,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wt10ya7du2.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15667,7 +15715,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/evkjzpyhpq.jpg",
    "categoriaId": 60064,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16819,7 +16867,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tjewy3sc0e.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -17083,7 +17131,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jkv5ka9wps.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -17911,7 +17959,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6uyh1p6b4t.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 4,
    "kit": true
   },
   {
@@ -19183,7 +19231,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rjbixfftyh.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -19219,7 +19267,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4r63bwwy2b.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -19663,7 +19711,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xabapbq6rt.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -20683,7 +20731,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c11ydpfs13.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -21979,7 +22027,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/465opa2d61.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -23203,7 +23251,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/47a2k9ezfm.jpg",
    "categoriaId": 60065,
    "marcaId": 8719,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -25327,7 +25375,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w4fv1hroud.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -26395,7 +26443,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ptj8817huh.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -26863,7 +26911,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ox91z7diol.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -28987,7 +29035,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2zukmatv74.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32539,7 +32587,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4znxlnoajp.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32575,7 +32623,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/346tn5gdl2.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33199,7 +33247,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ie8z4t544e.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -51316,7 +51364,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ztjpzc5x24.jpg"
    ],
-   "atualizadoEm": "2026-11-10T19:51:03.852Z"
+   "atualizadoEm": "2026-12-10T14:01:04.594Z"
   },
   "3194442": {
    "descricao": "",
@@ -52629,6 +52677,34 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/5tevk3zhqk.jpg"
    ],
    "atualizadoEm": "2026-12-08T16:35:39.770Z"
+  },
+  "3473265": {
+   "descricao": "• o sabonete Ekos que você conhece e ama ganhou uma nova embalagem\n• sabonete cremoso que limpa sem ressecar\n• sabonete esfoliante que ajuda arenovar a pele\n• 4 fragrâncias deliciosas para perfumar o corpo\n• sabonetes veganos que mantêm a hidratação natural da pele\n• feitos com óleos da biodiversidade brasileira\n• a linha Ekos contribui para regeneração da floresta e ajuda a fortalecer a renda de famílias guardiãs da Amazônia.\ncontém\ncaixa com 4 sabonetes em barra de 100 gramas cada, sendo 1 castanha, 1 maracujá, 1 buriti e 1 pitanga.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/2sujsrpda9.jpg"
+   ],
+   "atualizadoEm": "2026-12-10T13:53:54.417Z"
+  },
+  "3473302": {
+   "descricao": "• seu hidratante favorito mudou, mas continua com textura e fragrância deliciosas\n• desodorante corporal que hidrata por até 72 horas\n• estimula em 77% a produção de ácido hialurônico*\n• feito com óleo e manteiga bruta de tukumã, que intensificam a produção de ácido hialurônico\n• combate os sinais de envelhecimento precoce\n• dupla ação que preenche as camadas da pele\n• deixa a pele mais hidratada e uniforme\n• a linha Ekos Tukumã contribui para regeneração da Amazônia e fortalece a renda de 702 famílias guardiãs da floresta ligadas à colheita sustentável.\n\n*resultado comprovado por teste in vitro com o ativo.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/7nulss6vq6.jpg"
+   ],
+   "atualizadoEm": "2026-12-10T13:57:31.762Z"
+  },
+  "3473326": {
+   "descricao": "• mãos macias e perfumadas\n• evita o ressecamento da pele\n• textura cremosa de rápida absorção\n• nutrição prebiótica que se adapta às mudanças da sua pele\n• tamanho que cabe na bolsa\n• embalagem ilustrada com as flores que inspiram a fragrância.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/ygbqpsbifc.jpg"
+   ],
+   "atualizadoEm": "2026-12-10T14:00:48.128Z"
+  },
+  "3473482": {
+   "descricao": "• deo parfum que traz um chipre floral autêntico, como uma peça feita à mão\n• é a costura perfeita de flores e madeiras quentes\n• fragrância com um toque cremoso de vanila e cassis. enriquecida com priprioca, ingrediente da biodiversidade brasileira\n• frasco em formato prático para levar na bolsa ou nécesssaire.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/66b7whzggq.jpg"
+   ],
+   "atualizadoEm": "2026-12-10T14:17:15.970Z"
   }
  }
 }

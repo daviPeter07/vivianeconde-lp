@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-11T07:54:59.911Z",
+ "sincronizadoEm": "2026-12-12T08:00:40.689Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,438 @@
   }
  ],
  "produtos": [
+  {
+   "id": 1808842,
+   "nome": "Palette de Sombras Eudora Make O Diabo Veste Prada Runway Magazine 28g",
+   "sku": "95018",
+   "preco": 190,
+   "precoOriginal": 234.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r3k77l8t5z.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1507793,
+   "nome": "Color Trend Esmalte Glow Nasci para brilhar",
+   "sku": "163470",
+   "preco": 7,
+   "precoOriginal": 8.49,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/exgoll5kmv.jpg",
+   "categoriaId": 61659,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2464061,
+   "nome": "SHAMPOO LUMINA RESTAURAÇÃO E LISO PROLONGADO - 300ML",
+   "sku": "167286",
+   "preco": 53.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xb36t1oiyu.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3487645,
+   "nome": "Kit Kaiak Aventura Hidratante 100ml E Sabonete",
+   "sku": "347648",
+   "preco": 45,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4cquqe35sk.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 2592469,
+   "nome": "Batom Líquido Matte Supreme Vermelho Âmbar 4,0ml",
+   "sku": "79365",
+   "preco": 59.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1q3xbtg8he.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3487581,
+   "nome": "Hidratante Corporal Caramelo Salgado 50ml",
+   "sku": null,
+   "preco": 25,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/32isq7f0av.jpg",
+   "categoriaId": 60056,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3487520,
+   "nome": "Biografia assinatura masculino desodorante colônia 25ml",
+   "sku": "125664",
+   "preco": 72,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/35r3lzpyux.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3487362,
+   "nome": "Case Para Batom Customizável Preto Chique Glam Amulips",
+   "sku": "56641",
+   "preco": 22,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wlhmq2sao.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3487352,
+   "nome": "Case Para Batom Customizável Preto Chique Glam Amulips",
+   "sku": "56641",
+   "preco": 22,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/51v5ml19cm.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3487325,
+   "nome": "Sabonete em barra puro vegetal amora e flor de pêssego - 5 un de 90 g",
+   "sku": "181138",
+   "preco": 35,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5xhhayyap7.jpg",
+   "categoriaId": 60058,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3487268,
+   "nome": "AFTER SHAVE CUBA ORIGINAL 100ML",
+   "sku": null,
+   "preco": 90,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/csyoiu3elv.jpg",
+   "categoriaId": 61053,
+   "marcaId": 8719,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3487253,
+   "nome": "Combo Flor De Pêra E Melissa Grande",
+   "sku": "178945",
+   "preco": 160,
+   "precoOriginal": 210.7,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c83lipdbqg.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 3487249,
+   "nome": "Avon Care Prot Solar Toq Seco Fps 50 40g",
+   "sku": "136070",
+   "preco": 45,
+   "precoOriginal": 51.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c7ase71rk4.jpg",
+   "categoriaId": 60068,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3016306,
+   "nome": "Presente natura tododia miniaturas flor de era e melissa",
+   "sku": "264736",
+   "preco": 79.9,
+   "precoOriginal": 114.3,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9a2m2scsx6.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3487116,
+   "nome": "JEANNE ARTHES PARIS LOVER EAU DE PARFUM 50ML",
+   "sku": "200325",
+   "preco": 120,
+   "precoOriginal": 140,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cr9lc3ptc6.jpg",
+   "categoriaId": 60054,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3487011,
+   "nome": "Clash Creme Desodorante Hidratante Facial, 80 G",
+   "sku": "94426",
+   "preco": 55,
+   "precoOriginal": 69.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tnsvj8pbla.jpg",
+   "categoriaId": 60066,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2667427,
+   "nome": "Deo Corporal Natura Homem Cor.agio 100ml",
+   "sku": "124194",
+   "preco": 50,
+   "precoOriginal": 72.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/07dd02612p.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3486922,
+   "nome": "Refil Loção Renovadora Desodorante Hidratante Corporal Nativa Spa Lilac 350Ml",
+   "sku": "53347",
+   "preco": 69.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/og5bjcyl57.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3486901,
+   "nome": "Creme Pré e Pós-barba Multifuncional Natura Homem Elo",
+   "sku": "225295",
+   "preco": 59.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/sb8osv6dog.jpg",
+   "categoriaId": 61053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3486846,
+   "nome": "Cuide-Se Bem Acerola E Vai Desodorante Antitranspirante Aerossol, 150 Ml",
+   "sku": "96166",
+   "preco": 39.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/502lhxa4nc.jpg",
+   "categoriaId": 60308,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3486755,
+   "nome": "Deo parfum ilía completa 25 ml",
+   "sku": "162316",
+   "preco": 113.7,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1rvdmbj0mg.jpg",
+   "categoriaId": 60054,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3486702,
+   "nome": "Espuma De Barbear Hidratante Zaad 200Ml",
+   "sku": "48368",
+   "preco": 87.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rwf0rbwo84.jpg",
+   "categoriaId": 61053,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3486679,
+   "nome": "Loção Hidratante Desodorante Corporal Cuide-Se Bem Cereja Livre 400Ml",
+   "sku": "49897",
+   "preco": 78.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/52l4eds8tz.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3486628,
+   "nome": "Leave-in densificador antissinais - 150 ml",
+   "sku": "176398",
+   "preco": 96.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wxowoum0b0.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1939990,
+   "nome": "Kaiak Gel 2 Em 1 Barba Hid Aventura 100g",
+   "sku": "109854",
+   "preco": 52.16,
+   "precoOriginal": 65.2,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7m8dgpn9k6.jpg",
+   "categoriaId": 61053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3486324,
+   "nome": "Sabonete em Barra Puro Vegetal Natura Homem Elo",
+   "sku": "225296",
+   "preco": 65.4,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7gqsy16pkw.jpg",
+   "categoriaId": 60058,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1492094,
+   "nome": "SHAMPOO NATURA ESSENCIAL 100ML",
+   "sku": "04320",
+   "preco": 25,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/59kib1jkxo.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1487711,
+   "nome": "Shampoo 2 em 1  Natura Homem - 300 ml",
+   "sku": "151018",
+   "preco": 40,
+   "precoOriginal": 50.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pafxowuz2m.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3016379,
+   "nome": "REFIL máscara nutrição e Nanoprecisão - 250ml",
+   "sku": "200645",
+   "preco": 59.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ty687r9zcl.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2827826,
+   "nome": "Lumina refil condicionador brilho e nutrição de nanoprecisão - 300ml",
+   "sku": "200648",
+   "preco": 42.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lwfw8h39hl.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2464066,
+   "nome": "CONDICIONADOR LUMINA CABELOS LISOS OU ALISADOS - 300ML",
+   "sku": "167291",
+   "preco": 56.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zahmcj82la.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1497140,
+   "nome": "SHAMPOO EKOS PATAÚA 100ML",
+   "sku": "402080",
+   "preco": 25,
+   "precoOriginal": 40.3,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9194xrjjhi.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1497129,
+   "nome": "CONDICIONADOR EKOS PATAÚA 100ML",
+   "sku": "401928",
+   "preco": 25,
+   "precoOriginal": 37,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k9fu5o6jyj.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1474123,
+   "nome": "Creme de Banho Acetinado Lily 250ml",
+   "sku": "94515",
+   "preco": 104.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ti8wfg62tr.jpg",
+   "categoriaId": 60058,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2986660,
+   "nome": "Combo Manga Rosa E Água De Coco. 6 Itens",
+   "sku": "182743",
+   "preco": 190,
+   "precoOriginal": 231.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/13xg5lzy4o.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": true
+  },
+  {
+   "id": 3016385,
+   "nome": "Condicionador nutrição de nanoprecisão - 300ml",
+   "sku": "200658",
+   "preco": 56.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/spumzehuhb.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 3473482,
    "nome": "Deo Parfum Feminino Una Artisan 10 ml",
@@ -403,7 +835,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zb331bzkq7.jpg",
    "categoriaId": 60065,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -451,7 +883,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8tmphwp750.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -511,7 +943,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6lur5itsyd.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -811,7 +1243,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7o1hz5c6w.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -979,7 +1411,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/axynwqx55w.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -1039,7 +1471,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/krr2bi0qhg.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1220,18 +1652,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 1474123,
-   "nome": "Creme de Banho Acetinado Lily 250ml",
-   "sku": "94515",
-   "preco": 104.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ti8wfg62tr.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -1763,18 +2183,6 @@
    "kit": false
   },
   {
-   "id": 3393533,
-   "nome": "COMBO FLORATTA",
-   "sku": "98737",
-   "preco": 249.9,
-   "precoOriginal": 299.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5i7ap343zx.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
    "id": 3392462,
    "nome": "Refil Condicionador Match Liso Prolongado 250Ml",
    "sku": "83145",
@@ -1951,7 +2359,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/5/96599.jpg?v=93589507c71b",
    "categoriaId": null,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2263,7 +2671,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xrppxf1af8.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2323,7 +2731,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ecj1l94cvg.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2335,7 +2743,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xkfjs6yzwu.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2347,7 +2755,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tsqg2bk73q.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2647,7 +3055,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hoz5yjm0ny.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2899,7 +3307,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6bcfhcf4gj.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -3019,7 +3427,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/33idgw6pba.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -3031,7 +3439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/sbatlxyjjc.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -3079,7 +3487,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hnok0cp5qp.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -3103,7 +3511,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j4ellt82iq.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": true
   },
   {
@@ -3379,7 +3787,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/5/51074.jpg",
    "categoriaId": null,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3463,7 +3871,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/37m4p7nidn.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4147,7 +4555,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l0kl4ugcjk.jpg",
    "categoriaId": 60053,
    "marcaId": 8719,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4543,7 +4951,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gdsrjdu419.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4595,18 +5003,6 @@
    "kit": false
   },
   {
-   "id": 2667427,
-   "nome": "Deo Corporal Natura Homem Cor.agio 100ml",
-   "sku": "124194",
-   "preco": 50,
-   "precoOriginal": 72.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/07dd02612p.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 3016168,
    "nome": "Presente natura homem cor.agio elixir",
    "sku": "264719",
@@ -4615,7 +5011,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7w3fyces1s.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4627,7 +5023,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/n3797f3q2l.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4879,7 +5275,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c1fm2tmlmb.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4891,7 +5287,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l4znua6iiq.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5215,7 +5611,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/to90f0ke3b.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -5227,7 +5623,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oxpu2l5plb.jpg",
    "categoriaId": 60057,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5325,18 +5721,6 @@
    "marcaId": 1,
    "estoque": 1,
    "kit": false
-  },
-  {
-   "id": 2986660,
-   "nome": "Combo Manga Rosa E Água De Coco. 6 Itens",
-   "sku": "182743",
-   "preco": 190,
-   "precoOriginal": 231.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/13xg5lzy4o.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 0,
-   "kit": true
   },
   {
    "id": 2954640,
@@ -5527,7 +5911,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/umnpeohk5l.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -5827,7 +6211,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/da1cncetf7.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5875,7 +6259,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ifvyjixubc.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -5935,7 +6319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i1ch9dbap.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6079,7 +6463,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uc70z1drd4.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6115,7 +6499,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l389npxnl9.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6143,30 +6527,6 @@
    "kit": false
   },
   {
-   "id": 3016385,
-   "nome": "Condicionador nutrição - 300 ml",
-   "sku": "200658",
-   "preco": 56.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/spumzehuhb.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3016379,
-   "nome": "REFIL máscara nutrição - 250 ml",
-   "sku": "200645",
-   "preco": 59.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ty687r9zcl.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3016376,
    "nome": "Máscara nutrição - 250 ml",
    "sku": "200641",
@@ -6186,18 +6546,6 @@
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xrmuyrwv73.jpg",
    "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3016306,
-   "nome": "Presente natura tododia miniaturas flor de era e melissa",
-   "sku": "264736",
-   "preco": 79.9,
-   "precoOriginal": 114.3,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j7y1fn0dbv.jpg",
-   "categoriaId": 60061,
    "marcaId": 1,
    "estoque": 1,
    "kit": false
@@ -6547,7 +6895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uqjsoysmf2.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -7111,7 +7459,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0fiijzbh8e.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -7123,7 +7471,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j4tiksaacl.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -7255,7 +7603,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/km1yoewhow.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -7603,7 +7951,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mfftsiswu8.jpg",
    "categoriaId": 60308,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -7627,7 +7975,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/60ogieft2z.jpg",
    "categoriaId": 60057,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7927,7 +8275,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ocl5hfnly8.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8335,7 +8683,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/savprdnpty.jpg",
    "categoriaId": 60057,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -8625,18 +8973,6 @@
    "marcaId": 1,
    "estoque": 0,
    "kit": true
-  },
-  {
-   "id": 2827826,
-   "nome": "Lumina refil condicionador brilho e nutrição 300ml - 300 ml",
-   "sku": "200648",
-   "preco": 42.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lwfw8h39hl.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
   },
   {
    "id": 2827809,
@@ -9187,7 +9523,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9obwyx12vp.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 7,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -9523,7 +9859,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w6h1omh2zw.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9643,7 +9979,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4oj5pjhkvn.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10027,7 +10363,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/odizmhxum5.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10389,18 +10725,6 @@
    "marcaId": 7,
    "estoque": 0,
    "kit": true
-  },
-  {
-   "id": 2707334,
-   "nome": "Lumina refil condicionador máscara hidratação 250ml - 250 ml",
-   "sku": "200647",
-   "preco": 59.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bkmh5fl8gj.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
   },
   {
    "id": 2707126,
@@ -10819,7 +11143,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5isxk9afvc.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10843,7 +11167,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/90uhanaw2z.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10879,7 +11203,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/djxcq9dk72.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -11767,7 +12091,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/br692mc5wy.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -12115,7 +12439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lp072bvt93.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 7,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -12263,18 +12587,6 @@
    "kit": false
   },
   {
-   "id": 2592469,
-   "nome": "Batom Líquido Matte Supreme Vermelho Âmbar 4,0ml",
-   "sku": "79365",
-   "preco": 59.99,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1q3xbtg8he.jpg",
-   "categoriaId": 60063,
-   "marcaId": 5,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 2592454,
    "nome": "Glamour Intense Desodorante Colônia 75ml",
    "sku": "90953",
@@ -12307,7 +12619,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vjpluukddg.jpg",
    "categoriaId": 60058,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -12331,7 +12643,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/felfq71q77.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -12403,7 +12715,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gvptmgtyp4.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -12559,7 +12871,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mu9prnvvul.jpg",
    "categoriaId": 60059,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -12727,7 +13039,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a0u8mo4loq.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13123,7 +13435,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/avqphnnkk.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -13591,7 +13903,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/stmnscdv80.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -13832,30 +14144,6 @@
    "categoriaId": 60064,
    "marcaId": 1,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2464066,
-   "nome": "LUMINA COND ALISADOS 300ML PS - 300 ml",
-   "sku": "167291",
-   "preco": 56.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zahmcj82la.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 2464061,
-   "nome": "LUMINA SH ALISADOS 300ML COL ES - 300 ml",
-   "sku": "167286",
-   "preco": 53.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xb36t1oiyu.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -14467,7 +14755,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yg795mh468.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14575,7 +14863,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uvtu387vf3.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15295,7 +15583,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gzlhrpnakr.jpg",
    "categoriaId": 60053,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -16711,7 +16999,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d3pivbe4pm.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16747,7 +17035,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ggqw6hgbxo.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -17131,7 +17419,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jkv5ka9wps.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -17539,7 +17827,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wcp9zxqgnm.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -17743,7 +18031,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8dzorkwxlu.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -18007,7 +18295,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cp7zb8bvy6.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18319,7 +18607,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xhqj4ta8u7.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18607,7 +18895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bk9crj3non.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -18835,7 +19123,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cqyokdw31d.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -19499,18 +19787,6 @@
    "kit": false
   },
   {
-   "id": 2142202,
-   "nome": "Shower gel perfumado masculino 4 em 1: cabelo, corpo, barba e rosto essencial oud - 100 g",
-   "sku": "194788",
-   "preco": 37.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8opwonhex9.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 2135429,
    "nome": "Body Spray Desodorante Arbo 100ml",
    "sku": "83961",
@@ -19759,7 +20035,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lk1tqyml1a.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -20875,7 +21151,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/clsgb6cbwf.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -20971,7 +21247,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qe4dwxbybp.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21463,7 +21739,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1zg6kiyjh8.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -22135,7 +22411,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/s5l6zcarc8.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -22271,18 +22547,6 @@
    "kit": false
   },
   {
-   "id": 1939990,
-   "nome": "Kaiak Gel 2 Em 1 Barba Hid Aventura 100g",
-   "sku": "109854",
-   "preco": 52.16,
-   "precoOriginal": 65.2,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7m8dgpn9k6.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1939897,
    "nome": "PRESENTE NATURA KAIAK URBE PLB",
    "sku": "392048",
@@ -22339,7 +22603,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2zpgnyroj0.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -22735,7 +22999,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ncbnl7e6fo.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -22747,7 +23011,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o5k3hl33ca.jpg",
    "categoriaId": 60054,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -22759,7 +23023,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i0dqfkaknc.jpg",
    "categoriaId": 60056,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -23743,7 +24007,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d6mzog8z72.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -23767,7 +24031,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pxd3wd77pj.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -24079,7 +24343,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8y09fy5fx8.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24164,18 +24428,6 @@
    "categoriaId": 60054,
    "marcaId": 5,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1808842,
-   "nome": "Palette de Sombras Eudora Make O Diabo Veste Prada Runway Magazine 28g",
-   "sku": "95018",
-   "preco": 184.9,
-   "precoOriginal": 234.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r3k77l8t5z.jpg",
-   "categoriaId": 60063,
-   "marcaId": 5,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -24330,18 +24582,6 @@
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b9nroi04s6.jpg",
    "categoriaId": 60057,
-   "marcaId": 1,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1789530,
-   "nome": "Kit Sol, Mar e Piscina Tododia Manga Rosa e Água de Coco",
-   "sku": "241082",
-   "preco": 90,
-   "precoOriginal": 120,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/731ab34rcf.jpg",
-   "categoriaId": 60064,
    "marcaId": 1,
    "estoque": 0,
    "kit": false
@@ -26675,18 +26915,6 @@
    "kit": false
   },
   {
-   "id": 1497140,
-   "nome": "EKOS SH PATAUA PRG 100ML",
-   "sku": "402080",
-   "preco": 25,
-   "precoOriginal": 40.3,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9194xrjjhi.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1606975,
    "nome": "Ekos Des Hid Corp Firm Cupuacu 200ml",
    "sku": "203480",
@@ -26694,18 +26922,6 @@
    "precoOriginal": 105.9,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3347ppse1x.jpg",
    "categoriaId": 60056,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1497129,
-   "nome": "EKOS COND PATAUA PRG 100ML",
-   "sku": "401928",
-   "preco": 25,
-   "precoOriginal": 37,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k9fu5o6jyj.jpg",
-   "categoriaId": 60064,
    "marcaId": 1,
    "estoque": 1,
    "kit": false
@@ -26887,7 +27103,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1c7ykpotyg.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -27223,7 +27439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/edsa9y1upf.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -27271,7 +27487,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3y68fposnf.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -27415,7 +27631,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6rnlwa0l3f.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -28063,7 +28279,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cwvshahz32.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -28831,7 +29047,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fri7ut8qs1.jpg",
    "categoriaId": 61659,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -28841,18 +29057,6 @@
    "preco": 7,
    "precoOriginal": 8.49,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i2qtc39uqy.jpg",
-   "categoriaId": 61659,
-   "marcaId": 2,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1507793,
-   "nome": "Color Trend Esmalte Glow",
-   "sku": "163470",
-   "preco": 7,
-   "precoOriginal": 8.49,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/exgoll5kmv.jpg",
    "categoriaId": 61659,
    "marcaId": 2,
    "estoque": 0,
@@ -29035,7 +29239,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2zukmatv74.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -29095,7 +29299,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/p2ebnj3u5z.jpg",
    "categoriaId": 60067,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -29479,7 +29683,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r47ys7eyv6.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -29645,18 +29849,6 @@
    "preco": 25,
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kx03vb3bs7.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1492094,
-   "nome": "SHAMPOO NATURA ESSENCIAL 100ML",
-   "sku": "04320",
-   "preco": 25,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/59kib1jkxo.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
    "estoque": 1,
@@ -29851,7 +30043,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9e30v55z1p.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -29948,18 +30140,6 @@
    "categoriaId": 60337,
    "marcaId": 1,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1487711,
-   "nome": "Shampoo 2 em 1 - 300 ml",
-   "sku": "151018",
-   "preco": 40,
-   "precoOriginal": 50.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pafxowuz2m.jpg",
-   "categoriaId": 60064,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -30187,7 +30367,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xaf6pxowtt.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -30295,7 +30475,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a3tr8c17ff.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31327,7 +31507,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/p5wypvuuvl.jpg",
    "categoriaId": 60059,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -31471,7 +31651,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pulawi7p08.jpg",
    "categoriaId": 60308,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31963,7 +32143,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qjjfyx9tfg.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -31975,7 +32155,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qfmzxs1unq.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31999,7 +32179,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yh4pbj0de2.jpg",
    "categoriaId": 60057,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32215,7 +32395,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jpj2qbfv8f.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32623,7 +32803,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/346tn5gdl2.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32695,7 +32875,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5dvdmqz2fg.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -32875,7 +33055,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2j8s0dkqgw.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33067,7 +33247,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/84rvsve1eu.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33259,7 +33439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vdzelxy9uq.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33271,7 +33451,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0lb32yema9.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33283,7 +33463,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vkt3ldmimo.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33295,7 +33475,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qq568bw80s.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33307,7 +33487,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/61vzq48snu.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -35241,7 +35421,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ti8wfg62tr.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:54:06.759Z"
+   "atualizadoEm": "2026-12-11T14:56:52.018Z"
   },
   "1474140": {
    "descricao": "Com proteção térmica, este sérum entrega 2x mais brilho e perfumação por até 8 horas, com toque acetinado.",
@@ -36963,7 +37143,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/pafxowuz2m.jpg"
    ],
-   "atualizadoEm": "2026-04-08T23:22:59.008Z"
+   "atualizadoEm": "2026-12-11T15:45:59.180Z"
   },
   "1487722": {
    "descricao": "O Hidratante para Mãos e Áreas Ressecadas Natura Homem tem textura cremosa e fórmula que hidrata e promove conforto imediato para a pele das mãos, joelhos, cotovelos e demais áreas ressecadas. Seu tamanho é ideal para carregar na mochila ou nécesseire para reforçar a hidratação a qualquer momento do dia. Feito com Tecnologia DermoTech que cuida e fortalece a pele.",
@@ -37215,7 +37395,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/59kib1jkxo.jpg"
    ],
-   "atualizadoEm": "2026-04-09T19:45:27.032Z"
+   "atualizadoEm": "2026-12-11T15:47:40.487Z"
   },
   "1492199": {
    "descricao": "• Unidades por kit: 1.\n• Formato de venda: Unidade.\n• Tipo de embalagem: Bisnaga.\n• Gel de banho com 100g que limpa eficazmente sem ressecar a pele.\n• Fragrância amadeirada que proporciona sofisticação.\n• Forma espuma cremosa que garante limpeza suave.\n• Sensação refrescante e revigorante após o banho.",
@@ -37348,14 +37528,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/k9fu5o6jyj.jpg"
    ],
-   "atualizadoEm": "2026-04-30T13:25:01.975Z"
+   "atualizadoEm": "2026-12-11T15:19:25.948Z"
   },
   "1497140": {
    "descricao": "",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/9194xrjjhi.jpg"
    ],
-   "atualizadoEm": "2026-04-30T13:25:32.300Z"
+   "atualizadoEm": "2026-12-11T15:19:55.417Z"
   },
   "1497162": {
    "descricao": "• fórmula com ação antioxidante\n• cabelos 2 vezes mais protegidos contra poluição e radicais livres\n• preenche a cutícula e blinda contra agressões diárias\n• cabelo hidratado e com brilho saudável\n• resultados cientificamente comprovados desde a primeira aplicação*\n• tratamento para cabelos desidratados, com aspecto seco e danos leves.\n\n*benefícios comprovados com o uso da linha completa.",
@@ -37810,7 +37990,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/exgoll5kmv.jpg"
    ],
-   "atualizadoEm": "2026-04-12T23:00:40.516Z"
+   "atualizadoEm": "2026-12-11T23:10:57.142Z"
   },
   "1507800": {
    "descricao": "Cores vibrantes e unhas impecáveis!\nColor Trend reinventa a beleza das suas unhas com a nova fórmula do esmalte 10 Free. Expresse sua individualidade em cada detalhe.\n• Nova fórmula 10 Free, livre de substâncias nocivas.\n• Paleta de cores vibrantes para todos os estilos.\n• Acabamentos diversos para looks únicos.\n• Combinação perfeita de tendência, cuidado e praticidade.\n• Precauções: produto inflamável, mantenha a embalagem bem fechada, longe do calor ou chama e fora do alcance de crianças.",
@@ -41438,13 +41618,6 @@
    ],
    "atualizadoEm": "2026-05-27T15:36:40.850Z"
   },
-  "1789530": {
-   "descricao": "cabelos protegidos de sol, mar e piscina.\n• shampoo que limpa sem ressecar e remove os resíduos do verão\n• protege do ressecamento e realça o brilho do cabelo\n• condicionador que repõe os nutrientes dos fios para uma nutrição profunda\n• tira o aspecto opaco e repara as pontas sem vida, para cabelos mais saudáveis\n• spray com fórmula que protege os fios do ressecamento enquanto nutre\n• resultados imediatos: fios com mais brilho, radiância e com menos frizz\n• proteção UV: protege dos raios UV e dos danos do sol, mar e piscina\n• tecnologia prebiótica que cuida do cabelo da raiz às pontas\n• produtos com fragrância refrescante com notas frutais da manga rosa e água de coco.\n\ncontém\n1 shampoo 300 ml\n1 condicionador 280 ml.\ne 1 spray multi 200 ml.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/731ab34rcf.jpg"
-   ],
-   "atualizadoEm": "2026-05-27T15:42:00.976Z"
-  },
   "1789695": {
    "descricao": "pele macia e perfumada com toque envolvente e sensual.\n• enriquecido com óleo de amêndoas\n• deixa a pele macia e hidratada o dia todo\n• realça o seu brilho natural\n• promove a intimidade com o corpo, aflorando a beleza e a feminilidade.",
    "fotos": [
@@ -41569,7 +41742,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/r3k77l8t5z.jpg"
    ],
-   "atualizadoEm": "2026-05-28T22:45:11.059Z"
+   "atualizadoEm": "2026-12-12T01:22:29.348Z"
   },
   "1808869": {
    "descricao": "Uma fragrância Oriental Floral que traz toque de Bergamota, Calda de Framboesa e um Bouquet Floral poderoso.",
@@ -43007,7 +43180,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/7m8dgpn9k6.jpg"
    ],
-   "atualizadoEm": "2026-06-18T16:02:13.169Z"
+   "atualizadoEm": "2026-12-11T20:57:10.746Z"
   },
   "1940006": {
    "descricao": "• caixa de presente com estampa exclusiva\n• edição comemorativa de Dia das Mães\n• combina com várias linhas de presentes\n• pode ser reutilizada como item decorativo ou porta-objetos.\n\ntamanho\n15,4 centímetros de comprimento\n15,4 centímetros de largura\n7 centímetros de altura.",
@@ -44310,13 +44483,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/q3rhbhg1bb.jpg"
    ],
    "atualizadoEm": "2026-12-02T20:46:06.407Z"
-  },
-  "2142202": {
-   "descricao": "• limpa suavemente o corpo, cabelo, rosto e barba\n• mantém a hidratação natural da pele\n• proporciona sensação de frescor duradouro\n• fragrância intensa e sofisticada inspirada no Deo Parfum Essencial Oud Masculino\n• traz a imponência do oud, madeira mais nobre do mundo, com a sensualidade da copaíba, madeira da biodiversidade brasileira. madeiras realçadas com um toque exótico de especiarias.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/8opwonhex9.jpg"
-   ],
-   "atualizadoEm": "2026-07-13T16:15:38.781Z"
   },
   "2142364": {
    "descricao": "O Presente Contém: Body Splash Kaiak Urbe 100ml e Perfume Kaiak Urbe 100ml.",
@@ -46472,14 +46638,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/xb36t1oiyu.jpg"
    ],
-   "atualizadoEm": "2026-08-20T15:45:40.079Z"
+   "atualizadoEm": "2026-12-11T23:07:57.495Z"
   },
   "2464066": {
    "descricao": "• alinha as cutículas\n• cabelos 3 vezes mais macios\n• controle de frizz por 24 horas\n• promove uma recarga de nutrientes\n• 4 vezes mais efeito liso nos cabelos e proteção contra umidade por até 4 dias*\n• fragrância moderna e original. combina o frescor da mandarina com a maçã verde, um buquê floral e a sofisticação do musk e madeiras.\n\n*benefícios comprovados com o uso da linha completa.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/zahmcj82la.jpg"
    ],
-   "atualizadoEm": "2026-08-20T15:46:44.305Z"
+   "atualizadoEm": "2026-12-11T15:25:25.737Z"
   },
   "2464068": {
    "descricao": "• resultado de salão em casa por até 4 semanas\n• 3 vezes mais força\n• alinha as cutículas\n• cabelos mais nutridos e profundamente reparados\n• restauração imediata\n• o uso progressivo potencializa os resultados\n• 4 vezes mais efeito liso nos cabelos e proteção contra umidade por até 4 dias*\n• fragrância moderna e original. combina o frescor da mandarina com a maçã verde, um buquê floral e a sofisticação do musk e madeiras.\n\n*benefícios comprovados com o uso da linha completa.",
@@ -47424,7 +47590,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/1q3xbtg8he.jpg"
    ],
-   "atualizadoEm": "2026-09-03T16:32:07.494Z"
+   "atualizadoEm": "2026-12-11T23:01:40.903Z"
   },
   "2592488": {
    "descricao": "A Base Líquida Niina Secrets Hidra Glow apresenta 17 tons que representam a diversidade brasileira. Confira!",
@@ -48019,7 +48185,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/07dd02612p.jpg"
    ],
-   "atualizadoEm": "2026-11-09T00:25:29.514Z"
+   "atualizadoEm": "2026-12-11T21:49:37.021Z"
   },
   "2667474": {
    "descricao": "• seu hidratante favorito mudou, mas continua com textura e fragrância deliciosas\n• creme de pé feito com óleo bruto de castanha, rico em ômegas 6 e 9\n• promove nutrição intensa\n• hidrata imediatamente\n• ajuda a potencializar o brilho das unhas\n• textura cremosa de rápida absorção\n• contém ação desodorante\n• para cuidar de pés ressecados e rachadura dos pés\n• nova embalagem 100% alumínio reciclado\n• a linha Ekos Castanha contribui para a regeneração da Amazônia e ajuda a fortalecer a renda de 689 famílias guardiãs da floresta ligadas à colheita sustentável.",
@@ -48335,13 +48501,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/znlg0z6f12.jpg"
    ],
    "atualizadoEm": "2026-09-16T15:28:36.400Z"
-  },
-  "2707334": {
-   "descricao": "• versão refil mais sustentável e econômica\n• fórmula com ação antioxidante\n• cabelos 2 vezes mais protegidos contra poluição e radicais livres\n• preenche a cutícula e blinda contra agressões diárias\n• cabelo hidratado e com brilho saudável\n• resultados cientificamente comprovados desde a primeira aplicação*\n• tratamento para cabelos desidratados, com aspecto seco e danos leves.\n\n*benefícios comprovados com o uso da linha completa.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/bkmh5fl8gj.jpg"
-   ],
-   "atualizadoEm": "2026-09-16T15:52:29.213Z"
   },
   "2707531": {
    "descricao": "manteiga Hidratante 200g, body splash 200ml e Sabonete líquido 200ml em.calda.",
@@ -49373,11 +49532,11 @@
    "atualizadoEm": "2026-09-29T14:56:07.880Z"
   },
   "2827826": {
-   "descricao": "condicionador nutritivo ideal para cabelos secos e opacos.• versão refil mais econômica e sustentável\n\n• nutrição inteligente sem pesar os fios\n\n• condicionador que ​​promove 6 vezes menos atrito para desembaraço mais fácil\n\n• ​​cabelos com brilho imediato e duradouro\n\n• cabelos 5 vezes mais macios e sedosos\n\n• fórmula que restaura profundamente, repondo massa capilar\n\n• forma um escudo protetor para cabelo enfraquecido\n\n• selagem e alinhamento de cutículas do fio.​\n\nresultados comprovados com o uso da linha completa. ação em escala nanométrica, sem a presença de nanopartículas.",
+   "descricao": "condicionador nutritivo ideal para cabelos secos e opacos.\n• versão refil mais econômica e sustentável\n\n• nutrição inteligente sem pesar os fios\n\n• condicionador que ​​promove 6 vezes menos atrito para desembaraço mais fácil\n\n• ​​cabelos com brilho imediato e duradouro\n\n• cabelos 5 vezes mais macios e sedosos\n\n• fórmula que restaura profundamente, repondo massa capilar\n\n• forma um escudo protetor para cabelo enfraquecido\n\n• selagem e alinhamento de cutículas do fio.​\n\nresultados comprovados com o uso da linha completa. ação em escala nanométrica, sem a presença de nanopartículas.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/lwfw8h39hl.jpg"
    ],
-   "atualizadoEm": "2026-09-29T14:57:53.782Z"
+   "atualizadoEm": "2026-12-11T15:26:30.899Z"
   },
   "2830914": {
    "descricao": "",
@@ -50147,7 +50306,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/13xg5lzy4o.jpg"
    ],
-   "atualizadoEm": "2026-10-31T15:48:40.378Z"
+   "atualizadoEm": "2026-12-11T14:51:53.361Z"
   },
   "2987031": {
    "descricao": "",
@@ -50425,9 +50584,9 @@
   "3016306": {
    "descricao": "• hidratante para as mãos com ação prebiótica que se adapta ao que a pele precisa.\n• textura leve e cremosa que hidrata e perfuma ao longo do dia.\n• hidratante corporal com tamanho ideal para levar na bolsa.\n• body splash miniatura com fragrância floral aromática.\n• ótimo para levar com você e reaplicar sempre que quiser.\n\ncontém:\n1 body splash desodorante colônia feminino de 60 ml\n1 creme desodorante nutritivo para o corpo de 100 ml\n1 creme nutritivo para as mãos de 50 ml\n1 envelope de presente M",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/j7y1fn0dbv.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/9a2m2scsx6.jpg"
    ],
-   "atualizadoEm": "2026-10-21T15:21:26.313Z"
+   "atualizadoEm": "2026-12-11T22:19:41.528Z"
   },
   "3016359": {
    "descricao": "• textura translúcida que limpa na medida certa\n• limpeza inteligente que protege o couro cabeludo\n• shampoo que prepara os fios para o tratamento completo\n• promove brilho e maciez desde a 1ª lavagem\n• deixa os cabelos mais nutridos e hidratados desde a 1ª lavagem\n• forma um escudo protetor para o cabelo enfraquecido\n• alinha as cutículas do fio desde a 1ª lavagem.\n\nresultados comprovados com o uso da linha completa. ação em escala nanométrica, sem a presença de nanopartículas.",
@@ -50448,14 +50607,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ty687r9zcl.jpg"
    ],
-   "atualizadoEm": "2026-10-21T15:28:02.631Z"
+   "atualizadoEm": "2026-12-11T15:37:30.867Z"
   },
   "3016385": {
    "descricao": "• nutrição inteligente  sem pesar os fios\n• condicionador que ​​promove 6 vezes menos atrito para desembaraço mais fácil\n• ​​cabelos com brilho imediato e duradouro\n• cabelos 5 vezes mais macios e sedosos\n• fórmula que restaura profundamente, repondo massa capilar\n• forma um escudo protetor para cabelo enfraquecido\n• selagem e alinhamento de cutículas do fio.​\n\nresultados comprovados com o uso da linha completa. ação em escala nanométrica, sem a presença de nanopartículas.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/spumzehuhb.jpg"
    ],
-   "atualizadoEm": "2026-10-21T15:28:35.144Z"
+   "atualizadoEm": "2026-12-11T14:46:44.211Z"
   },
   "3016467": {
    "descricao": "a Colônia Águas Lavanda Feminino é uma fragrância leve e refrescante, ideal para quem busca uma sensação de bem-estar e tranquilidade. com o toque clássico e calmante da lavanda, esta colônia proporciona uma perfumação suave e delicada, perfeita para o uso diário.",
@@ -52377,13 +52536,6 @@
    ],
    "atualizadoEm": "2026-12-02T20:43:53.913Z"
   },
-  "3393533": {
-   "descricao": "",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/5i7ap343zx.jpg"
-   ],
-   "atualizadoEm": "2026-12-01T22:06:56.984Z"
-  },
   "3393559": {
    "descricao": "Para ser utilizado antes ou depois da química, esse shampoo prepara os fios, entregando limpeza sem ressecar.",
    "fotos": [
@@ -52705,6 +52857,139 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/66b7whzggq.jpg"
    ],
    "atualizadoEm": "2026-12-10T14:17:15.970Z"
+  },
+  "3486324": {
+   "descricao": "banho perfumado com fragrância amadeirada refrescante.\n• sabonete cremoso que limpa e perfuma a pele\n• facilita o deslize da lâmina ao barbear\n• mantém a hidratação natural da pele\n• ideal para usar junto com o Deo Parfum Natura Homem Elo.\n\ncontém\n1 caixa com 3 sabonetes em barra de 100 gramas cada.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/7gqsy16pkw.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T20:50:36.999Z"
+  },
+  "3486628": {
+   "descricao": "• fios mais encorpados e 100% alinhados por 24 horas\n• duas vezes mais brilho\n• oferece proteção térmica\n• fórmula com Tecnologia Bioproteína Tripla Ação + Complexo de Colágeno e Biopeptídios: trata os sinais da fragilidade, aspereza e porosidade dos fios grisalhos, redensifica os fios pela reposição de proteínas e aminoácidos perdidos ao envelhecer\n• nova fragrância com bergamota, frésia e sândalo.\n\nbenefícios com o uso da linha completa:\n• previne e reverte a aparição dos fios brancos\n• recupera a densidade e a textura para fios 100% alinhados por até 24 horas\n• cabelos mais encorpados, 3 vezes mais resistentes e com 2 vezes mais vitalidade\n• protege e estimula a produção de melanina, mantendo a pigmentação natural dos fios\n• tratamento progressivo com resultados cientificamente comprovados.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/wxowoum0b0.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T21:22:03.565Z"
+  },
+  "3486679": {
+   "descricao": "A Loção Hidratante Desodorante Corporal Cuide-se Bem Cereja Livre deixa sua pele macia e envolta em uma fragrância pura e delicada, entregando hidratação e perfumação com toda suculência do frescor da Cereja.Com 96% de ingredientes naturais, esta loção corporal que foi pensada para cuidar de você, tem textura leve e absorve rapidamente na pele, proporcionando até 48 horas de hidratação, além de entregar benefícios como: • Cheirinho de cereja; • Toque aveludado; •Hidratação prolongada; •Vegano; •Absorve rapidinho.Ideal para ser usado após o banho ou quando você precisa recuperar a maciez de sua pele, possui fórmula altamente hidratante, garantindo um momento de autocuidado com benefícios que vão além do básico, para trazer leveza à rotina. O resultado é uma pele macia, sedosa e perfumada.Cuide-se Bem Cereja Livre. Para cada parte do seu corpo, um toque de autocuidado. SOBRE A LINHA Cuide-se Bem Cereja Livre chegou para revolucionar o cuidado íntimo e corporal e trazer produtos que vão muito além do básico, deixando você ainda mais confiante com seu corpo e mais poderosa do que nunca. Cada item da linha entrega fragrância suave de cereja e ingredientes naturais, valorizando a saúde da região íntima.Todos os itens de Cuide-se Bem Cereja Livre são recomendados para maiores de 18 anos.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/52l4eds8tz.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T21:25:20.888Z"
+  },
+  "3486702": {
+   "descricao": "A Espuma de Barbear Hidratante Zaad entrega um barbear bem desenhado e sofisticado todos os dias.﻿Rica em propriedades emolientes e umectantes, permite o deslizar suave e preciso da lâmina, proporcionando maciez à pele e evitando irritações causadas pelo aparelho de barbear. A Espuma de Barbear Zaad em contato com a pele úmida entrega uma verdadeira experiência olfativa para sua rotina. Sua fragrância reúne os melhores ingredientes do mundo da perfumaria e foi desenvolvido para homens contemporâneos, sofisticados e seletivos. Em embalagem de 200ml, mais moderna e fácil de segurar, pode ser carregada na mochila ou nécessaire, ideal para fazer parte de suas viagens, ela entrega um barbear fácil e seguro em qualquer lugar. A Espuma de Barbear Hidratante Zaad promove a maciez da pele, evitando irritações e mantendo a hidratação natural da pele.Uma barba bem feita já conta ponto para você. Se for perfumada com sua fragrância favorita, melhor ainda! Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/rwf0rbwo84.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T21:27:36.265Z"
+  },
+  "3486755": {
+   "descricao": "• floral intenso, uma união entre força e delicadeza\n• combina a alegria da bergamota, um buquê floral aquoso e o frescor da pataqueira\n• as notas de cedro e musk trazem um toque envolvente\n• perfumação abundante\n• miniatura exclusiva\n• tamanho prático para levar na bolsa.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/1rvdmbj0mg.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T21:32:51.505Z"
+  },
+  "3486846": {
+   "descricao": "Sinta a energia para se movimentar! O Desodorante Antitranspirante Aerossol Cuide-se Bem Acerola e Vai possui a exclusiva Tecnologia Shield Control, desenvolvida por experts em ciência da pele. Traz uma fragrância que te motiva a treinar, possui jato seco e evita manchas ou resíduos nas roupas.Com fragrância refrescante, é um frutal cítrico que combina o frescor da Acerola com notas frutais suculentas da Maçã e Pomelo Rosa, uma excelente opção para você treinar com o autocuidado pré-treino garantido. E o melhor: cabe na bolsa do treino!• 72h de proteção contra o odor da transpiração,• Jato seco: axilas sequinhas e sem toque pegajoso,• Evita o aparecimento de manchas nas roupas,• Livre de álcool etílico e corantes.Você cheirosa no pré e pós-treino!Família Olfativa: Frutal CítricoSOBRE A LINHAA linha Cuide-se Bem Acerola e Vai é ideal para ser utilizada no pré e no pós-treino. Com fragrância inspirada na energia e refrescância da acerola, ajuda a te motivar para treinar² e te deixa cheirosa antes e depois do treino.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.1 Devido ao efeito refrescante.2 Com o uso da Loção Desodorante Hidratante, Loção Hidratante Relaxante ou Bruma Hidratante Refrescante.PERGUNTAS FREQUENTESQuanto tempo dura a proteção contra o suor e o mau odor?O Desodorante Antitranspirante Aerossol Cuide-se Bem Acerola e Vai oferece até 72 horas de proteção contínua contra a transpiração e o mau odor, contando com a exclusiva Tecnologia Shield Control, desenvolvida por especialistas em ciência da pele.Este desodorante antitranspirante aerossol mancha roupas esportivas ou escuras?Não. A fórmula foi desenvolvida para evitar o aparecimento de manchas e resíduos nas roupas, permitindo o uso de peças de treino pretas ou coloridas sem preocupações.Qual é a família olfativa deste desodorante antitranspirante aerossol?A fragrância pertence à família frutal cítrica, combinando o frescor energizante da acerola com notas fr",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/502lhxa4nc.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T21:40:55.639Z"
+  },
+  "3486901": {
+   "descricao": "creme masculino que facilita o barbear e hidrata a pele por 24 horas.\n• creme para barba prático e versátil para o cuidado masculino\n• pode ser utilizado durante e após o barbear\n• proporciona um deslize suave da lâmina e permite um barbear preciso\n• creme ideal para desenhar barbas e bigodes\n• pré e pós-barba com fórmula sem álcool\n• acalma a pele do rosto e evita o ressecamento\n• deixa a pele hidratada por até 24 horas, sem aspecto oleoso\n• perfuma a pele com fragrância amadeirada aromática, inspirada no Deo Parfum Natura Homem Elo.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/sb8osv6dog.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T21:46:17.130Z"
+  },
+  "3486922": {
+   "descricao": "O Refil Loção Renovadora Desodorante Hidratante Nativa Spa Lilac chegou para fazer prolongar o seu momento de autocuidado com a sua loção corporal favorita, para uma pele que se renova como as flores a cada temporada.Com uma combinação exclusiva de quatro flores lilases, a famosa Lavanda, a exuberante íris, a elegante Violeta e a pura referência da linha, Lilás, a fragrância resulta em uma perfumação floral inesquecível. Uma floralidade elegante, sofisticada e suave.Com Óleo de Quinoa e Bioretinol, este hidratante corporal também é formulado com 96% de ingredientes de origem natural, além de mais benefícios:-Acelera o processo natural de regeneração da pele;³-Estimula a produção de colágeno;-Protege a barreira cutânea por até 48h;-Pele revigorada e saudável.-Textura cremosa e consistente.Sendo mais poderoso e nutritivo que outros óleos do mercado, o Óleo de Quinoa¹ estimula em até 77% de produção de colágeno para a pele², trazendo mais potência para a sua rotina de cuidados.SOBRE NATIVA SPA LILACAs flores são a demonstração máxima de beleza da natureza, em todas as suas formas, cores e texturas. a cada nova estação elas se renovam e nos encantam com sua beleza. Nativa Spa Lilac nos convida a sentir a pele macia e delicada como o toque das flores com uma renovação profunda que mantém a pele saudável e rejuvenescida.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.¹ Bioéster 100% puro de quinoa.² Estudo In vitro em pele 3D do ingrediente bioéster de quinoa.³ Fórmulas com óleo de quinoa e bioretinol, que auxiliam na renovação da pele proporcionando um aspecto de pele nutrida e saudável. Exceto splash, sabonete e produtos de rosto.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/og5bjcyl57.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T21:47:58.048Z"
+  },
+  "3487011": {
+   "descricao": "O Hidratante Gel Facial Refrescante Clash entrega uma explosão de frescor na aplicação, hidratando por até 48 horas. Benefícios:-Para todos os tipos de pele-Hidratante com Ácido Hialurônico e esferas matificantes-Hidrata a pele sem deixá-la pegajosa-Textura confortável em gel-Efeito mate: toque seco imediatoIdeal para homens que não abrem mão dos cuidados para a pele masculina, esse creme facial para homem entrega embalagem prática que cabe na mochila ou nécessaire.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.PERGUNTAS FREQUENTESQuais são as principais funções e benefícios do Hidratante Gel Facial Clash?O Hidratante Gel Facial Refrescante Clash proporciona uma explosão imediata de frescor na aplicação e garante hidratação profunda por até 48 horas. Formulado com Ácido Hialurônico e esferas matificantes, ele entrega efeito mate duradouro, textura confortável em gel e rápida absorção sem deixar a pele pegajosa, sendo indicado para todos os tipos de pele.O Hidratante Desodorante Gel Facial Clash é indicado para pele oleosa ou com tendência a acne?Sim. O Hidratante Desodorante Gel Facial Refrescante Clash é desenvolvido para todos os tipos de pele, destacando-se pela textura em gel livre de sensação pegajosa e pela presença de esferas matificantes que garantem efeito mate e controle do brilho excessivo.Quanto tempo dura a hidratação proporcionada pelo Hidratante Desodorante Facial Clash?O Hidratante Desodorante Gel Facial Refrescante Clash entrega até 48 horas de ação contínua na pele, unindo a potência hidratante desodorante do Ácido Hialurônico com uma textura leve e refrescante.Como as esferas matificantes e o Ácido Hialurônico atuam na pele masculina?A fórmula combina o Ácido Hialurônico, responsável por manter a hidratação por até 48 horas sem pesar, com esferas matificantes que absorvem o excesso de secreção sebácea, proporcionando acabamento fosco e controle de brilho ao longo do dia.O Hidratante Desodorante Facial",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/tnsvj8pbla.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T21:57:17.889Z"
+  },
+  "3487116": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/cr9lc3ptc6.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T22:07:52.868Z"
+  },
+  "3487249": {
+   "descricao": "• Ampla proteção contra os raios solares UVA e UVB.\n• Exclusiva Tecnologia Derma 360°, oferecendo multiproteção e cuidado contínuo.\n• Resistente à água, mantendo o grau de proteção por até 1h20 no mar ou na piscina.\n• Ação antioxidante com Vitamina E, que protege a pele contra os danos causados pelo sol, vento e cloro.\n• Fórmula livre de óleos que ajuda a manter a pele hidratada sem sensação pegajosa.\n• É dermatologicamente testado e conta com o selo Cruelty Free.\n• Fórmula enriquecida com partículas que absorvem e controlam a oleosidade facial.\n• Perfeito como Primer de maquiagem: suaviza visivelmente a textura da pele e diminui a aparência dos poros antes da maquiagem.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/c7ase71rk4.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T22:21:25.962Z"
+  },
+  "3487253": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/c83lipdbqg.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T22:22:04.855Z"
+  },
+  "3487268": {
+   "descricao": "SENSAÇÃO REFRESCANTE\nACALMA E HIDRATA A PELE\nPERFUME MARCANTE E DURADOURO",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/csyoiu3elv.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T22:23:39.043Z"
+  },
+  "3487325": {
+   "descricao": "• sabonetes cremosos para uma limpeza gentil que não agride e não resseca\n• mantém hidratação natural da pele\n• combinação de ingredientes de origem natural\n• espuma cremosa e envolvente\n• banho revigorante e deliciosa sensação de maciez na pele\n• Amora e Flor de Pêssego é uma fragrância para deixar sua noite de verão ainda mais romântica e envolvente.\n\ncontém\ncaixa com 5 sabonetes em barra de 90 gramas cada.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/5xhhayyap7.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T22:31:08.521Z"
+  },
+  "3487352": {
+   "descricao": "A Case Preto Chique Glam Amulips vem para complementar o seu amuleto de Eudora para autoconfiança e poder pessoal. Pensadas exclusivamente para comportar seu batom Amulips, as cores das cases seguem a tendência de moda em alta nas passarelas. Esta case:Apresenta estampa em tons de dourado e pretoÉ elegante e sofisticadaEncaixa perfeitamente na base para montagem do batom A base, por sua vez, possui formato de bala e mantém o tom dourado da tampa. O produto é colecionável e presenteável, confira as outras cases e potencialize seu poder!Destaque o brilho que faz de você uma pessoa única!Como montar seu batom customizável:1. Escolha a cor e o acabamento do Batom Customizável Eudora Glam Amulips que mais combina com você. 2. Escolha entre 3 opções de cases com estampas exclusivas. 3. Ao montar o seu Batom Customizável, encaixe a parte inferior do Refil na base que acompanha a Case. Em seguida, retire a tampa transparente do Refil, substituindo-a por uma Case de sua escolha. *Os produtos são vendidos separadamente. *Esta case é exclusiva para o Batom Amulips e não é indicada para outros refis de batom.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/51v5ml19cm.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T22:34:41.229Z"
+  },
+  "3487362": {
+   "descricao": "A Case Preto Chique Glam Amulips vem para complementar o seu amuleto de Eudora para autoconfiança e poder pessoal. Pensadas exclusivamente para comportar seu batom Amulips, as cores das cases seguem a tendência de moda em alta nas passarelas. Esta case:Apresenta estampa em tons de dourado e pretoÉ elegante e sofisticadaEncaixa perfeitamente na base para montagem do batom A base, por sua vez, possui formato de bala e mantém o tom dourado da tampa. O produto é colecionável e presenteável, confira as outras cases e potencialize seu poder!Destaque o brilho que faz de você uma pessoa única!Como montar seu batom customizável:1. Escolha a cor e o acabamento do Batom Customizável Eudora Glam Amulips que mais combina com você. 2. Escolha entre 3 opções de cases com estampas exclusivas. 3. Ao montar o seu Batom Customizável, encaixe a parte inferior do Refil na base que acompanha a Case. Em seguida, retire a tampa transparente do Refil, substituindo-a por uma Case de sua escolha. *Os produtos são vendidos separadamente. *Esta case é exclusiva para o Batom Amulips e não é indicada para outros refis de batom.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/wlhmq2sao.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T22:36:09.725Z"
+  },
+  "3487520": {
+   "descricao": "Esta miniatura de 25 ml é perfeita para presentear ou para experimentar um clássico da perfumaria masculina. O Desodorante Colônia Biografia Assinatura masculino é um aromático moderado, uma fragrância com facetas aromáticas e amadeiradas que contrastam com a sofisticação do cashmeran envolvido pelo frescor único do alecrim e da sálvia, trazendo ainda mais personalidade para a fragrância.\n\nFragrância:\nAromático moderado perfeito para o dia a dia e que dura até 8 horas na pele.\n\nGota olfativa:\n• Saída: pimenta-rosa, pimenta-preta, violeta e mandarina.\n• Corpo: alecrim, lavanda, sálvia e couro.\n• Fundo: cashmeran, vetiver, musgo de carvalho, breu-branco, fava tonka e palo-santo.\nNatura acessou o conhecimento tradicional associado ao patrimônio genético do breu branco dos associados da Associação das Erveiras e dos Erveiros do Ver-o-Peso e da Comunidade do Iratapuru (COMARU).",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/35r3lzpyux.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T22:50:49.531Z"
+  },
+  "3487581": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/32isq7f0av.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T22:57:19.689Z"
+  },
+  "3487645": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/4cquqe35sk.jpg"
+   ],
+   "atualizadoEm": "2026-12-11T23:04:04.500Z"
   }
  }
 }

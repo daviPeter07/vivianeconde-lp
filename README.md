@@ -45,5 +45,5 @@ pnpm check
 
 <p align="center">
   Desenvolvido por
-  <a href="https://syncforge-business.vercel.app/"><img src="docs/syncforge.svg" height="14" alt="" /> <b>SyncForge</b></a>
+  <a href="https://syncforge.app.br/"><img src="docs/syncforge.svg" height="14" alt="" /> <b>SyncForge</b></a>
 </p>

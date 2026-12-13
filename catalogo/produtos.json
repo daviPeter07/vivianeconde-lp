@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-12T08:00:40.689Z",
+ "sincronizadoEm": "2026-12-13T06:12:35.018Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,42 @@
   }
  ],
  "produtos": [
+  {
+   "id": 2241751,
+   "nome": "Argan Oil Siàge Reconstrói os Fios 60ml",
+   "sku": "85995",
+   "preco": 70,
+   "precoOriginal": 84.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1zv28fklgl.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3493415,
+   "nome": "Multiprotetor clareador FPS 70 / FPUVA Cor 3 - 50 ml",
+   "sku": "183276",
+   "preco": 110,
+   "precoOriginal": 125,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vlumiedob2.jpg",
+   "categoriaId": null,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3493394,
+   "nome": "Body splash desodorante colônia framboesa e pimenta vermelha 200 ml - 200 ml",
+   "sku": "140385",
+   "preco": 70,
+   "precoOriginal": 96.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q5vsw0f9ul.jpg",
+   "categoriaId": null,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
   {
    "id": 1808842,
    "nome": "Palette de Sombras Eudora Make O Diabo Veste Prada Runway Magazine 28g",
@@ -1003,7 +1039,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h1gf916xan.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2251,7 +2287,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b393cba155.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -4075,7 +4111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t2tngdpw9i.jpg",
    "categoriaId": 60060,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7543,7 +7579,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vy2pjetkmy.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8527,7 +8563,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y8tom5rep6.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8647,7 +8683,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uu03d4yvor.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9187,7 +9223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0e6pzdspgt.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10951,7 +10987,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/azi6h0fz39.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": true
   },
   {
@@ -15943,7 +15979,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dyibvxbx32.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -17579,18 +17615,6 @@
    "kit": false
   },
   {
-   "id": 2241751,
-   "nome": "Argan Oil Siàge Reconstrói os Fios 60ml",
-   "sku": "85995",
-   "preco": 66.9,
-   "precoOriginal": 84.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1zv28fklgl.jpg",
-   "categoriaId": 60064,
-   "marcaId": 5,
-   "estoque": 2,
-   "kit": false
-  },
-  {
    "id": 2241733,
    "nome": "Condicionador Siàge Reconstrói Os Fios 200ml",
    "sku": "53520",
@@ -17959,7 +17983,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iv1nptpvqq.jpg",
    "categoriaId": 60308,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -19351,18 +19375,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0nk3g3g80m.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1507746,
-   "nome": "Color Trend Bolsa Holográfica",
-   "sku": "185961",
-   "preco": 32,
-   "precoOriginal": 42.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/96a2mw767x.jpg",
-   "categoriaId": 60055,
-   "marcaId": 2,
    "estoque": 1,
    "kit": false
   },
@@ -26611,7 +26623,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nm65qex1c4.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -29995,7 +30007,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oblmfpf5xq.jpg",
    "categoriaId": 60308,
    "marcaId": 2,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -31867,7 +31879,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kbazsc67xv.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -32827,7 +32839,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eh2fup0208.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32923,7 +32935,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fgllijrt6r.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -37970,13 +37982,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/6014ckoz9m.jpg"
    ],
    "atualizadoEm": "2026-04-12T22:35:22.039Z"
-  },
-  "1507746": {
-   "descricao": "BOLSA holográfica feita em material transparente. Cabe RG, CNH, Cartões e Dinheiro.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/96a2mw767x.jpg"
-   ],
-   "atualizadoEm": "2026-07-14T19:59:09.618Z"
   },
   "1507772": {
    "descricao": "",
@@ -45476,7 +45481,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/1zv28fklgl.jpg"
    ],
-   "atualizadoEm": "2026-07-23T21:01:53.686Z"
+   "atualizadoEm": "2026-12-12T19:50:26.635Z"
   },
   "2241864": {
    "descricao": "Nécessaire pink com design acolchoado e zíper duplo, ideal para organizar seus produtos com glamour e atitude.",
@@ -52990,6 +52995,20 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/4cquqe35sk.jpg"
    ],
    "atualizadoEm": "2026-12-11T23:04:04.500Z"
+  },
+  "3493394": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/q5vsw0f9ul.jpg"
+   ],
+   "atualizadoEm": "2026-12-12T18:53:19.133Z"
+  },
+  "3493415": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/vlumiedob2.jpg"
+   ],
+   "atualizadoEm": "2026-12-12T18:55:00.530Z"
   }
  }
 }

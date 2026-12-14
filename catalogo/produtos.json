@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-13T06:12:35.018Z",
+ "sincronizadoEm": "2026-12-14T06:01:51.696Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,174 @@
   }
  ],
  "produtos": [
+  {
+   "id": 2719824,
+   "nome": "Combo Liz D'ESSENCE",
+   "sku": "101294",
+   "preco": 230,
+   "precoOriginal": 250,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/85wbquoj6j.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": true
+  },
+  {
+   "id": 3501399,
+   "nome": "Combo Floratta Blue Crystal",
+   "sku": "176543",
+   "preco": 110,
+   "precoOriginal": 122.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u5vt9tcik6.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": true
+  },
+  {
+   "id": 3499748,
+   "nome": "Combo 3 Itens Patauá",
+   "sku": "184329",
+   "preco": 180,
+   "precoOriginal": 207.7,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nwh6krji6d.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": true
+  },
+  {
+   "id": 3309653,
+   "nome": "Kit MMBB Flor De Laranjeira",
+   "sku": "176787",
+   "preco": 140,
+   "precoOriginal": 173.3,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t73moqi8sa.jpg",
+   "categoriaId": 60055,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 3309811,
+   "nome": "Combo Shampoo e Condicionador MMBB 200ml",
+   "sku": "346789",
+   "preco": 80,
+   "precoOriginal": 93.5,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o6hhm4syad.jpg",
+   "categoriaId": 60055,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 1487355,
+   "nome": "Kit Presente Lily (4 itens)",
+   "sku": "89305",
+   "preco": 339.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7qw902eb3b.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1969268,
+   "nome": "Máscara de Blindagem Siàge Nutri Diamond 250g",
+   "sku": "88917",
+   "preco": 65,
+   "precoOriginal": 74.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/skwbbhbfhd.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1969235,
+   "nome": "Óleo Nutritivo Siàge Nutri Diamond 60ml",
+   "sku": "94401",
+   "preco": 75,
+   "precoOriginal": 82.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4f0jdg7os.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3393573,
+   "nome": "Match Condicionador Science Pré E Pós Química, 280 Ml",
+   "sku": "94530",
+   "preco": 45,
+   "precoOriginal": 49.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b1azlngyr8.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3393559,
+   "nome": "Shampoo Match Science Pré e Pós-Química 300ml",
+   "sku": "56796",
+   "preco": 40,
+   "precoOriginal": 47.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/28xmmp3nsb.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3456068,
+   "nome": "Match Máscara Capilar Science Pré E Pós Química 250G",
+   "sku": "86306",
+   "preco": 60,
+   "precoOriginal": 69.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l33kkbeva9.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3392446,
+   "nome": "Combo Lily Lor Nutrição Iluminadora",
+   "sku": "10000283",
+   "preco": 130,
+   "precoOriginal": 144.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/elooyjgkbs.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3456164,
+   "nome": "Óleo Elixir Acetinado Capilar Lily 50Ml",
+   "sku": "90502",
+   "preco": 110,
+   "precoOriginal": 129.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3153736,
+   "nome": "Loção Iluminadora Desodorante Hidratante Corporal Instance Pink Pitaya 150Ml",
+   "sku": "90985",
+   "preco": 29.9,
+   "precoOriginal": 39.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ayww0i7sgh.jpg",
+   "categoriaId": 60056,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 2241751,
    "nome": "Argan Oil Siàge Reconstrói os Fios 60ml",
@@ -803,18 +971,6 @@
    "kit": false
   },
   {
-   "id": 3456164,
-   "nome": "Óleo Elixir Acetinado Capilar Lily 50Ml",
-   "sku": "90502",
-   "preco": 109.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3456138,
    "nome": "Spray Perfumado Para Cabelos Hadyia 50Ml",
    "sku": "95166",
@@ -835,18 +991,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jji36dhyuq.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3456068,
-   "nome": "Match Máscara Capilar Science Pré E Pós Química 250G",
-   "sku": "86306",
-   "preco": 55.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l33kkbeva9.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
    "estoque": 1,
    "kit": false
   },
@@ -883,7 +1027,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wp4ds1nui6.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1423,7 +1567,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ijykjklx1q.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1471,7 +1615,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q3rhbhg1bb.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1963,7 +2107,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/edcaor7sjh.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2195,48 +2339,12 @@
    "kit": false
   },
   {
-   "id": 3393573,
-   "nome": "Match Condicionador Science Pré E Pós Química, 280 Ml",
-   "sku": "94530",
-   "preco": 39.9,
-   "precoOriginal": 49.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b1azlngyr8.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3393559,
-   "nome": "Shampoo Match Science Pré e Pós-Química 300ml",
-   "sku": "56796",
-   "preco": 38.9,
-   "precoOriginal": 47.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/28xmmp3nsb.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3392462,
    "nome": "Refil Condicionador Match Liso Prolongado 250Ml",
    "sku": "83145",
    "preco": 31.9,
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ip2jjhu2bb.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3392446,
-   "nome": "Combo Lily Lor Nutrição Iluminadora",
-   "sku": "10000283",
-   "preco": 122.8,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/elooyjgkbs.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
    "estoque": 1,
@@ -2359,7 +2467,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/5/89715.jpg?v=54c550f87fff",
    "categoriaId": null,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2527,7 +2635,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oro2axv4rt.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2995,7 +3103,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w7yk3ym1fh.jpg",
    "categoriaId": 60054,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3575,18 +3683,6 @@
    "kit": true
   },
   {
-   "id": 3309811,
-   "nome": "Combo Shampoo e Condicionador MMBB 200ml",
-   "sku": "346789",
-   "preco": 75,
-   "precoOriginal": 93.5,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o6hhm4syad.jpg",
-   "categoriaId": 60055,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": true
-  },
-  {
    "id": 3309796,
    "nome": "Humor sabonete em barra cremoso Meu Primeiro Humor 90g",
    "sku": "242083",
@@ -3621,18 +3717,6 @@
    "marcaId": 292,
    "estoque": 1,
    "kit": false
-  },
-  {
-   "id": 3309653,
-   "nome": "Kit MMBB Flor De Laranjeira",
-   "sku": "176787",
-   "preco": 135,
-   "precoOriginal": 173.3,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t73moqi8sa.jpg",
-   "categoriaId": 60055,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": true
   },
   {
    "id": 3309645,
@@ -4543,7 +4627,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b5bse85k08.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5207,18 +5291,6 @@
    "kit": false
   },
   {
-   "id": 3153736,
-   "nome": "Loção Iluminadora Desodorante Hidratante Corporal Instance Pink Pitaya 150Ml",
-   "sku": "90985",
-   "preco": 29.9,
-   "precoOriginal": 39.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ayww0i7sgh.jpg",
-   "categoriaId": 60056,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3153711,
    "nome": "Pulse Desodorante Colônia Action 100Ml",
    "sku": "87338",
@@ -5755,7 +5827,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x8nw2i2u5a.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6359,18 +6431,6 @@
    "kit": false
   },
   {
-   "id": 1487355,
-   "nome": "Kit Presente Lily (4 itens)",
-   "sku": "89305",
-   "preco": 339.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o07kaceuuc.jpg",
-   "categoriaId": 60061,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1648676,
    "nome": "KIT PRESENTE BOTICA 214 DARK MINT",
    "sku": "89961",
@@ -6451,7 +6511,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lgku38ebhv.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -6487,7 +6547,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5qstiuhaqy.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -6523,7 +6583,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egjtfdv87z.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7027,7 +7087,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hmvinqdn1n.jpg",
    "categoriaId": 60061,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -7051,7 +7111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7x08ttq7gh.jpg",
    "categoriaId": 60061,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -7651,7 +7711,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gtyid229h8.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -8959,7 +9019,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h5cryw6t7o.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -9559,7 +9619,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9obwyx12vp.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -10195,7 +10255,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bhlofcfs94.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -10355,18 +10415,6 @@
    "kit": true
   },
   {
-   "id": 2719824,
-   "nome": "Combo Liz D'ESSENCE",
-   "sku": "101294",
-   "preco": 230,
-   "precoOriginal": 250,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4og6ij25ig.jpg",
-   "categoriaId": 60061,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": true
-  },
-  {
    "id": 2719752,
    "nome": "Combo Liz Tradicional",
    "sku": "101197",
@@ -10399,7 +10447,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/odizmhxum5.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13423,7 +13471,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b467vemxn5.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13483,7 +13531,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/46pvn1no58.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -14971,7 +15019,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ktfelvhwpc.jpg",
    "categoriaId": 60056,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -18383,18 +18431,6 @@
    "kit": false
   },
   {
-   "id": 1969235,
-   "nome": "Óleo Nutritivo Siàge Nutri Diamond 60ml",
-   "sku": "94401",
-   "preco": 70,
-   "precoOriginal": 82.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4f0jdg7os.jpg",
-   "categoriaId": 60064,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1607162,
    "nome": "Avon Power Stay Batom Líquido Matte Glitter Effect 16h Nude Pérola",
    "sku": "148390",
@@ -18631,7 +18667,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xhqj4ta8u7.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -20311,7 +20347,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yroie12lx7.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -20791,7 +20827,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fz64mfvx01.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21559,7 +21595,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7a44eser28.jpg",
    "categoriaId": 60056,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -22496,18 +22532,6 @@
    "categoriaId": 60055,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1969268,
-   "nome": "Máscara de Blindagem Siàge Nutri Diamond 250g",
-   "sku": "88917",
-   "preco": 58.39,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/skwbbhbfhd.jpg",
-   "categoriaId": 60064,
-   "marcaId": 5,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -25675,7 +25699,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/amud4tdfwi.jpg",
    "categoriaId": 60064,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -29203,7 +29227,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/p9zu94ieza.jpg",
    "categoriaId": 60064,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -30715,7 +30739,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/huc6sqmg4y.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31471,7 +31495,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wpuslxdsol.jpg",
    "categoriaId": 60337,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32191,7 +32215,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yh4pbj0de2.jpg",
    "categoriaId": 60057,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32347,7 +32371,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6b4nfxe8z7.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33115,7 +33139,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2xl8wbj1v1.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33199,7 +33223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4n3h2zrsb2.jpg",
    "categoriaId": null,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33223,7 +33247,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tp1fpt66a8.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33355,7 +33379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7znaoy9wi7.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -37104,9 +37128,9 @@
   "1487355": {
    "descricao": "Sofisticação floral em cada toque: hidratação profunda e intensidade para exaltar sua força e delicadeza.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/o07kaceuuc.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/7qw902eb3b.jpg"
    ],
-   "atualizadoEm": "2026-10-22T23:13:48.953Z"
+   "atualizadoEm": "2026-12-13T17:07:48.695Z"
   },
   "1487367": {
    "descricao": "O amor com Floratta Red: limpeza, hidratação e uma fragrância marcante que envolve a pele com atitude.",
@@ -43206,7 +43230,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/y4f0jdg7os.jpg"
    ],
-   "atualizadoEm": "2026-07-18T14:36:45.674Z"
+   "atualizadoEm": "2026-12-13T16:36:49.423Z"
   },
   "1969243": {
    "descricao": "Condicionador Siàge Nutri Diamond: selagem imediata e nutrição com óleos preciosos para fios 5x mais macios.",
@@ -43227,7 +43251,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/skwbbhbfhd.jpg"
    ],
-   "atualizadoEm": "2026-06-22T13:57:21.796Z"
+   "atualizadoEm": "2026-12-13T16:37:20.146Z"
   },
   "1969280": {
    "descricao": "Bruma Siàge Nutri Diamond: proteção térmica de 250°C e efeito capa de chuva para blindagem total do frizz.",
@@ -48699,9 +48723,9 @@
   "2719824": {
    "descricao": "Desodorante Colônia 100ml e Creme Hidratante Desodorante Corporal 250g.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/4og6ij25ig.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/85wbquoj6j.jpg"
    ],
-   "atualizadoEm": "2026-09-17T19:08:38.787Z"
+   "atualizadoEm": "2026-12-13T23:03:49.171Z"
   },
   "2719954": {
    "descricao": "Shampoo, Condicionador,  máscara,  tônico e shampoo esfoliante.",
@@ -51248,7 +51272,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ayww0i7sgh.jpg"
    ],
-   "atualizadoEm": "2026-11-06T14:49:34.611Z"
+   "atualizadoEm": "2026-12-13T15:50:07.493Z"
   },
   "3153802": {
    "descricao": "Fã de cílios longos, sua nova paixão chegou! A Máscara de Cílios Alongamento Resistente à Água é um item de maquiagem que vai deixar seus cílios alongados e super pigmentados. Ideal para realçar o olhar e dar aquele toque especial na maquiagem do dia a dia com muita naturalidade.Com longa duração, esta máscara para cílios é resistente à água e ao suor, com alta fixação e excelente durabilidade. Agora você pode curtir o rolê ou compromisso sem se preocupar com o retoque na maquiagem para os olhos!!Essa máscara de cílios preta tem dupla imbatível de aplicador e fórmula que proporciona:-Alongamento já na primeira aplicação;-Resistência à água e ao suor-Não borra-Alta fixação- Longa duração;-Fórmula altamente pigmentada.Todos os benefícios em conjunto fazem com que essa máscara seja o produto ideal para completar o seu kit de maquiagem. Sua embalagem leve e compacta permite que ele seja levado para qualquer lugar!Nenhum produto Quem Disse, Berenice? é testado em animais, ou seja, este item possui selo Cruelty Free.",
@@ -51981,7 +52005,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/t73moqi8sa.jpg"
    ],
-   "atualizadoEm": "2026-11-23T15:42:25.989Z"
+   "atualizadoEm": "2026-12-13T17:13:47.806Z"
   },
   "3309666": {
    "descricao": "A Shakeira Homem-Aranha traz a estética de um dos super-heróis mais icônicos para a rotina.\nIdeal para utilizar na escola, atividades físicas ou em passeios com os amigos, ela é prática para transportar sucos, shakes ou outras bebidas favoritas.\nO item possui tampa de fechamento em rosca que evita vazamentos e alça fixa acoplada, facilitando o transporte para qualquer lugar.\nConta com uma estampa exclusiva com detalhes metalizados.\n\nLeve mais estilo e praticidade para todos os momentos!",
@@ -52009,7 +52033,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/o6hhm4syad.jpg"
    ],
-   "atualizadoEm": "2026-11-23T16:04:08.914Z"
+   "atualizadoEm": "2026-12-13T17:13:00.827Z"
   },
   "3309828": {
    "descricao": "",
@@ -52518,7 +52542,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/elooyjgkbs.jpg"
    ],
-   "atualizadoEm": "2026-12-01T20:45:40.488Z"
+   "atualizadoEm": "2026-12-13T16:19:09.788Z"
   },
   "3392462": {
    "descricao": "A ciência de Match cuida do seu cabelo e também do planeta: a embalagem refil é mais sustentável e usa 70% menos plástico. O Refil Condicionador Match Liso Prolongado sela e alinha fio a fio, para cabelos totalmente desembaraçados e com movimento.Recomendado para fios lisos naturais e alisados, o uso combinado da linha proporciona resultados imediatos que recuperam a saúde capilar: -Lisos mais lisos por 3 dias; -Fios 53% mais alinhados e 100% mais brilhosos; -Com ação anti-nós e zero pontas duplas; -Efeito disciplinante: superfície capilar alinhada sem pesar; -Protege contra a umidade; -Elimina o frizz.Especialista em cabelos, a linha traz dois ativos comprovados cientificamente e aprimorados em laboratório: Keraliss, um complexo biotecnológico proteico que fortalece, hidrata e alinha os fios; e Pantenol, ingrediente hidratante em sua forma 100% pura.Vegano, este condicionador para cabelos lisos é uma evolução de Match. Com alta perfumação, revoluciona ainda mais, para trazer toda credibilidade da ciência a favor da beleza e do tratamento capilar.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
@@ -52546,14 +52570,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/28xmmp3nsb.jpg"
    ],
-   "atualizadoEm": "2026-12-01T22:08:44.413Z"
+   "atualizadoEm": "2026-12-13T16:22:43.674Z"
   },
   "3393573": {
    "descricao": "",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/b1azlngyr8.jpg"
    ],
-   "atualizadoEm": "2026-12-01T22:10:13.348Z"
+   "atualizadoEm": "2026-12-13T16:23:08.613Z"
   },
   "3393654": {
    "descricao": "",
@@ -52756,7 +52780,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/l33kkbeva9.jpg"
    ],
-   "atualizadoEm": "2026-12-08T15:51:36.420Z"
+   "atualizadoEm": "2026-12-13T16:22:12.858Z"
   },
   "3456076": {
    "descricao": "Quer lábios lindos sem abrir mão do cuidado? Duo Clinical é o batom duo de Eudora referência em cuidado expert para os lábios.Em edição limitada, o Batom Líquido Vermelho Imprescindível Eudora Glam Duo Clinical Micropigmentação é moderno e indispensável no seu kit de maquiagem, sendo dois em um: De um lado, temos um balm labial preenchedor que entrega tratamento dia e noite com efeito gloss, entregando uma cor única. Fora isso, possui:Fórmula possui 8 tipos de Ácido Hialurônico*, tratando e proporcionando aparência de lábios rejuvenescidos e garantindo 48h de hidratação;Efeito tint micropigmentado;Preenchimento imediato e aparência de lábios naturalmente tingidos, contornados e desenhados**.Do outro lado, apresentamos um batom matte de longa duração, com um tom de vermelho intenso e sofisticado para o seu visual. De aplicação confortável e alta cobertura, mantém a hidratação dos lábios sem craquelar ou esfarelar ao longo do dia e também:Não borra nem transfere;É aprovado por dermatologistas.Prático e com cuidado avançado para os seus lábios, o Batom Líquido Vermelho Imprescindível Eudora Glam Duo Clinical Micropigmentação vai ser tornar um aliado para mais autocuidado e amor próprio. Cuidado clinical avançado é com Glam Duo Clinical!Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.*8x Hialurónico referente a 8 tipos de Ácido Hialurônico presentes na fórmula do Balm Preenchedor.**Resultado comprovado pela percepção do consumidor em uso contínuo.",
@@ -52777,7 +52801,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg"
    ],
-   "atualizadoEm": "2026-12-08T16:05:26.707Z"
+   "atualizadoEm": "2026-12-13T16:17:00.949Z"
   },
   "3456261": {
    "descricao": "Men leva o cuidado sem enrolação para outros momentos da rotina do homem. O Shampoo E Condicionador Anticaspa 2 em 1 Men tem fórmula de alto desempenho e fragrância refrescante, com fórmula multifuncional.  Conheça os benefícios do Shampoo e Condicionador Anticaspa:-Elimina as caspas visíveis¹ -Controla a oleosidade sem ressecar os fios, -Ajuda a acalmar o couro cabeludo¹-Entrega fragrância fresca Fougére Aromático- 2 em 1: limpa e condiciona.Completo, descomplicado e prático. Ideal para o homem autêntico que não abre mão do autocuidado nas atividades físicas.SOBRE MEN CABELOSO Boticário Men entrega soluções multifuncionais, completas e práticas para o cuidado capilar diário do homem, trazendo a combinação ideal entre performance e fragrância refrescante..Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.1 Resultados obtidos através de teste de eficácia percebida após 21 dias de uso do produto.",
@@ -53009,6 +53033,20 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/vlumiedob2.jpg"
    ],
    "atualizadoEm": "2026-12-12T18:55:00.530Z"
+  },
+  "3499748": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/nwh6krji6d.jpg"
+   ],
+   "atualizadoEm": "2026-12-13T18:45:46.580Z"
+  },
+  "3501399": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/u5vt9tcik6.jpg"
+   ],
+   "atualizadoEm": "2026-12-13T22:54:26.090Z"
   }
  }
 }

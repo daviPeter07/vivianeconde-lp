@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-14T06:01:51.696Z",
+ "sincronizadoEm": "2026-12-15T12:24:17.336Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,294 @@
  ],
  "produtos": [
   {
+   "id": 2239527,
+   "nome": "Desodorante Ulric de Varens Vip 200ML",
+   "sku": "2131015",
+   "preco": 45,
+   "precoOriginal": 60,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/umuht10grp.jpg",
+   "categoriaId": 60308,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3504978,
+   "nome": "Bruma Corporal Women'Secret Flowerland Over Rose - Body Mist Feminino",
+   "sku": "2130694",
+   "preco": 120,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/upggcfm414.jpg",
+   "categoriaId": 60054,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3507420,
+   "nome": "Combo Nutrição Regeneradora",
+   "sku": "234768",
+   "preco": 210,
+   "precoOriginal": 248.6,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tagk4ej00v.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 3507279,
+   "nome": "Comno Eudora",
+   "sku": "462748",
+   "preco": 90,
+   "precoOriginal": 102.98,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d3ykqx1xbr.jpg",
+   "categoriaId": 60061,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 2151586,
+   "nome": "Luna 75 ml - 75 ml",
+   "sku": "44452",
+   "preco": 130,
+   "precoOriginal": 185.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4kr4mt2p1r.jpg",
+   "categoriaId": 60054,
+   "marcaId": 1,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3507037,
+   "nome": "Combo Frutas Vermelhas Eudora",
+   "sku": "375695",
+   "preco": 90,
+   "precoOriginal": 119.98,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u79fwxr687.jpg",
+   "categoriaId": 60061,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 3506895,
+   "nome": "Combo La Victorie Intense Nat/26",
+   "sku": "97365",
+   "preco": 279.9,
+   "precoOriginal": 389.89,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/38hsz7d30e.jpg",
+   "categoriaId": 60061,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3506846,
+   "nome": "Shampoo Match Nutrição Regeneradora 300Ml",
+   "sku": "59583",
+   "preco": 37.9,
+   "precoOriginal": 47.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f14qik02g4.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3506833,
+   "nome": "Condicionador Match Nutrição Regeneradora 280Ml",
+   "sku": "59582",
+   "preco": 39.9,
+   "precoOriginal": 49.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gwq94ft658.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3506756,
+   "nome": "Máscara Capilar Match Nutrição Regeneradora 250G",
+   "sku": "59581",
+   "preco": 54.9,
+   "precoOriginal": 67.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wtu8tbl3g1.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3506610,
+   "nome": "Magic Spray Capilar Siàge Combate O Frizz 30G",
+   "sku": "47171",
+   "preco": 47.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/s2hutzthji.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3506558,
+   "nome": "Sabonete Líquido Íntimo Instance Frutas Vermelhas 180Ml",
+   "sku": "85306",
+   "preco": 44.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cj1pme1oh6.jpg",
+   "categoriaId": 60058,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3506530,
+   "nome": "Óleo Multifuncional Glorioso Nativa Spa Ameixa Negra 85Ml",
+   "sku": "87050",
+   "preco": 144.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gzr7jpqx6p.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1474531,
+   "nome": "Malbec Desodorante Colônia 100Ml",
+   "sku": "90513",
+   "preco": 220,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b393cba155.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 12,
+   "kit": false
+  },
+  {
+   "id": 3505635,
+   "nome": "Presente Naturé diversão no banho",
+   "sku": "252882",
+   "preco": 74.9,
+   "precoOriginal": 96.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t0wcz6ofd9.jpg",
+   "categoriaId": 60055,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": true
+  },
+  {
+   "id": 3505141,
+   "nome": "BBW Japanese Che. Blossom",
+   "sku": "2127000",
+   "preco": 50,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fwq7jxqr7n.jpg",
+   "categoriaId": 60056,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3505124,
+   "nome": "BBW Japanese Cherry Blossom",
+   "sku": "2127001",
+   "preco": 50,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qq7bknkiba.jpg",
+   "categoriaId": 60054,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3505071,
+   "nome": "BBW Shea Butter Hand Crem 29ml",
+   "sku": "2126355",
+   "preco": 50,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kyoi8olud5.jpg",
+   "categoriaId": 60337,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1880356,
+   "nome": "Kit Perfume New Brand Delicious Eau de Parfum Feminino",
+   "sku": "2130504",
+   "preco": 200,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lbuslyxf62.jpg",
+   "categoriaId": 60061,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3504918,
+   "nome": "Perfume Assala - Eau De Parfum Compartilhável",
+   "sku": "2130481",
+   "preco": 400,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r80jdox7uo.jpg",
+   "categoriaId": 60053,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3504875,
+   "nome": "Perfume Assala Royal Pure - Eau de Parfum Compartilhável",
+   "sku": "2129834",
+   "preco": 400,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e4st6tb9pt.jpg",
+   "categoriaId": 60053,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3504834,
+   "nome": "Perfume Assala Nasma Candy - Eau De Parfum Compartilhável",
+   "sku": "2130956",
+   "preco": 330,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3g1iluu4z3.jpg",
+   "categoriaId": 60054,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2700549,
+   "nome": "Perfume Ulric de Varens UDV For Men - Eau de Toilette Masculino",
+   "sku": "2101720",
+   "preco": 120,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l0kl4ugcjk.jpg",
+   "categoriaId": 60053,
+   "marcaId": 8719,
+   "estoque": 4,
+   "kit": false
+  },
+  {
+   "id": 3504621,
+   "nome": "Perfume Ulric de Varens - UDV Flash - Eau de Toilette Masculino 100ml",
+   "sku": "2119085",
+   "preco": 120,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/txrlxt50xv.jpg",
+   "categoriaId": 60053,
+   "marcaId": 8719,
+   "estoque": 2,
+   "kit": false
+  },
+  {
    "id": 2719824,
    "nome": "Combo Liz D'ESSENCE",
    "sku": "101294",
@@ -235,7 +523,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4f0jdg7os.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -295,7 +583,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -1075,7 +1363,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1i3kzuwjdc.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -1087,7 +1375,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6jyl5p4590.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -1099,7 +1387,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/73i3vhbmzf.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -1183,7 +1471,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h1gf916xan.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1219,7 +1507,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8nq1kfruwa.jpg",
    "categoriaId": 60068,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1279,7 +1567,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -1399,7 +1687,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hfd800bea9.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -2131,7 +2419,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yffdue5wnl.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -2371,7 +2659,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/p1wegzmrm.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2384,18 +2672,6 @@
    "categoriaId": 60056,
    "marcaId": 7,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1474531,
-   "nome": "Malbec Desodorante Colônia 100Ml",
-   "sku": "48130",
-   "preco": 220,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b393cba155.jpg",
-   "categoriaId": 60053,
-   "marcaId": 7,
-   "estoque": 2,
    "kit": false
   },
   {
@@ -3104,18 +3380,6 @@
    "categoriaId": 60054,
    "marcaId": 222,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2151586,
-   "nome": "Luna 75 ml - 75 ml",
-   "sku": "44452",
-   "preco": 120,
-   "precoOriginal": 185.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4kr4mt2p1r.jpg",
-   "categoriaId": 60054,
-   "marcaId": 1,
-   "estoque": 2,
    "kit": false
   },
   {
@@ -4147,18 +4411,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0heoca3wu6.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1880356,
-   "nome": "Kit Perfume New Brand Delicious Eau de Parfum Feminino 100ml + Hidratante Corporal 130ml + Gel de Banho 130ml + Miniatura 15ml",
-   "sku": "2130504",
-   "preco": 200,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lbuslyxf62.jpg",
-   "categoriaId": 60061,
-   "marcaId": 8719,
    "estoque": 0,
    "kit": false
   },
@@ -4363,7 +4615,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zwhdee6d8v.jpg",
    "categoriaId": 60065,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4375,7 +4627,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2q426hywn5.jpg",
    "categoriaId": 60063,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4664,18 +4916,6 @@
    "categoriaId": 60055,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2700549,
-   "nome": "Perfume Ulric de Varens UDV For Men - Eau de Toilette Masculino",
-   "sku": "210131",
-   "preco": 120,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l0kl4ugcjk.jpg",
-   "categoriaId": 60053,
-   "marcaId": 8719,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -5635,7 +5875,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r1dcnp9f04.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5995,7 +6235,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zcjhnt5xvp.jpg",
    "categoriaId": 60308,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6667,7 +6907,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3c0l44ta20.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6947,18 +7187,6 @@
    "kit": false
   },
   {
-   "id": 2903077,
-   "nome": "Presente Naturé diversão no banho: Shampoo 2em1 E Sabonete Líquido",
-   "sku": "252882",
-   "preco": 74.9,
-   "precoOriginal": 96.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5lgoyqk0n3.jpg",
-   "categoriaId": 60055,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3004189,
    "nome": "Combo Shampoo 2em1 E Sabonete 5x90g",
    "sku": "172247",
@@ -6979,7 +7207,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uetim1m641.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -6991,7 +7219,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uqjsoysmf2.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -7123,7 +7351,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o0mo2tnaz5.jpg",
    "categoriaId": 60061,
    "marcaId": 8719,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -7471,7 +7699,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9evl95wd31.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9163,7 +9391,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yub6nx2t92.jpg",
    "categoriaId": 60056,
    "marcaId": 222,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9919,7 +10147,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ct59q3yi7f.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10879,7 +11107,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -10975,7 +11203,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yq1j9lx8h7.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -11599,7 +11827,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7076l58ouo.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13483,7 +13711,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gceejq6df4.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -13531,7 +13759,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/46pvn1no58.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14335,7 +14563,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rem2yorqu7.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -14407,7 +14635,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e90wkssqag.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15043,7 +15271,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/urf5uyfock.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15835,7 +16063,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bko2f31th2.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16007,18 +16235,6 @@
    "kit": false
   },
   {
-   "id": 2239527,
-   "nome": "Desodorante Ulric de Varens Vip 200ML",
-   "sku": "2131015",
-   "preco": 45,
-   "precoOriginal": 60,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/umuht10grp.jpg",
-   "categoriaId": 60053,
-   "marcaId": 8719,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 2215537,
    "nome": "Mini Kit Boti Baby Ninho (2 itens)",
    "sku": "54879",
@@ -16027,7 +16243,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dyibvxbx32.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -17239,7 +17455,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tjewy3sc0e.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -17503,7 +17719,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jkv5ka9wps.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -20347,7 +20563,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yroie12lx7.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21163,7 +21379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jzzot54mtx.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -21667,7 +21883,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bn08rxtg29.jpg",
    "categoriaId": 60053,
    "marcaId": 8719,
-   "estoque": 4,
+   "estoque": 7,
    "kit": false
   },
   {
@@ -21691,7 +21907,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g80tj4m5wk.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21763,7 +21979,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mn2kvybb0f.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21787,7 +22003,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1zg6kiyjh8.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -22843,7 +23059,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8ugkmwp913.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -25051,7 +25267,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gcsdbpfg1q.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -25315,7 +25531,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jf480e1wdn.jpg",
    "categoriaId": 60063,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -26791,7 +27007,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1ydydl7dkk.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -27487,7 +27703,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8gcukc8z77.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -28675,7 +28891,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ee0rionqbn.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -29275,7 +29491,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2zukmatv74.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -29707,7 +29923,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ob6mhx7uts.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -30319,7 +30535,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qj6t2xgzhc.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32839,7 +33055,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/346tn5gdl2.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33187,7 +33403,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rcpuuaik2k.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33199,7 +33415,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qkskshw5st.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33235,7 +33451,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h0pfvnv3zh.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33415,7 +33631,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9lgfe43mrr.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -35590,7 +35806,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/b393cba155.jpg"
    ],
-   "atualizadoEm": "2026-11-30T22:56:04.578Z"
+   "atualizadoEm": "2026-12-14T17:40:45.702Z"
   },
   "1474537": {
    "descricao": "Com nova fórmula, este condicionador auxilia na redução da queda e no aumento da densidade dos cabelos*.",
@@ -42359,7 +42575,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/lbuslyxf62.jpg"
    ],
-   "atualizadoEm": "2026-11-17T15:14:27.362Z"
+   "atualizadoEm": "2026-12-14T15:13:50.174Z"
   },
   "1880426": {
    "descricao": "",
@@ -44595,7 +44811,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/4kr4mt2p1r.jpg"
    ],
-   "atualizadoEm": "2026-11-24T04:14:39.735Z"
+   "atualizadoEm": "2026-12-14T18:48:16.125Z"
   },
   "2151627": {
    "descricao": "A fórmula vegana do Sabonete em Espuma Relaxante Mamãe\ne Bebê tem fragrância relaxante e somente o essencial\npara limpar de forma suave e delicada a pele sensível\ndo bebê. Possui textura leve e é tão seguro que pode\nser usado desde o primeiro banho.\nTodos os produtos para o bebê são hipoalergênicos.\nEstes produtos foram formulados de maneira minimizar possível surgimento de alergia.",
@@ -45407,7 +45623,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/umuht10grp.jpg"
    ],
-   "atualizadoEm": "2026-08-12T23:52:07.951Z"
+   "atualizadoEm": "2026-12-14T19:24:08.287Z"
   },
   "2239943": {
    "descricao": "UMA FRAGRÂNCIA FRESCA E PODEROSA QUE DESCREVE UM HOMEM AUTÊNTICO E REFINADO.\n\nSobre a fragrância\nEsta fragrância se destaca por suas frutas cítricas frescas polvilhadas com hortelã. As notas picantes e verdes da samambaia se misturam com as notas verdes do gerânio para terminar esta fragrância singular com as emanações amadeiradas do cedro e o calor do patchouli.\n\nPirâmide Olfativa\nNotas de topo: Bergamota, lavanda, limão e hortelã\nNotas de coração: Gerânio, samambaia e real trevo\nNotas de fundo: Madeira de cedro, patchouli, vetiver, musgo\n\nModo de Usar\nBorrife a 20cm da pele nas áreas quentes do corpo, como pescoço e pulsos e faça brumas sobre a cabeça.",
@@ -48487,7 +48703,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/l0kl4ugcjk.jpg"
    ],
-   "atualizadoEm": "2026-11-10T17:10:30.041Z"
+   "atualizadoEm": "2026-12-14T14:46:48.337Z"
   },
   "2703866": {
    "descricao": "óculos escuros,  presilha para cabelo, esmalte, balm labial, colônia 70ml.",
@@ -49825,13 +50041,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/g8z0zai1d6.jpg"
    ],
    "atualizadoEm": "2026-10-07T18:27:38.503Z"
-  },
-  "2903077": {
-   "descricao": "• sabonete com textura slime que estica e puxa e faz muita espuma.\n\n​\n• produtos que limpam delicadamente sem ressecar.\n\n​\n• shampoo que deixa os fios até 8 vezes mais fáceis de pentear.\n\n​\n• proporciona cabelos até 3 vezes mais macios e hidratados.\n\n​\n• sabonete com óleo de babaçu, que tem alta concentração de glicerina.\n\n​\n• mantém a hidratação e o pH da pele, evitando ressecamento.\n\n​\n• 94% de ingredientes naturais.\n\n​\n• caixa com design lúdico para colorir e fácil de montar.\n\n​\n\n​\ncontém:\n\n​\n1 sabonete slime de 125 ml\n1 shampoo 2 em 1 de 250 ml\n1 caixa montável para presente",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/5lgoyqk0n3.jpg"
-   ],
-   "atualizadoEm": "2026-10-20T00:50:47.331Z"
   },
   "2903262": {
    "descricao": "• Restaura a saúde e o brilho dos cabelos danificados por processos químicos.\n• Devolve o viço de salão aos cabelos opacos e sem vida.\n• Nutrição Imediata: Dose extra de óleos que deixa o cabelo nutrido, macio e visivelmente melhor desde o 1º uso.\n• Controla o frizz indesejado e sela a cutícula perfeitamente.\n• Fórmula sem parabenos que deixa os fios macios e leves ao toque.",
@@ -53047,6 +53256,139 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/u5vt9tcik6.jpg"
    ],
    "atualizadoEm": "2026-12-13T22:54:26.090Z"
+  },
+  "3504621": {
+   "descricao": "Uma fragrância para homens intensos e cheios de si. Conheça UDV Flash.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/txrlxt50xv.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T14:36:12.264Z"
+  },
+  "3504834": {
+   "descricao": "Uma explosão de charme irresistível em um frasco.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/3g1iluu4z3.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T15:00:02.427Z"
+  },
+  "3504875": {
+   "descricao": "Para os amantes de fragrâncias frutadas e vibrantes, o Royal Pure é um convite ao frescor exótico.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/e4st6tb9pt.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T15:05:33.727Z"
+  },
+  "3504918": {
+   "descricao": "Uma fragrância unissex marcante e sofisticada, com oud em destaque e um rastro de elegância e poder.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/r80jdox7uo.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T15:10:28.043Z"
+  },
+  "3504978": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/upggcfm414.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T19:22:59.352Z"
+  },
+  "3505071": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/kyoi8olud5.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T15:28:54.333Z"
+  },
+  "3505124": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/qq7bknkiba.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T15:33:17.150Z"
+  },
+  "3505141": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/fwq7jxqr7n.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T15:36:26.315Z"
+  },
+  "3505635": {
+   "descricao": "• sabonete com textura slime que estica e puxa e faz muita espuma.\n\n​\n• produtos que limpam delicadamente sem ressecar.\n\n​\n• shampoo que deixa os fios até 8 vezes mais fáceis de pentear.\n\n​\n• proporciona cabelos até 3 vezes mais macios e hidratados.\n\n​\n• sabonete com óleo de babaçu, que tem alta concentração de glicerina.\n\n​\n• mantém a hidratação e o pH da pele, evitando ressecamento.\n\n​\n• 94% de ingredientes naturais.\n\n​\n• caixa com design lúdico para colorir e fácil de montar.\n\n​\n\n​\ncontém:\n\n​\n1 sabonete slime de 125 ml\n1 shampoo 2 em 1 de 250 ml\n1 caixa montável para presente",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/t0wcz6ofd9.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T16:32:43.252Z"
+  },
+  "3506530": {
+   "descricao": "Com nova fórmula, o Óleo Multifuncional Glorioso Nativa SPA Ameixa Negra entrega um produto versátil para sua rotina, com seu tratamento poderoso aliado a uma explosão de fragrância. Sua fórmula incrível em uma textura de óleo seco deixa a pele iluminada e nutrida enquanto aumenta o brilho do cabelo, conferindo maciez e redução da quebra, além de benefícios como:Aumenta em até 77% a produção de colágeno da pele;Aumento de elasticidade e firmeza da pele;Deixa a pele com aspecto iluminado;Nutrição profunda da pele por até 24 horas;Melhora a barreira da pele enquanto hidrata;Aumenta o brilho do cabelo em 131%;Reduz em 77% a quebra dos fios, prevenindo a queda;Toque seco e rápida absorção. Não deixa a pele pegajosa e nem o cabelo oleoso.Sua explosão de fragrância de Ameixa Negra entrega atração e estímulo, em uma perfumação potente que você já conhece e ama. Sua fórmula vegana com 94% de ingredientes naturais conta com o exclusivo Óleo de Quinoa, que estimula em até 77% a produção de colágeno na pele enquanto auxilia na regeneração, melhorando sua firmeza e elasticidade. Com aplicação em spray e frasco anatômico para proporcionar mais praticidade, este óleo multifuncional não precisa de enxágue e vem em uma embalagem elegante, garantindo toda a sofisticação da mulher gloriosa que não tem medo de brilhar e não se diminui por nada.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/gzr7jpqx6p.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T17:57:37.630Z"
+  },
+  "3506558": {
+   "descricao": "O Sabonete Líquido Íntimo Instance Frutas Vermelhas traz higiene e cuidado para a sua região íntima.Vegano, este produto é ideal para uso diário, higienizando e mantendo o pH balanceado, o que ajuda a suavizar odores naturais da região íntima.Ginecologicamente testado, este sabonete proporciona limpeza delicada para os cuidados da região. Sua fórmula leve contribui para a sensação de frescor durante o dia.A combinação do dulçor das frutas vermelhas com a cremosidade de notas de baunilha traz uma fragrância frutal alegre e surpreendente.Ideal para tornar seu momento de banho mais especial, o Sabonete Líquido Íntimo Instance Frutas Vermelhas cuida de você para tornar seu dia melhor.SOBRE A LINHAEudora Instance sabe: você adora se cuidar e seu tempo é precioso. Instance é cuidado no seu tempo. Conheça nossa linha completa e transforme sua rotina de beleza em momentos inesquecíveis de autocuidado. Livre de parabenos, sulfatos, petrolatos e óleo mineral, entrega o cuidado que a sua pele merece.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/cj1pme1oh6.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T17:59:34.121Z"
+  },
+  "3506610": {
+   "descricao": "O Magic Spray Capilar Siàge Combate o Frizz, de Eudora, é um spray capilar finalizador com efeito antiumidade formulado com Íons Antifrizz e Biopeptídeos, indicado para todos os tipos de cabelo com fios com frizz que buscam blindagem contra umidade e proteção.Sua fórmula em spray de textura levíssima envolve os fios em uma névoa protetora que alinha os cabelos indisciplinados instantaneamente. A performance de alta tecnologia garante alinhamento de fios e proteção UV, entregando maciez imediata, brilho e fios soltos sem pesar. Para quem é indicado o Magic Spray Capilar Siàge Combate o Frizz?Indicado para quem necessita de controle imediato do frizz, alinhamento dos fios rebeldes e proteção portátil contra a umidade e os raios solares.Como usar o Finalizador na rotina de cuidados? Agite bem antes de usar e aplique uma pequena quantidade nos cabelos secos de maneira uniforme a uma distância de 20 cm, concentre a aplicação nas áreas que possuem frizz. Não enxágue.Quais são os benefícios?Íons Antifrizz, Biopeptídeos e Filtro UV: blindam os fios contra a umidade externa e protegem a fibra capilar dos raios UV;Tecnologia Affinité 4D: garante a detecção e depósito contínuo dos ativos na fibra capilar, mesmo após o enxágue;72h sem frizz com maciez instantânea*: reduz o frizz imediatamente, disciplina fios novos e atua sem pesar nos cabelos;Formulação responsável: fórmula vegana, sem parabenos, petrolatos e corantes. Fragrância e extração de ingredientes obtidas de fontes éticas.O que a linha Siàge Combate o Frizz faz? A linha Siàge Combate o Frizz controla até os fios mais rebeldes, blindando os cabelos contra a umidade e garantindo alinhamento e maciez por até 72 horas.Siàge Combate o Frizz: cabelos alinhados, macios e livres do frizz em qualquer clima.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free. Produto Vegano.*Resultados obtidos através do uso combinado da linha Siàge Combate o Frizz em comparação a shampoo sem agentes condicio",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/s2hutzthji.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T18:02:58.819Z"
+  },
+  "3506756": {
+   "descricao": "A Máscara Capilar Match Nutrição Regeneradora entrega efeito fortalecedor e nutritivo para cabelos mais fortes, através de uma fórmula concentrada com 5x mais óleo*. Tudo isso em uma fragrância com alta perfumação.Recomendado para fios ressecados, o uso combinado da linha proporciona resultados imediatos que recuperam a saúde capilar:-Nutre e regenera todas as camadas do fio;-Fios mais fortes e 4x menos quebra;-No córtex: regenera através da reposição de aminoácidos;-Na camada lipídica: envolve e protege mantendo a nutrição da fibra capilarEspecialista em cabelos, a linha traz dois ativos comprovados cientificamente e aprimorados em laboratório: Os Óleos Fortalecedores, são um blend de óleos vegetais que nutrem e preenchem as lacunas ressecadas da fibra; Os Fito Adaptógenos, compostos naturais com propriedades antioxidantes que se adaptam às necessidades dos fios.Vegano, essa máscara de nutrição vem em uma embalagem clean e moderna. match. O Boticário evoluiu, para revolucionar ainda mais e trazer toda credibilidade da ciência a favor da beleza, tratamento capilar.*comparado ao condicionadorNenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/wtu8tbl3g1.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T18:14:14.580Z"
+  },
+  "3506833": {
+   "descricao": "O Condicionador Match Nutrição Regeneradora desembaraça e reduz a porosidade da fibra capilar, entregando alta perfumação para os cabelos.Recomendado para fios ressecados, o uso combinado da linha proporciona resultados imediatos que recuperam a saúde capilar:-Nutre e regenera todas as camadas do fio;-Fios mais fortes e 4x menos quebra;-No córtex: regenera através da reposição de aminoácidos;-Na camada lipídica: envolve e protege mantendo a nutrição da fibra capilar.-Condicionador vegano.Com nova fórmula, a linha traz dois ativos comprovados cientificamente e aprimorados em laboratório: Os Óleos Fortalecedores, são um blend de óleos vegetais que nutrem e preenchem as lacunas ressecadas da fibra;Os Fito Adaptógenos, compostos naturais com propriedades antioxidantes que se adaptam às necessidades dos fios.Vegano,este condicionador vem em uma embalagem clean e moderna. O frasco é resistente, prático e anatômico, e ainda contribui para uma beleza sustentável. match. O Boticário evoluiu, para revolucionar ainda mais e trazer toda credibilidade da ciência a favor da beleza, tratamento capilar.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/gwq94ft658.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T18:21:06.053Z"
+  },
+  "3506846": {
+   "descricao": "Com nova fórmula, o Shampoo Match Nutrição Regeneradora promove limpeza nutritiva com alta perfumação e remove impurezas, sem ressecar. Recomendado para fios ressecados, o uso combinado da linha proporciona resultados imediatos que recuperam a saúde capilar:-Nutre e regenera todas as camadas do fio-Fios mais fortes e 4x menos quebra-No córtex: regenera através da reposição de aminoácidos-Na camada lipídica: envolve e protege mantendo a nutrição da fibra capilarEspecialista em cabelos, a linha traz dois ativos comprovados cientificamente e aprimorados em laboratório: Os Óleos Fortalecedores, são um blend de óleos vegetais que nutrem e preenchem as lacunas ressecadas da fibra; Os Fito Adaptógenos, compostos naturais com propriedades antioxidantes que se adaptam às necessidades dos fios.Vegano, este shampoo de nutrição vem em uma embalagem clean e moderna. O frasco é resistente, prático e anatômico, e ainda contribui para uma beleza sustentável. match. O Boticário evoluiu, para revolucionar ainda mais e trazer toda credibilidade da ciência a favor da beleza, tratamento capilar.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/f14qik02g4.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T18:22:20.135Z"
+  },
+  "3506895": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/38hsz7d30e.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T18:27:14.611Z"
+  },
+  "3507037": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/u79fwxr687.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T18:39:32.435Z"
+  },
+  "3507279": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/d3ykqx1xbr.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T19:01:17.196Z"
+  },
+  "3507420": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/tagk4ej00v.jpg"
+   ],
+   "atualizadoEm": "2026-12-14T19:15:04.639Z"
   }
  }
 }

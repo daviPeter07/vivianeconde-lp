@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-16T07:37:07.604Z",
+ "sincronizadoEm": "2026-12-16T22:52:19.280Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,78 @@
  ],
  "produtos": [
   {
+   "id": 3531655,
+   "nome": "Kit Amêndoas Doce Mini",
+   "sku": "184763",
+   "preco": 65,
+   "precoOriginal": 87.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lhizuxxhca.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 2237434,
+   "nome": "ANEL SKINNY GEOMETRICOS COM 1 CRISTAL OC",
+   "sku": "513644",
+   "preco": 250,
+   "precoOriginal": 285,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vo434us3j2.jpg",
+   "categoriaId": 81862,
+   "marcaId": 8959,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1522320,
+   "nome": "Avon Power Stay Vinyl Magenta Fascinante",
+   "sku": "240185",
+   "preco": 40,
+   "precoOriginal": 55.98,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9ygb3wrsrc.jpg",
+   "categoriaId": 60063,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1508558,
+   "nome": "Hidratante Labial FPS 15 Morango",
+   "sku": "182392",
+   "preco": 12,
+   "precoOriginal": 17.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3o17t2lrdp.jpg",
+   "categoriaId": 60063,
+   "marcaId": 2,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1515435,
+   "nome": "Gloss Marrom Niina Secrets Luminous Summer 12ML",
+   "sku": "89085",
+   "preco": 35,
+   "precoOriginal": 37.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v9r2257m5r.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1508146,
+   "nome": "Brilho Labial Morango Sophie 7,5Ml",
+   "sku": "75916",
+   "preco": 29.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o4p75f7i3a.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
    "id": 3456138,
    "nome": "Spray Perfumado Para Cabelos Hadyia 50Ml",
    "sku": "95166",
@@ -247,7 +319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tagk4ej00v.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -271,7 +343,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4kr4mt2p1r.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -307,7 +379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f14qik02g4.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -739,7 +811,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xb36t1oiyu.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -787,30 +859,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/35r3lzpyux.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3487362,
-   "nome": "Case Para Batom Customizável Preto Chique Glam Amulips",
-   "sku": "56641",
-   "preco": 22,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wlhmq2sao.jpg",
-   "categoriaId": 60063,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3487352,
-   "nome": "Case Para Batom Customizável Preto Chique Glam Amulips",
-   "sku": "56641",
-   "preco": 22,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/51v5ml19cm.jpg",
-   "categoriaId": 60063,
-   "marcaId": 5,
    "estoque": 1,
    "kit": false
   },
@@ -1255,7 +1303,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4r5s3odw65.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3259,7 +3307,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/46nf6hdw8b.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3775,7 +3823,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6bcfhcf4gj.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -3895,7 +3943,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/33idgw6pba.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -5135,18 +5183,6 @@
    "kit": false
   },
   {
-   "id": 1992980,
-   "nome": "Avon Removedor Maquiagem 60ml - 60 ml",
-   "sku": "136022",
-   "preco": 22,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bgfq2z79ha.jpg",
-   "categoriaId": 60063,
-   "marcaId": 2,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 3187917,
    "nome": "Balm Pós-barba Perfumado Natura Homem Cor.agio",
    "sku": "194810",
@@ -5347,7 +5383,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vhzpf9ox1p.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6379,7 +6415,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ttagwzzpmg.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7399,7 +7435,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o0mo2tnaz5.jpg",
    "categoriaId": 60061,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -8251,7 +8287,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dy7xxrdkks.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8623,7 +8659,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4f0lqc5fjo.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -8984,18 +9020,6 @@
    "categoriaId": null,
    "marcaId": 57,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2859470,
-   "nome": "Blush Líquido Cushion Una - 10 g",
-   "sku": "137961",
-   "preco": 55,
-   "precoOriginal": 79.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3wnhcdg3ns.jpg",
-   "categoriaId": 60063,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -9379,7 +9403,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/66k4st9qbu.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9799,7 +9823,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egdx0obrha.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 8,
+   "estoque": 7,
    "kit": false
   },
   {
@@ -9823,7 +9847,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zjk27nrx0b.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9883,7 +9907,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fth3085tt2.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -13135,7 +13159,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qmwfyo43lt.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13159,7 +13183,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/p1igqsywnk.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -14659,7 +14683,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wsmvg04x03.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15295,7 +15319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tvjont7x3w.jpg",
    "categoriaId": 60053,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -16783,7 +16807,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hlkxyxv0xp.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -17435,18 +17459,6 @@
    "kit": false
   },
   {
-   "id": 1508558,
-   "nome": "Hidratante Labial FPS 20 Morango",
-   "sku": "182392",
-   "preco": 12,
-   "precoOriginal": 17.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3o17t2lrdp.jpg",
-   "categoriaId": 60063,
-   "marcaId": 2,
-   "estoque": 2,
-   "kit": false
-  },
-  {
    "id": 2287696,
    "nome": "PRESENTE KAIAK TRADICIONAL FEMININO (2 ITENS)",
    "sku": "202060",
@@ -17779,7 +17791,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y5gqhzcf0m.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -18065,18 +18077,6 @@
    "preco": 190,
    "precoOriginal": 243,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/737bnnka0g.jpg",
-   "categoriaId": 81862,
-   "marcaId": 8959,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 2237434,
-   "nome": "ANEL SKINNY GEOMETRICOS COM 1 CRISTAL OC",
-   "sku": "513644",
-   "preco": 220,
-   "precoOriginal": 285,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vo434us3j2.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
    "estoque": 1,
@@ -18835,7 +18835,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mxqplylrxk.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -20251,7 +20251,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rhr1ke6ukv.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -20513,18 +20513,6 @@
    "preco": 60,
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zlq5otuglc.jpg",
-   "categoriaId": 60063,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 2103623,
-   "nome": "Batom Líquido Matte Supreme Bordô Aveludado 4,0ml",
-   "sku": "79364",
-   "preco": 60,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/63wc9650b7.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
    "estoque": 1,
@@ -20995,7 +20983,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t9xzmsl0gd.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -21511,7 +21499,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qe4dwxbybp.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21523,7 +21511,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eihg84pne.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -21907,7 +21895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g80tj4m5wk.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -26599,7 +26587,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zh2whggi27.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -27991,7 +27979,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/77bwi3knus.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -28187,18 +28175,6 @@
    "kit": false
   },
   {
-   "id": 1522320,
-   "nome": "Presente Avon Power Stay Vinyl Magenta Fascinante",
-   "sku": "240185",
-   "preco": 40,
-   "precoOriginal": 55.98,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9ygb3wrsrc.jpg",
-   "categoriaId": 60063,
-   "marcaId": 2,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1522294,
    "nome": "Presente Avon Power Stay Vinyl Rosa Castanho",
    "sku": "240230",
@@ -28291,7 +28267,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/29ydjj8bny.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -28652,18 +28628,6 @@
    "categoriaId": 60063,
    "marcaId": 5,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1515435,
-   "nome": "Gloss Marrom Niina Secrets Luminous Summer 12g",
-   "sku": "89085",
-   "preco": 35,
-   "precoOriginal": 37.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v9r2257m5r.jpg",
-   "categoriaId": 60063,
-   "marcaId": 5,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -29071,7 +29035,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hpzxrxhi6a.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -29227,18 +29191,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4h3ttr733j.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1508146,
-   "nome": "Brilho Labial Morango Sophie 7,5Ml",
-   "sku": "75916",
-   "preco": 29.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o4p75f7i3a.jpg",
-   "categoriaId": 60063,
-   "marcaId": 7,
    "estoque": 1,
    "kit": false
   },
@@ -29791,7 +29743,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hkjkd703mi.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33283,7 +33235,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/z4omqkwg25.jpg",
    "categoriaId": 60057,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -38312,7 +38264,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/o4p75f7i3a.jpg"
    ],
-   "atualizadoEm": "2026-04-13T00:23:46.484Z"
+   "atualizadoEm": "2026-12-16T16:03:13.344Z"
   },
   "1508228": {
    "descricao": "O Hydramatic é o batom Matte Avon que hidrata!\n• Inovação Mundial: O primeiro batom matte com núcleo de tratamento cosmético aparente;\n• Tecnologia Tratamake: Complexo exclusivo com ácido hialurônico e glicerina que hidrata e preenche;\n• Acabamento Perfeito: Efeito 100% matte, aveludado e confortável;\n• Alta Cobertura: Cor intensa e uniforme já na primeira aplicação;\n• Tratamento Real: Melhora a condição dos lábios dia após dia, reduzindo o ressecamento;\n• Proteção: Conta com FPS 13 para proteger contra raios solares e luz azul;\n• Variedade: Disponível em 12 tons incríveis, do nude ao vermelho icônico;\n• Aprovação: *9 entre 10 mulheres trocariam seu batom matte atual pelo Hydramatic!\n*Ouvimos mais de 1.000 mulheres para chegar ao melhor batom matte que também hidrata",
@@ -38368,7 +38320,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/3o17t2lrdp.jpg"
    ],
-   "atualizadoEm": "2026-07-30T12:08:41.366Z"
+   "atualizadoEm": "2026-12-16T16:13:29.332Z"
   },
   "1508573": {
    "descricao": "Veja os detalhes do seu novo favorito!\n• Hidratação Instantânea: Fórmula com Vitamina E e Aloe Vera que deixa os lábios macios na hora.\n• Proteção Solar Real: Possui FPS 15, essencial para manter o seu sorriso protegido contra os danos dos raios UV.\n• Acabamento Cremoso : Proporciona um brilho saudável e viçoso, sem aquela sensação pegajosa.\n• Cores que Entregam Tudo: Alta pigmentação para garantir que a cor Bombom fique uniforme desde a primeira passada.\n• Aplicação Suave: Textura cremosa que não \"puxa\" a pele dos lábios ao aplicar.",
@@ -38830,7 +38782,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/v9r2257m5r.jpg"
    ],
-   "atualizadoEm": "2026-04-14T03:27:47.553Z"
+   "atualizadoEm": "2026-12-16T16:11:46.302Z"
   },
   "1515437": {
    "descricao": "Com Tecnologia Mood que estimula o relaxamento, o batom roxo oferece aplicação uniforme sem ficar pegajoso.",
@@ -39397,7 +39349,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/9ygb3wrsrc.jpg"
    ],
-   "atualizadoEm": "2026-04-14T23:59:36.968Z"
+   "atualizadoEm": "2026-12-16T16:18:47.806Z"
   },
   "1522648": {
    "descricao": "O que faz o Avon Power Stay Matte Glitter Effect Batom Líquido ser especial?\n• Até 16 horas de acabamento matte com brilho intenso.\n• Brilho de glitter ativado por fricção.\n• Tecnologia Color Lock: não transfere.\n• Tecnologia Powerflex: conforto total.\n• Textura cremosa.\n• Aplicador de ponta fina.",
@@ -43805,13 +43757,6 @@
    ],
    "atualizadoEm": "2026-06-24T21:22:07.974Z"
   },
-  "1992980": {
-   "descricao": "• Remoção Delicada: Limpa a maquiagem dos olhos de forma rápida, sem a necessidade de esfregar excessivamente a região.\n• Fórmula Não Oleosa: Textura leve que remove a make sem deixar resíduos gordurosos na pele.\n• Ideal para Peles Sensíveis: Dermatologicamente e oftalmologicamente testada, sendo segura para quem tem olhos sensíveis ou usa lentes de contato.\n• Hidratação e Maciez: Além de limpar, ajuda a manter a pele da área dos olhos com sensação de hidratação e suavidade.\n• Praticidade no Dia a Dia: Solução eficiente que se adapta perfeitamente à sua rotina de beleza real.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/bgfq2z79ha.jpg"
-   ],
-   "atualizadoEm": "2026-11-10T15:39:00.158Z"
-  },
   "1993006": {
    "descricao": "Este duo de colônias para bebês inclui uma fragrância refrescante para momentos de energia e uma versão para ajudar o bebê a relaxar. Com um toque suave e delicado, essas colônias proporcionam frescor e tranquilidade. Acompanha uma Sacola de Presente Exclusiva, tornando este presente ideal para celebrar o Dia dos Pais com amor e cuidado.",
    "fotos": [
@@ -44525,13 +44470,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/1clfk3m986.jpg"
    ],
    "atualizadoEm": "2026-07-08T14:49:09.546Z"
-  },
-  "2103623": {
-   "descricao": "O batom matte que você deseja, com textura ultra confortável, longa duração e cores com super pigmentação.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/63wc9650b7.jpg"
-   ],
-   "atualizadoEm": "2026-07-08T14:50:39.069Z"
   },
   "2103639": {
    "descricao": "O batom matte que você deseja, com textura ultra confortável, longa duração e cores com super pigmentação.",
@@ -45539,7 +45477,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/vo434us3j2.jpg"
    ],
-   "atualizadoEm": "2026-07-23T15:33:42.766Z"
+   "atualizadoEm": "2026-12-16T18:28:08.975Z"
   },
   "2237837": {
    "descricao": "Uma fórmula perfumada com textura que promove hidratação até 48 horas, fácil de espalhar e de rápida absorção, deixando a pele com toque aveludado e ressaltando seu brilho natural. Perfeito para ser combinado com deo parfum Ilía Completa. Contém ação desodorante.",
@@ -49818,13 +49756,6 @@
    ],
    "atualizadoEm": "2026-09-29T22:19:19.344Z"
   },
-  "2859470": {
-   "descricao": "O Blush Líquido Cushion Una possui alta pigmentação, textura cremosa e acabamento luminoso. Um produto multifuncional que pode ser usado como blush e sombra.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/3wnhcdg3ns.jpg"
-   ],
-   "atualizadoEm": "2026-10-02T14:23:37.055Z"
-  },
   "2862437": {
    "descricao": "À prova d’água, oferece super pigmentação, alta cobertura, não transfere e nem borra. Vem ver!",
    "fotos": [
@@ -53180,20 +53111,6 @@
    ],
    "atualizadoEm": "2026-12-11T22:31:08.521Z"
   },
-  "3487352": {
-   "descricao": "A Case Preto Chique Glam Amulips vem para complementar o seu amuleto de Eudora para autoconfiança e poder pessoal. Pensadas exclusivamente para comportar seu batom Amulips, as cores das cases seguem a tendência de moda em alta nas passarelas. Esta case:Apresenta estampa em tons de dourado e pretoÉ elegante e sofisticadaEncaixa perfeitamente na base para montagem do batom A base, por sua vez, possui formato de bala e mantém o tom dourado da tampa. O produto é colecionável e presenteável, confira as outras cases e potencialize seu poder!Destaque o brilho que faz de você uma pessoa única!Como montar seu batom customizável:1. Escolha a cor e o acabamento do Batom Customizável Eudora Glam Amulips que mais combina com você. 2. Escolha entre 3 opções de cases com estampas exclusivas. 3. Ao montar o seu Batom Customizável, encaixe a parte inferior do Refil na base que acompanha a Case. Em seguida, retire a tampa transparente do Refil, substituindo-a por uma Case de sua escolha. *Os produtos são vendidos separadamente. *Esta case é exclusiva para o Batom Amulips e não é indicada para outros refis de batom.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/51v5ml19cm.jpg"
-   ],
-   "atualizadoEm": "2026-12-11T22:34:41.229Z"
-  },
-  "3487362": {
-   "descricao": "A Case Preto Chique Glam Amulips vem para complementar o seu amuleto de Eudora para autoconfiança e poder pessoal. Pensadas exclusivamente para comportar seu batom Amulips, as cores das cases seguem a tendência de moda em alta nas passarelas. Esta case:Apresenta estampa em tons de dourado e pretoÉ elegante e sofisticadaEncaixa perfeitamente na base para montagem do batom A base, por sua vez, possui formato de bala e mantém o tom dourado da tampa. O produto é colecionável e presenteável, confira as outras cases e potencialize seu poder!Destaque o brilho que faz de você uma pessoa única!Como montar seu batom customizável:1. Escolha a cor e o acabamento do Batom Customizável Eudora Glam Amulips que mais combina com você. 2. Escolha entre 3 opções de cases com estampas exclusivas. 3. Ao montar o seu Batom Customizável, encaixe a parte inferior do Refil na base que acompanha a Case. Em seguida, retire a tampa transparente do Refil, substituindo-a por uma Case de sua escolha. *Os produtos são vendidos separadamente. *Esta case é exclusiva para o Batom Amulips e não é indicada para outros refis de batom.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/wlhmq2sao.jpg"
-   ],
-   "atualizadoEm": "2026-12-11T22:36:09.725Z"
-  },
   "3487520": {
    "descricao": "Esta miniatura de 25 ml é perfeita para presentear ou para experimentar um clássico da perfumaria masculina. O Desodorante Colônia Biografia Assinatura masculino é um aromático moderado, uma fragrância com facetas aromáticas e amadeiradas que contrastam com a sofisticação do cashmeran envolvido pelo frescor único do alecrim e da sálvia, trazendo ainda mais personalidade para a fragrância.\n\nFragrância:\nAromático moderado perfeito para o dia a dia e que dura até 8 horas na pele.\n\nGota olfativa:\n• Saída: pimenta-rosa, pimenta-preta, violeta e mandarina.\n• Corpo: alecrim, lavanda, sálvia e couro.\n• Fundo: cashmeran, vetiver, musgo de carvalho, breu-branco, fava tonka e palo-santo.\nNatura acessou o conhecimento tradicional associado ao patrimônio genético do breu branco dos associados da Associação das Erveiras e dos Erveiros do Ver-o-Peso e da Comunidade do Iratapuru (COMARU).",
    "fotos": [
@@ -53389,6 +53306,13 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/o179fhm2ob.jpg"
    ],
    "atualizadoEm": "2026-12-15T23:25:49.131Z"
+  },
+  "3531655": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/lhizuxxhca.jpg"
+   ],
+   "atualizadoEm": "2026-12-16T22:31:30.783Z"
   }
  }
 }

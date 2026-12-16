@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-15T12:24:17.336Z",
+ "sincronizadoEm": "2026-12-16T07:37:07.604Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,78 @@
   }
  ],
  "produtos": [
+  {
+   "id": 3456138,
+   "nome": "Spray Perfumado Para Cabelos Hadyia 50Ml",
+   "sku": "95166",
+   "preco": 129.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3dwtsx7lv1.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3522371,
+   "nome": "Mimo Deleite",
+   "sku": "162347",
+   "preco": 70,
+   "precoOriginal": 85.7,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o179fhm2ob.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 3516903,
+   "nome": "Her Code Touch Eau De Parfum 50Ml",
+   "sku": "59555",
+   "preco": 254.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn78cq32v0.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1460435,
+   "nome": "Body Splash Desodorante Colônia Dream Viagem Encantada 200ml",
+   "sku": "47908",
+   "preco": 120,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 1471523,
+   "nome": "Body Splash Desodorante Colônia Dream Céu de Baunilha 200ml",
+   "sku": "76621",
+   "preco": 120,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l6n2hscvcc.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 1471526,
+   "nome": "Body Splash Desodorante Colônia Dream Amor No Ar 200ml",
+   "sku": "48634",
+   "preco": 120,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7ao1sv6n7s.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
   {
    "id": 2239527,
    "nome": "Desodorante Ulric de Varens Vip 200ML",
@@ -307,7 +379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b393cba155.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 12,
+   "estoque": 11,
    "kit": false
   },
   {
@@ -367,7 +439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lbuslyxf62.jpg",
    "categoriaId": 60061,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1259,18 +1331,6 @@
    "kit": false
   },
   {
-   "id": 3456138,
-   "nome": "Spray Perfumado Para Cabelos Hadyia 50Ml",
-   "sku": "95166",
-   "preco": 129.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3dwtsx7lv1.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3456076,
    "nome": "Batom Líquido Vermelho Imprescindível Eudora Glam Duo Clinical Micropigmentação 3,5G",
    "sku": "56761",
@@ -1447,7 +1507,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w5kfivhk1k.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2059,7 +2119,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9v8n9is4jk.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2167,7 +2227,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pr5sjuxznm.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4279,7 +4339,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e9lrajmmes.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -5251,7 +5311,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2udu75s22g.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5731,7 +5791,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6dqxuadv5f.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6227,18 +6287,6 @@
    "kit": false
   },
   {
-   "id": 1513191,
-   "nome": "Malbec Antitranspirante Aerosol, 75G",
-   "sku": "22725",
-   "preco": 39.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zcjhnt5xvp.jpg",
-   "categoriaId": 60308,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 3083355,
    "nome": "Kit Ilía Completa 2 Itens",
    "sku": "373751",
@@ -6727,7 +6775,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cfp9xwmitz.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -7183,7 +7231,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1k67s1pcyn.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -8371,7 +8419,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/m9figlqt7t.jpg",
    "categoriaId": 60065,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8731,7 +8779,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8j1rkklyrl.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -8743,7 +8791,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/sveh2p4krl.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9091,7 +9139,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d06grjcva5.jpg",
    "categoriaId": 60337,
    "marcaId": 2,
-   "estoque": 3,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9763,7 +9811,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cz1mnlr1oh.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9835,7 +9883,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fth3085tt2.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 7,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -9847,7 +9895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9obwyx12vp.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -11096,18 +11144,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1460435,
-   "nome": "Body Splash Desodorante Colônia Dream Viagem Encantada 200ml",
-   "sku": "47908",
-   "preco": 130,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 3,
    "kit": false
   },
   {
@@ -14491,7 +14527,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zmjmxtxquh.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15079,7 +15115,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/n1nldyomnf.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15092,30 +15128,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1471526,
-   "nome": "Body Splash Desodorante Colônia Dream Amor No Ar 200ml",
-   "sku": "48634",
-   "preco": 130,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7ao1sv6n7s.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 1471523,
-   "nome": "Body Splash Desodorante Colônia Dream Céu de Baunilha 200ml",
-   "sku": "76621",
-   "preco": 130,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l6n2hscvcc.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 3,
    "kit": false
   },
   {
@@ -15679,7 +15691,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l2l8uiw873.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -17935,7 +17947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ya3ftdqlss.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -18115,7 +18127,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wcp9zxqgnm.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -18163,7 +18175,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j6cv3y6zga.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -20639,18 +20651,6 @@
    "kit": true
   },
   {
-   "id": 2062732,
-   "nome": "Loção Renovadora Desodorante Hidratante Corporal Nativa Spa Lilac 180Ml",
-   "sku": "55707",
-   "preco": 65,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/houjb4a2ub.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1498659,
    "nome": "Sabonete Gel de Limpeza Facial Versão Mini 30ml",
    "sku": "136015",
@@ -21091,7 +21091,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6c0tct66jc.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -21103,7 +21103,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/otot9gqg7y.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -21115,7 +21115,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6xxb8oo4sj.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21127,7 +21127,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/waple8ak19.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21979,7 +21979,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mn2kvybb0f.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -23599,7 +23599,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lb5o0ee3yq.jpg",
    "categoriaId": 60308,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24595,7 +24595,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8y09fy5fx8.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -26911,7 +26911,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f212ub5tvw.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -26947,7 +26947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lqtfekd91f.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -27175,7 +27175,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3347ppse1x.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -27787,7 +27787,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fevuu1j10h.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -29695,7 +29695,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w9cg6fsdjw.jpg",
    "categoriaId": 60066,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -30187,7 +30187,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k7t9i23ucf.jpg",
    "categoriaId": 60308,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32251,7 +32251,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c35zrijh6i.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -32419,7 +32419,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vusqnt5v8v.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 8,
+   "estoque": 7,
    "kit": false
   },
   {
@@ -33535,7 +33535,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eennhmtrt9.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -34217,7 +34217,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg"
    ],
-   "atualizadoEm": "2026-09-16T15:05:54.461Z"
+   "atualizadoEm": "2026-12-15T14:01:00.919Z"
   },
   "1460502": {
    "descricao": "o Desodorante Colônia Humor a Dois Masculino é uma fragrância envolvente e descontraída, perfeita para homens que apreciam o lado divertido da vida. com notas frescas e amadeiradas, este perfume é ideal para usar em momentos a dois, proporcionando um toque de irreverência e charme.",
@@ -35421,14 +35421,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/l6n2hscvcc.jpg"
    ],
-   "atualizadoEm": "2026-08-17T16:24:42.522Z"
+   "atualizadoEm": "2026-12-15T14:00:52.383Z"
   },
   "1471526": {
    "descricao": "Sinta o amor no ar o dia todo com a fragrância floral amadeirada confortável e suave de Dream Body Splash.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/7ao1sv6n7s.jpg"
    ],
-   "atualizadoEm": "2026-08-17T16:24:59.688Z"
+   "atualizadoEm": "2026-12-15T14:00:43.682Z"
   },
   "1471538": {
    "descricao": "Body Splash para o dia a dia com fragrância instigante e indulgente, com o exclusivo acorde sexy cherry.",
@@ -38719,13 +38719,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/qe4dwxbybp.jpg"
    ],
    "atualizadoEm": "2026-06-29T02:29:45.977Z"
-  },
-  "1513191": {
-   "descricao": "",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/zcjhnt5xvp.jpg"
-   ],
-   "atualizadoEm": "2026-10-29T15:49:38.185Z"
   },
   "1513207": {
    "descricao": "",
@@ -44441,13 +44434,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/u1velz2ujd.jpg"
    ],
    "atualizadoEm": "2026-09-16T18:30:51.831Z"
-  },
-  "2062732": {
-   "descricao": "A Loção Renovadora Desodorante Hidratante Nativa Spa Lilac chegou para fazer parte do seu momento de autocuidado, para uma pele que se renova como as flores a cada temporada.Com uma combinação exclusiva de quatro flores lilases, a famosa Lavanda, a exuberante íris, a elegante Violeta e a pura referência da linha, Lilás, a fragrância resulta em uma perfumação floral inesquecível. Uma floralidade elegante, sofisticada e suave.Com Óleo de Quinoa e Bioretinol, este hidratante corporal também é formulado com 96% de ingredientes de origem natural, além de mais benefícios:-Acelera o processo natural de regeneração da pele³;-Estimula a produção de colágeno;-Protege a barreira cutânea por até 48h;-Pele revigorada e saudável.-Textura cremosa e consistente.Sendo mais poderoso e nutritivo que outros óleos do mercado, o Óleo de Quinoa¹ estimula em até 77% de produção de colágeno para a pele², trazendo mais potência para a sua rotina de cuidados.SOBRE NATIVA SPA LILACAs flores são a demonstração máxima de beleza da natureza, em todas as suas formas, cores e texturas. a cada nova estação elas se renovam e nos encantam com sua beleza. Nativa Spa Lilac nos convida a sentir a pele macia e delicada como o toque das flores com uma renovação profunda que mantém a pele saudável e rejuvenescida.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.¹ Bioéster 100% puro de quinoa.² Estudo In vitro em pele 3D do ingrediente bioéster de quinoa.³Fórmulas com óleo de quinoa e bioretinol, que auxiliam na renovação da pele proporcionando um aspecto de pele nutrida e saudável. Exceto splash, sabonete e produtos de rosto.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/houjb4a2ub.jpg"
-   ],
-   "atualizadoEm": "2026-07-04T15:10:54.783Z"
   },
   "2062826": {
    "descricao": "O Presente contém: Desodorante Corporal Kaiak Aventura 100ml Masculino e um Gel 2 em 1 para Barbear e Pós-Barba Kaiak Aventura 100g.",
@@ -53003,7 +52989,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/3dwtsx7lv1.jpg"
    ],
-   "atualizadoEm": "2026-12-08T16:02:43.246Z"
+   "atualizadoEm": "2026-12-16T00:17:27.218Z"
   },
   "3456164": {
    "descricao": "A expressão máxima da excelência olfativa de Lily em um ritual de nutrição para os seus cabelos. Com a fragrância de Lily, o Óleo Elixir Acetinado Capilar Lily nutre os fios, garante brilho acetinado, blindagem contra o frizz por 150h e proteção térmica até 250°C.Confira todos os benefícios do óleo capilar Lily :-Para todos os tipos de cabelo,-150h de controle do frizz,-Brilho e perfumação prolongada,-Óleo de Lírio Dourado e Blend de Óleos Preciosos.A fusão do Óleo de Lírio Dourado com um blend de óleos preciosos garante 100% mais luminosidade nos fios¹. Uma experiência sensorial que nutre profundamente, deixando os cabelos com o toque aveludado e a fragrância intensa e duradoura de Lily.Um ritual sofisticado para os cuidados capilares.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.1. Resultados obtidos através do uso combinado dos produtos (Lily Shampoo/Champô NutriçãoIluminadora+ Lily L’Or Máscara Condicionante Nutrição Iluminadora + Lily Óleo Elixir Acetinado Capilar) em comparação a shampoo/champô sem agentes condicionantes.PERGUNTAS FREQUENTESComo usar o ritual capilar Lily para garantir 100% mais luminosidade e 72h de nutrição?Para alcançar 100% mais luminosidade e até 72 horas de nutrição, siga o ritual completo de três etapas: aplique o Shampoo Nutrição Iluminadora nos cabelos molhados massageando suavemente até formar espuma cremosa e enxágue; passe a Máscara Condicionante Nutrição Iluminadora no comprimento e pontas deixando agir pelo tempo indicado; e finalize com algumas gotas do Óleo Elixir Acetinado Capilar Lily nos fios úmidos ou secos para proteção térmica e brilho radiante.A fragrância é muito doce ou enjoativa?Não. Lily L’Or equilibra a doçura sofisticada da Vanilla de Madagascar com a luminosidade límpida do bouquet floral branco de lírios. O resultado é um dulçor acolhedor, sofisticado e maduro, sem notas pesadas ou excessivamente açucaradas.O Óleo Elixir Acetinado Capilar Lily pesa nos fios ou deixa",
@@ -53389,6 +53375,20 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/tagk4ej00v.jpg"
    ],
    "atualizadoEm": "2026-12-14T19:15:04.639Z"
+  },
+  "3516903": {
+   "descricao": "O Her Code Touch Eau De Parfum é uma fragrância feminina Amadeirada Oriental desenvolvida para mulheres que desejam se libertar de julgamentos e explorar o prazer através do toque. Ele combina calor e sofisticação para envolver a pele com marcante presença.Sua fórmula atua através do exclusivo Código Secreto, Baunilha Absoluta, Ylang Ylang e Sândalo, apresentando 98% de aprovação em testes sensoriais de fixação e atração. Essa sinergia olfativa aquece os sentidos e combate a falta de confiança com nuances quentes.Para quem é indicado? É ideal para mulheres que buscam se libertar para novas possibilidades e viver a sensualidade na pele.Como funciona a experiência de Her Code Touch? Seu frasco icônico em formato de cadeado simboliza a libertação do desejo, oferecendo alta fixação.Benefícios:Baunilha Absoluta e Ylang Ylang: entregam sofisticação e calor para combater o desânimo e a falta de sensualidade.Sândalo e Código Secreto: garantem intensidade para superar a rápida volatilização na pele.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/kn78cq32v0.jpg"
+   ],
+   "atualizadoEm": "2026-12-15T15:04:08.903Z"
+  },
+  "3522371": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/o179fhm2ob.jpg"
+   ],
+   "atualizadoEm": "2026-12-15T23:25:49.131Z"
   }
  }
 }

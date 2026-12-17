@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-16T22:52:19.280Z",
+ "sincronizadoEm": "2026-12-17T20:14:28.754Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,222 @@
  ],
  "produtos": [
   {
+   "id": 3539234,
+   "nome": "Presente Ilía com lata - 25 ml",
+   "sku": "264739",
+   "preco": 224.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d6p1hrey1z.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3538666,
+   "nome": "O.U.i Hidratante Desodorante Crème Riche Scapin 245 Intense 200G",
+   "sku": "102703",
+   "preco": 158.24,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xg4fy5387t.jpg",
+   "categoriaId": 60056,
+   "marcaId": 222,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3538173,
+   "nome": "Zaad Venture Eau De Parfum 95Ml",
+   "sku": "54457",
+   "preco": 349.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/inde51w81d.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3538089,
+   "nome": "Sérum Lifting Imediato Neo Dermo Multi-Effect Collection 20Ml",
+   "sku": "52167",
+   "preco": 99.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t2qoombxss.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3538026,
+   "nome": "Match Shampoo Hidratação E Brilho 300Ml",
+   "sku": "89819",
+   "preco": 47.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/umxcx204a6.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3538006,
+   "nome": "Hidratante Desodorante Corporal La Piel Ultra-Hidratação Da Pele Âmbar Dourado 400Ml",
+   "sku": "93062",
+   "preco": 54.9,
+   "precoOriginal": 67.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wwr6zixbbw.jpg",
+   "categoriaId": 60056,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3537809,
+   "nome": "Loção Noturna Desodorante Corporal Nativa Spa Orquídea Noire 200Ml",
+   "sku": "49959",
+   "preco": 69.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gcfidf95ut.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3537688,
+   "nome": "Shampoo Siàge Nutri Acid.Complex Mini 30Ml",
+   "sku": "95563",
+   "preco": 13.99,
+   "precoOriginal": 15.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/964tlgjb1z.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3537674,
+   "nome": "Condicionador Siàge Nutri Acid.Complex Mini 30Ml",
+   "sku": "95564",
+   "preco": 15.99,
+   "precoOriginal": 17.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3xfd0rs9ep.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3537657,
+   "nome": "Shampoo Siàge Resgate Imediato 30Ml",
+   "sku": "95565",
+   "preco": 13.99,
+   "precoOriginal": 15.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pp046qo8da.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3537645,
+   "nome": "Máscara Balm Preenchedora Siàge Resgate Imediato Mini 30Ml",
+   "sku": "95566",
+   "preco": 19.99,
+   "precoOriginal": 23.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/s30gbe234z.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3537590,
+   "nome": "Match Condicionador Hidratação E Brilho 280Ml",
+   "sku": "90322",
+   "preco": 39.9,
+   "precoOriginal": 49.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jvul4c1see.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1547099,
+   "nome": "BODY SPLASH KAIAK TRADICIONAL 200ML",
+   "sku": "194221",
+   "preco": 70,
+   "precoOriginal": 92.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/alqet3ujx3.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 2239527,
+   "nome": "Desodorante Ulric de Varens Vip 200ML",
+   "sku": "2131015",
+   "preco": 45,
+   "precoOriginal": 60,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/umuht10grp.jpg",
+   "categoriaId": 60308,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2356291,
+   "nome": "SR N DES COL CORP CLASSICO 100ML - 100 ml",
+   "sku": "30410",
+   "preco": 169.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v71yki0d5a.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2472445,
+   "nome": "ilia completa deo parfum 50ml",
+   "sku": "122470",
+   "preco": 170,
+   "precoOriginal": 199.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ocl5hfnly8.jpg",
+   "categoriaId": 60054,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1722298,
+   "nome": "Pó Facial Solto Translúcido Roselelê Instamatte 10g",
+   "sku": "56807",
+   "preco": 69.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fufn7c2h72.jpg",
+   "categoriaId": 60063,
+   "marcaId": 57,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 2526693,
+   "nome": "Creme Perfumado Hidratante Corporal Nativa Spa Ameixa Intensa 400Ml",
+   "sku": "95795",
+   "preco": 85,
+   "precoOriginal": 89.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fmaro74hrl.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
    "id": 3531655,
    "nome": "Kit Amêndoas Doce Mini",
    "sku": "184763",
@@ -259,7 +475,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -271,7 +487,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l6n2hscvcc.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -284,18 +500,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 2239527,
-   "nome": "Desodorante Ulric de Varens Vip 200ML",
-   "sku": "2131015",
-   "preco": 45,
-   "precoOriginal": 60,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/umuht10grp.jpg",
-   "categoriaId": 60308,
-   "marcaId": 8719,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -319,7 +523,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tagk4ej00v.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -379,7 +583,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f14qik02g4.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -559,7 +763,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l0kl4ugcjk.jpg",
    "categoriaId": 60053,
    "marcaId": 8719,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -655,7 +859,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/skwbbhbfhd.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -1555,7 +1759,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w5kfivhk1k.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1663,7 +1867,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -3631,7 +3835,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mwnfungf2q.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -3943,7 +4147,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/33idgw6pba.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -4375,7 +4579,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1kfsaq8ua1.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -5323,7 +5527,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w9zan0ur25.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5515,7 +5719,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zip9zttpjt.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5695,7 +5899,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rvplls6rel.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5707,7 +5911,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/su2ioifse9.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5827,7 +6031,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6dqxuadv5f.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5971,7 +6175,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r1dcnp9f04.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6643,7 +6847,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/da1cncetf7.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -7387,7 +7591,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fnigz9v1xc.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -7735,7 +7939,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gehxkhxmhc.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7891,7 +8095,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pbacz8wqie.jpg",
    "categoriaId": 60058,
    "marcaId": 222,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -8675,18 +8879,6 @@
    "kit": false
   },
   {
-   "id": 2472445,
-   "nome": "ilia completa deo parfum 50ml - 50 ml",
-   "sku": "122470",
-   "preco": 170,
-   "precoOriginal": 199.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ocl5hfnly8.jpg",
-   "categoriaId": 60054,
-   "marcaId": 1,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 2593679,
    "nome": "Eau de Parfum Feminino Ilía Dual 50 ml",
    "sku": "231246",
@@ -8935,7 +9127,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y8tom5rep6.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9307,7 +9499,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fothlx6dmf.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9439,7 +9631,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/39kknodkso.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -9499,7 +9691,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/z6fkedyi4s.jpg",
    "categoriaId": 60054,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -9715,7 +9907,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e52i6aw191.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -9739,7 +9931,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vaejehbmre.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -9799,7 +9991,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6qankhakat.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -9811,7 +10003,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/70sb3w3dta.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9859,7 +10051,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/susx8u8kn6.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10375,7 +10567,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4oj5pjhkvn.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -11563,7 +11755,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6ytvhzwfey.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -13075,7 +13267,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yagpv8uwpu.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13195,7 +13387,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1y25l55pjh.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13243,7 +13435,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mu9prnvvul.jpg",
    "categoriaId": 60059,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13255,7 +13447,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2ho9wdr6wt.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -13483,7 +13675,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oupei24czu.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -13772,18 +13964,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 3,
-   "kit": false
-  },
-  {
-   "id": 2526693,
-   "nome": "Creme Perfumado Hidratante Corporal Nativa Spa Ameixa Intensa 400Ml",
-   "sku": "95795",
-   "preco": 76.9,
-   "precoOriginal": 89.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fmaro74hrl.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 2,
    "kit": false
   },
   {
@@ -14611,7 +14791,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vcejdaiu4n.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -14623,7 +14803,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rem2yorqu7.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -14815,7 +14995,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c8ozhu73e2.jpg",
    "categoriaId": 60337,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15019,7 +15199,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1e5rl9isnf.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15043,7 +15223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9cu39lkivl.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15055,7 +15235,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u1ihr8eq7o.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15103,7 +15283,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e52ml0jct1.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15127,7 +15307,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yg795mh468.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15139,7 +15319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/n1nldyomnf.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15235,7 +15415,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xr9fov39y9.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -15367,7 +15547,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a2bowdprob.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -16475,18 +16655,6 @@
    "kit": false
   },
   {
-   "id": 2356291,
-   "nome": "SR N DES COL CORP CLASSICO 100ML - 100 ml",
-   "sku": "30410",
-   "preco": 169.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v71yki0d5a.jpg",
-   "categoriaId": 60054,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 2356260,
    "nome": "SABONETE EM BARRA CRM PISTACHE 5X90G",
    "sku": "237756",
@@ -16663,7 +16831,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jt5m8rcdou.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -16675,7 +16843,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8ca8kprhrw.jpg",
    "categoriaId": 60054,
    "marcaId": 222,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16735,7 +16903,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/na02miua01.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18067,7 +18235,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b7fld5y5mf.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18139,7 +18307,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/msnq9o94fe.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -18199,7 +18367,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jstup11f2k.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -19903,7 +20071,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/frr9e04wvq.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -20671,7 +20839,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gwahleyuv7.jpg",
    "categoriaId": 60056,
    "marcaId": 222,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21415,7 +21583,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7y42lq9qci.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21499,7 +21667,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qe4dwxbybp.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21511,7 +21679,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eihg84pne.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -22555,7 +22723,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/465opa2d61.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -24307,7 +24475,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ki420t7k4p.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -24703,7 +24871,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5bbrilqtwx.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24715,7 +24883,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e7efj9zqen.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24727,7 +24895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w9ll78eq2w.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -25519,18 +25687,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jf480e1wdn.jpg",
    "categoriaId": 60063,
    "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1722298,
-   "nome": "Pó Facial Solto Translúcido Roselelê Instamatte 10g",
-   "sku": "56807",
-   "preco": 55.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fufn7c2h72.jpg",
-   "categoriaId": 60063,
-   "marcaId": 57,
    "estoque": 0,
    "kit": false
   },
@@ -26395,7 +26551,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dfyunjr9xv.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -27779,18 +27935,6 @@
    "kit": false
   },
   {
-   "id": 1547099,
-   "nome": "Kaiak Des Col Clas Body Splash Mas 200ml",
-   "sku": "194221",
-   "preco": 70,
-   "precoOriginal": 92.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/alqet3ujx3.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 3,
-   "kit": false
-  },
-  {
    "id": 1483921,
    "nome": "O.U.i Jardin de Grasse - Sabonete em Barra 190g",
    "sku": "82098",
@@ -28783,7 +28927,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u2d9p3rf1v.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -30907,7 +31051,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/huc6sqmg4y.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -31831,7 +31975,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/aszcvbuqa7.jpg",
    "categoriaId": 60308,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32059,7 +32203,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8m0bmsuee7.jpg",
    "categoriaId": 60308,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32107,7 +32251,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4fz5in562g.jpg",
    "categoriaId": 60308,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -32431,7 +32575,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6az7k2wdus.jpg",
    "categoriaId": 60056,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -33079,7 +33223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5dvdmqz2fg.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -33127,7 +33271,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fgllijrt6r.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -39597,11 +39741,11 @@
    "atualizadoEm": "2026-04-17T23:04:09.462Z"
   },
   "1547099": {
-   "descricao": "leve com você a sensação da brisa que sopra do mar.• fragrância aromática aquosa leve\n\n• Kaiak traz uma combinação refrescante e alegre da bergamota e do musk, ressaltando o lado jovem do sândalo\n\n• um mergulho de refrescância para o cuidado no seu dia a dia.",
+   "descricao": "leve com você a sensação da brisa que sopra do mar.\n• fragrância aromática aquosa leve\n\n• Kaiak traz uma combinação refrescante e alegre da bergamota e do musk, ressaltando o lado jovem do sândalo\n\n• um mergulho de refrescância para o cuidado no seu dia a dia.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/alqet3ujx3.jpg"
    ],
-   "atualizadoEm": "2026-04-18T15:41:18.511Z"
+   "atualizadoEm": "2026-12-17T15:43:05.464Z"
   },
   "1559236": {
    "descricao": "",
@@ -41274,7 +41418,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/fufn7c2h72.jpg"
    ],
-   "atualizadoEm": "2026-05-18T16:20:29.350Z"
+   "atualizadoEm": "2026-12-17T14:28:55.613Z"
   },
   "1722303": {
    "descricao": "Máscara indispensável no kit maquiagem do dia a dia para cílios volumosos e um look sempre arrasador!",
@@ -45547,7 +45691,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/umuht10grp.jpg"
    ],
-   "atualizadoEm": "2026-12-14T19:24:08.287Z"
+   "atualizadoEm": "2026-12-17T15:24:39.413Z"
   },
   "2239943": {
    "descricao": "UMA FRAGRÂNCIA FRESCA E PODEROSA QUE DESCREVE UM HOMEM AUTÊNTICO E REFINADO.\n\nSobre a fragrância\nEsta fragrância se destaca por suas frutas cítricas frescas polvilhadas com hortelã. As notas picantes e verdes da samambaia se misturam com as notas verdes do gerânio para terminar esta fragrância singular com as emanações amadeiradas do cedro e o calor do patchouli.\n\nPirâmide Olfativa\nNotas de topo: Bergamota, lavanda, limão e hortelã\nNotas de coração: Gerânio, samambaia e real trevo\nNotas de fundo: Madeira de cedro, patchouli, vetiver, musgo\n\nModo de Usar\nBorrife a 20cm da pele nas áreas quentes do corpo, como pescoço e pulsos e faça brumas sobre a cabeça.",
@@ -46205,7 +46349,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/v71yki0d5a.jpg"
    ],
-   "atualizadoEm": "2026-08-06T17:34:25.999Z"
+   "atualizadoEm": "2026-12-17T15:21:45.677Z"
   },
   "2356317": {
    "descricao": "Sinta a combinação das madeiras de patchouli e vetiver em contraste com o frescor cítrico do limão com a lavanda em um produto que facilita os seus cuidados com a barba.\n\nConteúdo: 75 g",
@@ -46933,7 +47077,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ocl5hfnly8.jpg"
    ],
-   "atualizadoEm": "2026-10-07T00:34:53.599Z"
+   "atualizadoEm": "2026-12-17T15:09:03.556Z"
   },
   "2472481": {
    "descricao": "Sua linha favorita de Lumina mudou! Agora o Sistema de Tratamento Antiqueda e Crescimento tem novas embalagens e ainda mais tecnologia para cuidar do seu cabelo. Com BioProteína Tripla Ação e Ativo Dermoativador, esse sistema combate a queda, acelera o crescimento em até 3 vezes e deixa o cabelo com até 9 vezes mais força*. A Máscara Antiquebra Antiqueda e Crescimento Lumina é um passo essencial nesse ritual, com fórmula que age profundamente nos fios, deixando-os mais fortes, nutridos e com brilho.\n\n*Resultados obtidos com o uso da linha completa.",
@@ -47283,7 +47427,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/fmaro74hrl.jpg"
    ],
-   "atualizadoEm": "2026-08-27T15:41:58.900Z"
+   "atualizadoEm": "2026-12-16T23:23:10.066Z"
   },
   "2526710": {
    "descricao": "O Body Splash Desodorante Colônia Nativa Spa Ameixa Intensa é a escolha ideal para todos os tipos de pele que buscam perfumação na intensidade máxima: formulado com o dobro da concentração da Ameixa mais amada*, ele traz uma experiência sensorial única, deixando o corpo intensamente perfumado.Com maior intensidade desde as notas de saída, o dobro da concentração das ameixas mais nobres, aliadas com fundo rico em madeiras cremosas. Uma fragrância marcante e sensual, na intensidade máxima.Se você ama sentir a pele bem cuidada com a fragrância Nativa Spa Ameixa para não passar despercebida, este body splash Ameixa vai transformar o seu momento de autocuidado.SOBRE NATIVA SPA AMEIXA INTENSANativa Spa Ameixa Intensa traz a assinatura olfativa inesquecível da Ameixa na sua intensidade máxima. Com o dobro de concentração da fragrância, exalta a autoconfiança de quem não passa despercebida. Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto Vegano.PERGUNTAS FREQUENTESQual é a diferença entre o Body Splash Desodorante Colônia Nativa Spa Ameixa Intensa e a versão tradicional?O Body Splash Desodorante Colônia Nativa Spa Ameixa Intensa conta com o dobro da concentração de fragrância em relação à versão tradicional. Ele entrega uma intensidade máxima desde as notas de saída até o fundo rico em madeiras cremosas, sendo a escolha ideal para quem busca uma perfumação marcante e presença inesquecível.Como é a família olfativa e o perfil do Body Splash Desodorante Colônia Nativa Spa Ameixa Intensa?É um floriental amadeirado marcante e sensual. Ela combina o toque envolvente da ameixa em sua maior concentração com notas de fundo ricas em madeiras cremosas, proporcionando uma perfumação densa e sofisticada.Como funciona a fixação e projeção na pele?Por possuir o dobro de concentração, o produto entrega intensidade máxima desde o momento da aplicação.Como devo aplicar o Body Splash Desodorante Colônia para aumentar a durabilidade? Borri",
@@ -53313,6 +53457,90 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/lhizuxxhca.jpg"
    ],
    "atualizadoEm": "2026-12-16T22:31:30.783Z"
+  },
+  "3537590": {
+   "descricao": "O Condicionador Match Hidratação e Brilho desembaraça e sela as cutículas capilares, garantindo fios mais macios e brilhantes.Recomendado para fios sem brilho e ressecados, o uso combinado da linha oferece hidratação e brilho para o cabelo, entregando resultados imediatos que recuperam a saúde capilar: 24h de brilho e 3x mais maciez;Efeito Hidra-Reflect: penetra na fibra hidratando instantaneamente e remodelando as células cuticulares para um brilho espelhado;Sela a camada protetora da fibra impedindo a perda de hidratação natural.Cutículas saudáveis para cabelos brilhantes, macios e sedososEspecialista em como dar brilho no cabelo, a linha traz dois ativos comprovados cientificamente e aprimorados em laboratório: o Biocristal Quartzo, um mineral cristalino que reflete brilho espelhado, e o Óleo de Avocado, com ação nutritiva e hidratante.Vegano, este condicionador de hidratação vem em uma embalagem clean e moderna. O frasco, resistente, prático e anatômico, é refilável para uma beleza sustentável. Hidratação e Brilho é uma evolução de match. O Boticário. Com alta perfumação, revoluciona ainda mais, para trazer toda credibilidade da ciência a favor da beleza e do tratamento capilar.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/jvul4c1see.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:06:36.426Z"
+  },
+  "3537645": {
+   "descricao": "A Máscara Capilar Siàge Resgate Imediato, de Eudora, é um balm preenchedor em versão compacta formulado com Fiber Restore e Aminoácidos Preenchedores, indicada para cabelos com danos extremos que buscam reconstrução imediata e preenchimento profundo das lesões capilares com máxima praticidade.Sua textura balm concentrada atua intensamente penetrando diretamente no córtex capilar para restaurar a estrutura interna dos fios. A performance de alta tecnologia garante recuperação antiquebra e maciez extrema*, entregando fios instantaneamente restaurados, fortes, selados e maleáveis em qualquer lugar.Para quem é indicada a Máscara Capilar Siàge Resgate Imediato?É indicada para cabelos submetidos a altas cargas químicas ou fontes de calor que apresentam danos estruturais severos, falta de elasticidade e alta porosidade.Como usar a Máscara na rotina de cuidados? Após utilizar o Shampoo da linha, aplique o produto em mechas pelo comprimento e pontas. Massageie os fios e deixe agir por 5 minutos. Enxágue. Utilize de 1 a 2 vezes por semana ou sempre que necessário.Quais são os benefícios?*Fiber Restore e Aminoácidos Preenchedores: penetram no córtex capilar, reconstruindo as pontes de queratina e preenchendo áreas porosas e danificadas;Biotecnologia Affinité 4D: garante a detecção e depósito contínuo dos ativos na fibra capilar, mesmo após o enxágue;Balm preenchedor e escudo antidanos: oferece uma recuperação ultrarrápida com textura envolvente, blindando o fio com proteção UVA e UVB;Formato mini versátil: embalagem de 30ml prática e portátil para levar na bolsa, na mala de mão ou para experimentar os resultados do tratamento;Formulação responsável: fórmula vegana e desenvolvida de maneira sustentável. Fragrância e extração de ingredientes obtidas de fontes éticas.O que a linha Siàge Resgate Imediato faz?A linha capilar Siàge Resgate Imediato recupera imediatamente fios com danos difíceis que parecem não ter solução. Reduz a porosidade, devolve vitalidade e garante cutículas t",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/s30gbe234z.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:10:19.739Z"
+  },
+  "3537657": {
+   "descricao": "O Shampoo Siàge Resgate Imediato, de Eudora, é um shampoo reconstrutor em versão miniatura formulado com Fiber Restore e Aminoácidos Preenchedores, indicado para cabelos com danos persistentes e profundos que buscam recuperação imediata, preenchimento e selagem da fibra capilar.Atua limpando suavemente enquanto age desde o córtex capilar e mantém a camada protetora natural dos fios. A performance de alta tecnologia garante maciez extrema e um escudo antidanos*, entregando resultado visual de fios revitalizados e táteis com drástica redução da porosidade em qualquer rotina.Para quem é indicado o Miniatura Shampoo Siàge Resgate Imediato? É indicado para fios com danos difíceis, persistentes, causados por químicas intensas ou uso contínuo de fontes de calor, ideal para quem busca restauração desde o córtex capilar até as cutículas com a facilidade de transporte do formato mini.Como usar o Shampoo na rotina de cuidados? Aplique sobre os cabelos úmidos, massageando suavemente o couro cabeludo até formar espuma. Enxágue abundantemente e reaplique se necessário.Quais são os benefícios?*Fiber Restore e Aminoácidos Preenchedores: penetram profundamente criando pontes que suportam a estrutura da queratina interna e preenchem as partes lesionadas da haste, reduzindo a porosidade;Biotecnologia Affinité 4D: garante a detecção e depósito contínuo dos ativos na fibra capilar, mesmo após o enxágue;Escudo antidanos: proporciona o envelopamento dos fios com proteção UVA e UVB, evitando desgastes futuros e quebras;Embalagem mini portátil: volumetria de 30ml prática para levar no nécessaire, em viagens ou experimentar os resultados do tratamento;Formulação responsável: fórmula vegana, sem parabenos, petrolatos, corantes e sal. Fragrância e extração de ingredientes obtidas de fontes éticas.O que a linha Siàge Resgate Imediato faz? A linha capilar Siàge Resgate Imediato recupera imediatamente fios com danos difíceis que parecem não ter solução. Reduz a porosidade, devolve vitalidade e ga",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/pp046qo8da.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:11:07.832Z"
+  },
+  "3537674": {
+   "descricao": "O Condicionador Siàge Nutri Acid.Complex, de Eudora, é um condicionador de tratamento intensivo em versão portátil formulado com um Blend de Ácidos e Óleos, indicado para cabelos ressecados e elásticos que buscam textura unificada, fim da aspereza e poderosa redução do ressecamento.Apresenta uma textura leve que desembaraça imediatamente, injetando uma dose ultraconcentrada de ativos no interior da fibra. A performance de alta tecnologia garante cabelos profundamente nutridos em apenas 20 segundos*, entregando fios com movimento, extremamente macios e maleáveis a qualquer hora.Para quem é indicado o Condicionador Siàge Nutri Acid.Complex? Indicado para cabelos com aspecto áspero, toque enrijecido e desequilíbrio na elasticidade, precisando de condicionamento e nutrição seladora instantânea.Como usar o Condicionador na rotina de cuidados? Aplique o condicionador ao longo dos fios úmidos e lavados, do comprimento às pontas, e deixe agir por 1 minuto. Enxágue em seguida.Quais são os benefícios?*Blend de Ácidos e Óleos: o ácido itacônico reconstrói pontes, o cítrico restaura a estrutura molecular no córtex e o lático regula o pH selando a nutrição;Biotecnologia Affinité 4D: garante a detecção e depósito contínuo dos ativos na fibra capilar, mesmo após o enxágue;Selagem das cutículas: retém a umidade dentro do fio, contribuindo para melhorar em até 30% a elasticidade dos fios e reduzir em 2x a quebra;Praticidade em versão mini: frasco compacto de 30ml ideal para levar no nécessaire, em viagens ou testar a linha;Formulação responsável: fórmula vegana, livre de parabenos e petrolatos. Fragrância inspirada na Rosa da Turquia e extração de ingredientes obtidas de fontes éticas.O que a linha Siàge Nutri Acid.Complex faz? Com um blend de ácidos e óleos nutritivos, Siàge Nutri Acid.Complex revolucionou a nutrição capilar para regenerar os fios. Repõe nutrientes essenciais e garante fios nutridos, brilhantes e resistentes em 20 segundos.Siàge Nutri Acid.Complex: Nutrição profund",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/3xfd0rs9ep.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:11:58.193Z"
+  },
+  "3537688": {
+   "descricao": "O Shampoo Siàge Nutri Acid.Complex, de Eudora, é um shampoo de tratamento intensivo em versão portátil formulado com um Blend de Ácidos e Óleos, indicado para cabelos intensamente ressecados e elásticos que buscam nutrição imediata e ação antirressecamento desde a lavagem.Auxilia na reposição primária de nutrientes preparando os fios para absorver integralmente o tratamento profundo sem atrito danoso na cutícula. A performance de alta tecnologia garante cabelos nutridos em 20 segundos*, entregando máxima resistência e fios visivelmente brilhantes com total conveniência.Para quem é indicado o Miniatura Shampoo Siàge Nutri Acid.Complex?Indicado para cabelos danificados, elásticos e desidratados que precisam que a nutrição se inicie já na etapa da higienização.Como usar o Shampoo na rotina de cuidados? Aplique o shampoo nos cabelos molhados fazendo uma massagem suave no couro cabeludo até a formação de espuma. Enxágue bem.Quais são os benefícios?*Blend de Ácidos e Óleos: o ácido itacônico reconstrói pontes, o cítrico restaura a estrutura molecular no córtex e o lático regula o pH selando a nutrição;Biotecnologia Affinité 4D: garante a detecção e depósito contínuo dos ativos na fibra capilar, mesmo após o enxágue;Limpeza poderosa: repõe os nutrientes da fibra capilar desde a lavagem e prepara os cabelos para as próximas etapas do tratamento;Versão mini: frasco leve de 30ml ideal para levar na bolsa, na academia ou testar os benefícios da linha;Formulação responsável: fórmula vegana, sem adição de parabenos, petrolatos ou sal. Fragrância inspirada na Rosa da Turquia e extração de ingredientes obtidas de fontes éticas.O que a linha Siàge Nutri Acid.Complex faz? Com um blend de ácidos e óleos nutritivos, Siàge Nutri Acid.Complex revolucionou a nutrição capilar para regenerar os fios. Repõe nutrientes essenciais e garante fios nutridos, brilhantes e resistentes em 20 segundos.Siàge Nutri Acid.Complex: Nutrição profunda e instantânea da cutícula ao córtex.Nenhum produto Eudo",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/964tlgjb1z.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:12:50.578Z"
+  },
+  "3537809": {
+   "descricao": "A Loção Hidratante Desodorante Corporal Nativa Spa Orquídea Noire transforma a sua noite em um momento de cuidado completo com uma pele hidratada, fragrância marcante e explosão de sensualidade, em um tratamento poderoso que atua na pele enquanto você dorme. O segredo da fragrância está em toda a sensualidade que a Orquídea Noire carrega, uma flor icônica que traz o mistério da noite e entrega uma fragrância floral amadeirada, exótica e sensual, que dura a noite inteira para a pele acordar perfumada.Com 94% de ingredientes naturais, contém um poderoso aliado, o Óleo de Quinoa, que acelera a renovação celular da pele durante a noite e estimula a produção de colágeno.Confira todos os benefícios:- Acelera o processo de renovação celular da pele durante o sono;- Repõe em 57% a hidratação da pele durante a noite;- Melhora a elasticidade e a firmeza da pele;- A fragrância dura a noite inteira para acordar perfumada.O resultado que a loção hidratante corporal noturno proporciona é uma pele nutrida, macia, suave e com aparência renovada.A embalagem com 200 ml é ideal para te acompanhar fora de casa ou em viagens.SOBRE A LINHAIdeal para o cuidado noturno, Nativa SPA Orquídea Noire traz explosão de sensualidade em uma releitura moderna da Orquídea, uma flor icônica, que entrega uma fragrância floral amadeirada exótica e sensual, aliado ao Óleo de Quinoa, entregando um tratamento poderoso que atua na pele fornecendo hidratação prolongada enquanto você dorme.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/gcfidf95ut.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:22:07.857Z"
+  },
+  "3538006": {
+   "descricao": "O Hidratante Desodorante Corporal La Piel Ultra- Hidratação da Pele Âmbar Dourado contém a maravilhosa união de Biocolágeno, Niacinamida e Pantenol que aumenta a produção de colágeno e deixa sua pele mais firme já nos primeiros 14 dias de uso.Enriquecido com Extrato de Âmbar Dourado, ele forma uma camada nutritiva que ajuda a reter a hidratação natural da pele e reduz o ressecamento. Além disso, sua fórmula ultra-hidratante aumenta a proteção da barreira cutânea, preservando o colágeno natural e mantendo a sua pele hidratada por 48 horas.Confira mais benefícios:-Fragrância Oriental Frutal;-Dermatologicamente testado-Produto vegano;-Livre de sulfato, parabenos e óleo mineral;-Embalagem produzida com 10% de plástico reciclado.Para potencializar o seu tratamento, combine qualquer hidratante corporal de La Piel ao Sérum Booster de Biocolágeno, para melhorar a firmeza, a elasticidade e dobrar a sua hidratação.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/wwr6zixbbw.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:37:10.749Z"
+  },
+  "3538026": {
+   "descricao": "O Shampoo Match Hidratação e Brilho garante limpeza suave sem ressecar os fios.Recomendado para fios sem brilho e ressecados, o uso combinado da linha oferece hidratação e brilho para o cabelo, entregando resultados que recuperam a saúde capilar: 24h de brilho e 3x mais maciez;Efeito Hidra-Reflect: penetra na fibra hidratando instantaneamente e remodelando as células cuticulares para um brilho espelhado;Sela a camada protetora da fibra impedindo a perda de hidratação natural.Cutículas saudáveis para cabelos brilhantes, macios e sedososEspecialista em como dar brilho no cabelo, a linha traz dois ativos comprovados cientificamente e aprimorados em laboratório: o Biocristal Quartzo, um mineral cristalino que reflete brilho espelhado, e o Óleo de Avocado, com ação nutritiva e hidratante.Vegano, este shampoo de hidratação vem em uma embalagem clean e moderna. O frasco, resistente, prático e anatômico, é refilável para uma beleza sustentável. Hidratação e Brilho é uma evolução de match. O Boticário. Com alta perfumação, revoluciona ainda mais, para trazer toda credibilidade da ciência a favor da beleza e do tratamento capilar.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/umxcx204a6.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:38:30.054Z"
+  },
+  "3538089": {
+   "descricao": "Para te deixar ainda mais autoconfiante, nada melhor que uma rotina de skincare exclusiva onde sua pele brilha de uma forma única.Recomendado para peles adultas: fórmula com ativos, composição e benefícios que atendem às necessidades específicas da pele adulta (acima de 18 anos).O Sérum Lifting Imediato Neo Dermo Multi-Effect Collection é o item de cuidados para a pele que vai fazer parte do seu ritual skincare com ativos biotecnológicos e resultados comprovados. Com ação imediata, este sérum facial proporciona sensação de pele mais firme instantaneamente, devido ao seu efeito antigravidade. O uso contínuo estimula a produção de colágeno e reduz o tamanho, a quantidade e a profundidade das rugas em apenas 10 dias.-Resultados em 30 minutos;-Para todos os tipos de pele;-Textura leve e de rápida absorção;-Não deixa a pele oleosa;-Testado por dermatologistas.Resultados comprovados:-35% de aumento da firmeza¹-84%: melhora a aparência de rugas²-85%: melhora a aparência de linhas de expressão²Multi-Effect é a linha de tratamento de Eudora Neo Dermo que oferece um ritual de skincare exclusivo através de produtos de skincare sofisticados, com foco em produtos multibenefícios para um tratamento de pele eficaz.Uso recomendado com o protetor solar de sua preferência.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free. ¹ Teste instrumental após 8 semanas de uso.² % de consumidores que apresentaram melhora em 8 semanas.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/t2qoombxss.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:42:13.761Z"
+  },
+  "3538173": {
+   "descricao": "Zaad Venture Eau De Parfum é uma fragrância amadeirada fresca criada para despertar o seu espírito explorador em busca de novas descobertas na imensidão do mundo.  A nova inspiração de aventura e experiência na natureza para Zaad O Boticário é a sua primeira aventura na América do Sul: a imensidão intocada da Patagônia, região fria de vegetação abundante, onde o vento incessante não encontra barreiras e carrega consigo as nuances intensas da natureza que permeiam o ar. Zaad Venture é uma fragrância fresca e elegante inspirada pela região patagônica, com a nuance aromática capturada da Bétula Prata, árvore que resiste ao frio intenso e decora as fascinantes cordilheiras. É dela que captamos o lado aromático inusitado, que contrasta a saída fresca aromática gelada e brilho especiado, destaque da fragrância, com a força amadeirada e elegante das notas de Musgo e Vetiver.O verde escolhido é inspirado pela cor da vegetação da região.Zaad Venture. Explore a imensidão da PatagôniaFamília Olfativa: Amadeirado Aromático.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/inde51w81d.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T18:47:08.992Z"
+  },
+  "3538666": {
+   "descricao": "Aprecie-se com a textura luxuosa do Crème Riche de Scapin Intense. Seu momento com a sua pele. C'est géant.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/xg4fy5387t.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T19:23:41.281Z"
+  },
+  "3539234": {
+   "descricao": "• este presente é uma celebração à alegria de estar com quem é mais especial para você.\n• lata musical contendo miníaturas dos deo parfum Ilía Clássica e Completa.\n• Ilía Clássico une notas florais com toque adocicado.\n• já o Ilía Completa traz a pataqueira da biodiversidade brasileira, em um floral aquoso.\n• a linda e exclusiva lata tem base giratória que toca música natalina.\n• a lata tem dimensões: 9,8 cm (d) x 18,8 cm (a).\n\ncontém:\n1 deo parfum ília clássico de 25 ml\n1 deo parfum ília completa de 25 ml\n1 lata musical natalina\n1 sacola de presente P com laço",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/d6p1hrey1z.jpg"
+   ],
+   "atualizadoEm": "2026-12-17T20:05:05.262Z"
   }
  }
 }

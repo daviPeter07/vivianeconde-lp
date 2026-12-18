@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-18T01:08:56.391Z",
+ "sincronizadoEm": "2026-12-18T20:17:09.939Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,270 @@
  ],
  "produtos": [
   {
+   "id": 3547408,
+   "nome": "Presilha de Cabelo Cereja",
+   "sku": "261667",
+   "preco": 19.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t551rxtqo5.jpg",
+   "categoriaId": 60065,
+   "marcaId": 292,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3547383,
+   "nome": "Cee Cond Sh2E1 Mickey Friends 200ml",
+   "sku": "222048",
+   "preco": 17.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/obmqzz6dyk.jpg",
+   "categoriaId": 60055,
+   "marcaId": 292,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3547316,
+   "nome": "Creme desodorante hidratante para o corpo castanha 100 ml",
+   "sku": "203378",
+   "preco": 40,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c9vcpzz11q.jpg",
+   "categoriaId": 60056,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3547199,
+   "nome": "Presente natura tododia algodão com esponja de banho",
+   "sku": "265503",
+   "preco": 79.9,
+   "precoOriginal": 129.3,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/39e14yv352.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3546616,
+   "nome": "Hidratante nutritivo para o corpo limão siciliano e flor de gardênia 400 ml",
+   "sku": "162097",
+   "preco": 60,
+   "precoOriginal": 78.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2yhphxup6p.jpg",
+   "categoriaId": 60056,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1782684,
+   "nome": "Sabonete em barra puro vegetal cremoso e esfoliante",
+   "sku": "134574",
+   "preco": 45.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/duxmf4dt5l.jpg",
+   "categoriaId": 60058,
+   "marcaId": 1,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3187710,
+   "nome": "Presente natura mamãe e bebê miniaturas - 50 ml",
+   "sku": "241299",
+   "preco": 100,
+   "precoOriginal": 117.2,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dqwxhg5296.jpg",
+   "categoriaId": 60055,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3546909,
+   "nome": "KAIAK EXTREMO GEL 2 EM 1 PARA BARBEAR E PÓS BARBA 100G",
+   "sku": "124201",
+   "preco": 45,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bluamsuvtq.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3546781,
+   "nome": "Batom CC hidratante FPS 25 nude 10C 3,8 g - 3,5 g",
+   "sku": "235280",
+   "preco": 60,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qfaeeg8h5k.jpg",
+   "categoriaId": 60063,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3546578,
+   "nome": "Body Splash Limão Siciliano e Flor de Gardênia Tododia 200ml",
+   "sku": "162095",
+   "preco": 70,
+   "precoOriginal": 95,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/unhnljff9q.jpg",
+   "categoriaId": 60054,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3367478,
+   "nome": "Batom Glassy Lips Niina Secrets Flash On 2Ml",
+   "sku": "96599",
+   "preco": 59.9,
+   "precoOriginal": null,
+   "foto": "https://revendi.s3.amazonaws.com/catalog/5/96599.jpg?v=93589507c71b",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3367479,
+   "nome": "Batom Glassy Lips Niina Secrets Zoom In 2Ml",
+   "sku": "96601",
+   "preco": 59.9,
+   "precoOriginal": null,
+   "foto": "https://revendi.s3.amazonaws.com/catalog/5/96601.jpg?v=af38e38bf369",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3545903,
+   "nome": "Kit Caramelo Salgado",
+   "sku": "154768",
+   "preco": 32,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/04ait1rz64.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3188122,
+   "nome": "Renew Tratamento Facial Corretor De Manchas - 15 ml",
+   "sku": "201061",
+   "preco": 32.9,
+   "precoOriginal": 57.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9w87t6r5xu.jpg",
+   "categoriaId": 60066,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461625,
+   "nome": "Suflê Hidratante Desodorante Corporal Egeo High 250g",
+   "sku": "58499",
+   "preco": 65,
+   "precoOriginal": 75,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f9jojx2s32.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461921,
+   "nome": "The Blend Cardamom Eau de Parfum 100ml",
+   "sku": "83529",
+   "preco": 380,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6daubm1wq4.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1678422,
+   "nome": "O.U.i Hidratante Desodorante Crème Riche Madeleine 862 200G",
+   "sku": "96468",
+   "preco": 184,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gwahleyuv7.jpg",
+   "categoriaId": 60056,
+   "marcaId": 222,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3538666,
+   "nome": "O.U.i Hidratante Desodorante Crème Riche Scapin 245 Intense 200G",
+   "sku": "102703",
+   "preco": 184,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xg4fy5387t.jpg",
+   "categoriaId": 60056,
+   "marcaId": 222,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1518255,
+   "nome": "Mini Paleta De Maquiagem Multifuncional Make B. Brown Blend 2,5G",
+   "sku": "87822",
+   "preco": 80,
+   "precoOriginal": 90,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q8bz87frtv.jpg",
+   "categoriaId": 60063,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1969268,
+   "nome": "Máscara de Blindagem Siàge Nutri Diamond 250g",
+   "sku": "88917",
+   "preco": 70,
+   "precoOriginal": 74.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/skwbbhbfhd.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3278783,
+   "nome": "Combo Dr. Botica Cabelos Lisos",
+   "sku": "142768",
+   "preco": 190,
+   "precoOriginal": 200.7,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/24aybunzco.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 1993116,
+   "nome": "Renew Solar Protinol Fps 70 - 40 g",
+   "sku": "160380",
+   "preco": 64.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0x25wyc10a.jpg",
+   "categoriaId": 60068,
+   "marcaId": 2,
+   "estoque": 2,
+   "kit": false
+  },
+  {
    "id": 3216653,
    "nome": "Desodorante spray corporal humor e paz masculino - 100 ml",
    "sku": "155868",
@@ -188,18 +452,6 @@
    "categoriaId": 60061,
    "marcaId": 1,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3538666,
-   "nome": "O.U.i Hidratante Desodorante Crème Riche Scapin 245 Intense 200G",
-   "sku": "102703",
-   "preco": 158.24,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xg4fy5387t.jpg",
-   "categoriaId": 60056,
-   "marcaId": 222,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -271,7 +523,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/964tlgjb1z.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -283,7 +535,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3xfd0rs9ep.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -295,7 +547,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pp046qo8da.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -307,7 +559,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/s30gbe234z.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -331,7 +583,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/alqet3ujx3.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -391,7 +643,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fmaro74hrl.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -487,7 +739,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o179fhm2ob.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -691,7 +943,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b393cba155.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 11,
+   "estoque": 10,
    "kit": false
   },
   {
@@ -871,7 +1123,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o6hhm4syad.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -884,18 +1136,6 @@
    "categoriaId": 60061,
    "marcaId": 7,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1969268,
-   "nome": "Máscara de Blindagem Siàge Nutri Diamond 250g",
-   "sku": "88917",
-   "preco": 65,
-   "precoOriginal": 74.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/skwbbhbfhd.jpg",
-   "categoriaId": 60064,
-   "marcaId": 5,
-   "estoque": 2,
    "kit": false
   },
   {
@@ -1915,7 +2155,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2827,7 +3067,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7xy9o9twzz.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -3103,30 +3343,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tuz1y255f0.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3367479,
-   "nome": "Batom Glassy Lips Niina Secrets Zoom In 2Ml",
-   "sku": "96601",
-   "preco": 59.9,
-   "precoOriginal": null,
-   "foto": "https://revendi.s3.amazonaws.com/catalog/5/96601.jpg?v=af38e38bf369",
-   "categoriaId": null,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3367478,
-   "nome": "Batom Glassy Lips Niina Secrets Flash On 2Ml",
-   "sku": "96599",
-   "preco": 59.9,
-   "precoOriginal": null,
-   "foto": "https://revendi.s3.amazonaws.com/catalog/5/96599.jpg?v=93589507c71b",
-   "categoriaId": null,
-   "marcaId": 5,
    "estoque": 1,
    "kit": false
   },
@@ -4051,7 +4267,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6bcfhcf4gj.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -4279,7 +4495,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/45q5misxyd.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -4547,18 +4763,6 @@
    "kit": false
   },
   {
-   "id": 3278783,
-   "nome": "Combo Dr. Botica Cabelos Lisos",
-   "sku": "142768",
-   "preco": 180,
-   "precoOriginal": 200.7,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/24aybunzco.jpg",
-   "categoriaId": 60055,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": true
-  },
-  {
    "id": 1487048,
    "nome": "Body Splash Desodorante Colônia Cuide-se Bem Nuvem 200ml",
    "sku": "51147",
@@ -4629,18 +4833,6 @@
    "marcaId": 1,
    "estoque": 1,
    "kit": true
-  },
-  {
-   "id": 3187710,
-   "nome": "Presente natura mamãe e bebê miniaturas - 50 ml",
-   "sku": "241299",
-   "preco": 94.9,
-   "precoOriginal": 117.2,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dqwxhg5296.jpg",
-   "categoriaId": 60055,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
   },
   {
    "id": 3266142,
@@ -4939,7 +5131,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9l7565xe2w.jpg",
    "categoriaId": 60063,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5035,7 +5227,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9ssbxtd4x6.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -5047,7 +5239,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ar0iunkihd.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -5372,18 +5564,6 @@
    "categoriaId": 60054,
    "marcaId": 2,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3188122,
-   "nome": "Renew Tratamento Facial Corretor De Manchas - 15 ml",
-   "sku": "201061",
-   "preco": 32.9,
-   "precoOriginal": 57.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8bu2l9t3ze.jpg",
-   "categoriaId": 60066,
-   "marcaId": 2,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -5779,7 +5959,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5gt0kgvj0h.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -6139,7 +6319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/75g6ymyw2h.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6811,7 +6991,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/21qmtde4un.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6859,7 +7039,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/da1cncetf7.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -6871,7 +7051,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jgyx418kez.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7795,7 +7975,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e5msnnhvpg.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 3,
    "kit": true
   },
   {
@@ -7819,7 +7999,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8utmla518c.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8119,7 +8299,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gvryhri6kq.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8419,7 +8599,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/shte3wierk.jpg",
    "categoriaId": 60060,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9451,7 +9631,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r8qvemu5bq.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9559,7 +9739,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x2hhwytfg8.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -9607,7 +9787,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rpf33k804p.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -9631,7 +9811,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/39kknodkso.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -9643,7 +9823,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t3wdow4ib9.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -9679,7 +9859,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a0kib84cpo.jpg",
    "categoriaId": 60054,
    "marcaId": 222,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9691,7 +9871,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/z6fkedyi4s.jpg",
    "categoriaId": 60054,
    "marcaId": 222,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9847,7 +10027,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xgbf7cu2wd.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -9859,7 +10039,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qgbmw2a35z.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -9884,18 +10064,6 @@
    "categoriaId": 60055,
    "marcaId": 292,
    "estoque": 0,
-   "kit": true
-  },
-  {
-   "id": 2805135,
-   "nome": "Toy Store",
-   "sku": "101827",
-   "preco": 130,
-   "precoOriginal": 159.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gwibxrafhy.jpg",
-   "categoriaId": 60055,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": true
   },
   {
@@ -9967,7 +10135,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hfmj56flq1.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10351,20 +10519,8 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/toyzg00yx2.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2654076,
-   "nome": "Mini Kit Floratta Blue",
-   "sku": "101105",
-   "preco": 100,
-   "precoOriginal": 118.33,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k9q2b1s7s8.jpg",
-   "categoriaId": 60061,
-   "marcaId": 7,
    "estoque": 1,
-   "kit": true
+   "kit": false
   },
   {
    "id": 2790135,
@@ -10387,7 +10543,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ycdu6abux8.jpg",
    "categoriaId": 60060,
    "marcaId": 5,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -10495,7 +10651,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6u2rn6nxpd.jpg",
    "categoriaId": 60063,
    "marcaId": 57,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -10615,7 +10771,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oh53nsjyql.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10627,7 +10783,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/316j2amw5b.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13375,7 +13531,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/p1igqsywnk.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 4,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -13435,7 +13591,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mu9prnvvul.jpg",
    "categoriaId": 60059,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -14047,7 +14203,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o6pgg5xoop.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14455,7 +14611,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/stmnscdv80.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -14467,7 +14623,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qy8wc25cpb.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14479,7 +14635,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t1mv2cforg.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -14491,7 +14647,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uhsrbbj85b.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14719,7 +14875,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/53rsk49qoh.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14743,7 +14899,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t82z7qamq7.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15583,7 +15739,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/siwsxno82i.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15727,7 +15883,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1mr1sv51rp.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15907,7 +16063,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y6hehla0a4.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16519,7 +16675,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/evkjzpyhpq.jpg",
    "categoriaId": 60064,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -16675,7 +16831,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7jokage0pv.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -16975,7 +17131,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hlkxyxv0xp.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -17443,7 +17599,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9s2e8ay55m.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -17539,7 +17695,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ggqw6hgbxo.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -17875,7 +18031,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v0i9z7lpjj.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18367,7 +18523,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jstup11f2k.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -18595,7 +18751,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5q8l3ylq2i.jpg",
    "categoriaId": 60055,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18655,7 +18811,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i1nd9phn2s.jpg",
    "categoriaId": 60063,
    "marcaId": 57,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -19339,7 +19495,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dhqzkxa84e.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -20831,18 +20987,6 @@
    "kit": false
   },
   {
-   "id": 1678422,
-   "nome": "O.U.i Hidratante Desodorante Crème Riche Madeleine 862 200G",
-   "sku": "96468",
-   "preco": 179,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gwahleyuv7.jpg",
-   "categoriaId": 60056,
-   "marcaId": 222,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1478038,
    "nome": "Difusor de Ambiente com Varetas Casa 214 Vanilla Sublime 250ml",
    "sku": "56209",
@@ -21215,18 +21359,6 @@
    "kit": false
   },
   {
-   "id": 1461921,
-   "nome": "The Blend Cardamom Eau de Parfum 100ml",
-   "sku": "83529",
-   "preco": 370,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6daubm1wq4.jpg",
-   "categoriaId": 60053,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1455326,
    "nome": "Shampoo Mmbb 200ml",
    "sku": "92790",
@@ -21235,7 +21367,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/it65amj6y.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21883,7 +22015,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0fnoxn5r37.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -22327,7 +22459,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wya0eo5cfk.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -22435,18 +22567,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1esxthmvsp.jpg",
    "categoriaId": 60055,
    "marcaId": 292,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1993116,
-   "nome": "Renew Solar Protinol Spf 70 - 40 g",
-   "sku": "160380",
-   "preco": 64.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0x25wyc10a.jpg",
-   "categoriaId": 60068,
-   "marcaId": 2,
    "estoque": 1,
    "kit": false
   },
@@ -22723,7 +22843,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/465opa2d61.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -23095,7 +23215,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ihokkse6e7.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -23251,7 +23371,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ykhen01uaq.jpg",
    "categoriaId": 60064,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -24359,18 +24479,6 @@
    "kit": true
   },
   {
-   "id": 1858927,
-   "nome": "KIT PRESENTE NATURA HOMEM",
-   "sku": "101055",
-   "preco": 250,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tm4nx2tmtw.jpg",
-   "categoriaId": 60060,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": true
-  },
-  {
    "id": 1858762,
    "nome": "KIT PRESENTE ESSENCIAL ATO (3 ITENS)",
    "sku": "101053",
@@ -25211,18 +25319,6 @@
    "kit": false
   },
   {
-   "id": 1782684,
-   "nome": "Sabonete em barra puro vegetal cremoso e esfoliante - Caixa com 4 unidades (1 castanha, 1 maracujá, 1 açaí e 1 andiroba) de 100 g cada",
-   "sku": "134574",
-   "preco": 45.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/duxmf4dt5l.jpg",
-   "categoriaId": 60058,
-   "marcaId": 1,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 1782578,
    "nome": "Máscara para sobrancelhas - 4 ml",
    "sku": "120447",
@@ -25555,7 +25651,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3rc4cyaufr.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -26999,18 +27095,6 @@
    "kit": false
   },
   {
-   "id": 1461625,
-   "nome": "Suflê Hidratante Desodorante Corporal Egeo High 250g",
-   "sku": "58499",
-   "preco": 65,
-   "precoOriginal": 75,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4sj11bxnki.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1485749,
    "nome": "Refil creme desodorante nutritivo para o corpo macadâmia - 400 ml",
    "sku": "2815",
@@ -27043,7 +27127,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f212ub5tvw.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -27139,7 +27223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1ydydl7dkk.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -27631,7 +27715,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qkzsvilfox.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -27835,7 +27919,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8gcukc8z77.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -27883,7 +27967,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1pmk94ejk0.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 8,
    "kit": false
   },
   {
@@ -28595,18 +28679,6 @@
    "kit": false
   },
   {
-   "id": 1518255,
-   "nome": "Mini Paleta De Maquiagem Multifuncional Make B. Brown Blend 2,5G",
-   "sku": "87822",
-   "preco": 90,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q8bz87frtv.jpg",
-   "categoriaId": 60063,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1518150,
    "nome": "Avon Power Stay Batom Líquido Matte 16h Tô de Vinho Marsala",
    "sku": "135568",
@@ -29035,7 +29107,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vaovpiutkc.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -29047,7 +29119,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/unoqsuori2.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -29059,7 +29131,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ggps6o6t5y.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -29071,7 +29143,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rnqcpzy9t1.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -29527,7 +29599,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/p9zu94ieza.jpg",
    "categoriaId": 60064,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -29659,7 +29731,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mbp4y8ci2z.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -30007,7 +30079,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ob6mhx7uts.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -30427,7 +30499,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0vfgw91nqb.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -30739,7 +30811,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yj3jwkk0ck.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -30859,7 +30931,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jqft7nnqx4.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31015,7 +31087,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t2e2wr88ri.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -31027,7 +31099,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/huc6sqmg4y.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 8,
    "kit": false
   },
   {
@@ -31183,7 +31255,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4yp3sdia71.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -31819,7 +31891,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9w07ts7rfz.jpg",
    "categoriaId": 60059,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32227,7 +32299,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4fz5in562g.jpg",
    "categoriaId": 60308,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32491,7 +32563,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vusqnt5v8v.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 7,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -32755,7 +32827,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/z65aqnfo4n.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32791,7 +32863,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5z3ekkp107.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33403,7 +33475,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oo2w0nn6cd.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33511,7 +33583,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4n3h2zrsb2.jpg",
    "categoriaId": null,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33547,7 +33619,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w1bjxh0lf6.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33631,7 +33703,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2d8eqeasgz.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -34469,9 +34541,9 @@
   "1461625": {
    "descricao": "Com textura suflê deliciosa e cheiro de chocolate com morango, hidrata a pele sem deixá-la pegajosa.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/4sj11bxnki.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/f9jojx2s32.jpg"
    ],
-   "atualizadoEm": "2026-04-30T13:51:19.902Z"
+   "atualizadoEm": "2026-12-18T03:42:54.299Z"
   },
   "1461638": {
    "descricao": "O Mousse Hidratante Desodorante Corporal Egeo Dolce Merengue oferece proteção e mantém a pele hidratada e perfumada. Confira os produtos e compre online!",
@@ -34737,7 +34809,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/6daubm1wq4.jpg"
    ],
-   "atualizadoEm": "2026-07-02T12:10:47.919Z"
+   "atualizadoEm": "2026-12-18T03:21:15.969Z"
   },
   "1461922": {
    "descricao": "Fragrância masculina moderna, sedutora e sofisticada, perfeita para saídas noturnas e encontros românticos.",
@@ -39091,7 +39163,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/q8bz87frtv.jpg"
    ],
-   "atualizadoEm": "2026-04-14T17:46:02.279Z"
+   "atualizadoEm": "2026-12-18T03:05:08.368Z"
   },
   "1518299": {
    "descricao": "Pó Solto Ultrafino com Tecnologia Secrets, Óleo de Rosa Negra, Vitaminas para controle do brilho, selagem e fixação da make.",
@@ -40708,7 +40780,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/gwahleyuv7.jpg"
    ],
-   "atualizadoEm": "2026-07-03T15:22:54.194Z"
+   "atualizadoEm": "2026-12-18T03:08:47.187Z"
   },
   "1678464": {
    "descricao": "• Sela e alinha os fios, proporcionando cabelos desembaraçados e com movimento, 53% mais alinhados e 100% mais brilhosos por até 3 dias\n• Condicionador em embalagem de 280ml, recomendado para cabelos lisos naturais e alisados, com ação anti-nós e zero pontas duplas\n• Oferece efeito disciplinante sem pesar, protege contra umidade e elimina o frizz, recuperando a saúde capilar com resultados imediatos",
@@ -41737,7 +41809,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/duxmf4dt5l.jpg"
    ],
-   "atualizadoEm": "2026-05-26T16:45:40.070Z"
+   "atualizadoEm": "2026-12-18T18:44:26.821Z"
   },
   "1782721": {
    "descricao": "FORMULA 95% DE ORIGEM NATURAL.\nPRODUTO VEGANO.\nSEM TESTES EM ANIMAIS.",
@@ -42305,13 +42377,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/3iwfqi91ar.jpg"
    ],
    "atualizadoEm": "2026-06-05T19:19:38.578Z"
-  },
-  "1858927": {
-   "descricao": "O PRESENTE CONTÉM: DESODORANTE COLÔNIA 100ML, SHAMPOO 2EM 1 300ML E ÓLEO DE BARBA 30ML",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/tm4nx2tmtw.jpg"
-   ],
-   "atualizadoEm": "2026-06-05T19:36:42.867Z"
   },
   "1859003": {
    "descricao": "O KIT CONTÉM: DEO CORPORAL BIOGRAFIA FEMININO, CREME PARA AS MÃOS 40G E  UMA PRESILHA PARA O CABELO. IDEAL PARA PRESENTE.",
@@ -43518,7 +43583,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/skwbbhbfhd.jpg"
    ],
-   "atualizadoEm": "2026-12-13T16:37:20.146Z"
+   "atualizadoEm": "2026-12-18T03:02:56.776Z"
   },
   "1969280": {
    "descricao": "Bruma Siàge Nutri Diamond: proteção térmica de 250°C e efeito capa de chuva para blindagem total do frizz.",
@@ -43889,7 +43954,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/0x25wyc10a.jpg"
    ],
-   "atualizadoEm": "2026-06-24T21:42:16.748Z"
+   "atualizadoEm": "2026-12-18T01:27:58.960Z"
   },
   "1993127": {
    "descricao": "A Colônia Ariel é ideal para o dia a dia, com uma fragrância suave e delicada. Ideal para acompanhar as brincadeiras e os momentos especiais, deixando um cheirinho agradável e um toque de encanto por onde for.\nLivre de Corantes e Parabenos.\nFormulação mais suave para a pele.\nIdeal para uso diário.\nDermatologicamente Testada, Hipoalergênica e Clinicamente Testada.\nNão resseca e não deixa sensação oleosa na pele.",
@@ -48413,13 +48478,6 @@
    ],
    "atualizadoEm": "2026-09-10T14:37:01.778Z"
   },
-  "2654076": {
-   "descricao": "desodorante colônia 30ml e hidratante corporal 75ml",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/k9q2b1s7s8.jpg"
-   ],
-   "atualizadoEm": "2026-09-25T15:14:12.243Z"
-  },
   "2663597": {
    "descricao": "EEsfoliante 200ml e Hidratante 200ml. Macadâmia Natura",
    "fotos": [
@@ -49672,13 +49730,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/e52i6aw191.jpg"
    ],
    "atualizadoEm": "2026-09-26T15:54:24.413Z"
-  },
-  "2805135": {
-   "descricao": "Sphash cabelo e corpo iluminada, mini bag Alien e garrafa Avon lilás",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/gwibxrafhy.jpg"
-   ],
-   "atualizadoEm": "2026-09-26T19:23:32.363Z"
   },
   "2805254": {
    "descricao": "garrafa mickey 300ml, caixa com 3 sabonetes de 80g cada, urso chaveiro.",
@@ -51609,7 +51660,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/dqwxhg5296.jpg"
    ],
-   "atualizadoEm": "2026-11-19T15:00:01.281Z"
+   "atualizadoEm": "2026-12-18T18:42:36.583Z"
   },
   "3187739": {
    "descricao": "• sabonetes em barra puro vegetal com fragrâncias variadas para uma pele limpa, radiante e perfumada.\n• espuma cremosa e abundante, perfeita para um banho revigorante.\ncontém:\n1 caixa de sabonetes puro vegetal com 5 unidades de 90g cada, sendo:\n1 macadâmia, 1 algodão, 1 alecrim, 1 morango e 1 romã e flor de amora",
@@ -51684,9 +51735,9 @@
   "3188122": {
    "descricao": "• Reduz marcas escuras e descolorações visivelmente na pele a partir de **duas semanas** de uso.\n• Combina os ativos **BHA e AHA** para limpar os poros abaixo da superfície e renovar a pele eliminando células mortas.\n• Age de forma focada reduzindo o aparecimento e a aparência de imperfeições localizadas.\n• Entrega alta cobertura com **textura cremosa** que deixa a pele aveludada e suave.\n• Garante um cuidado seguro com fórmula **hipoalergênica** e dermatologicamente testada.\n• Possui **selo Cruelty Free**, atestando um compromisso ético e livre de testes em animais.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/8bu2l9t3ze.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/9w87t6r5xu.jpg"
    ],
-   "atualizadoEm": "2026-11-10T15:46:12.366Z"
+   "atualizadoEm": "2026-12-18T03:47:48.505Z"
   },
   "3188174": {
    "descricao": "Neste Natal, demonstre todo o seu afeto com um presente poderoso que acompanha o ritmo do dia a dia.\nEste kit traz a sofisticação do Deo Parfum Power Stay, o primeiro perfume nacional com performance comprovada de 22 horas de fixação graças à tecnologia exclusiva Scent Lock, combinada com as notas marcantes de Íris Vermelha e Praliné.\nPara completar o visual, o Batom Líquido Power Stay garante 16 horas de cor intensa sem desbotar.\nAcompanhado por uma sacola de presente especial.",
@@ -52111,7 +52162,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/24aybunzco.jpg"
    ],
-   "atualizadoEm": "2026-11-19T22:47:05.649Z"
+   "atualizadoEm": "2026-12-18T02:07:07.265Z"
   },
   "3299840": {
    "descricao": "",
@@ -52718,14 +52769,14 @@
    "fotos": [
     "https://revendi.s3.amazonaws.com/catalog/5/96599.jpg?v=93589507c71b"
    ],
-   "atualizadoEm": "2026-11-28T21:18:19.779Z"
+   "atualizadoEm": "2026-12-18T17:38:28.973Z"
   },
   "3367479": {
    "descricao": "A era de ouro dos vlogs está de volta para revolucionar a sua rotina com a nova linha Niina Secrets. Inspirado na nostalgia dos anos 2010 e adaptando para as tendências atuais, este Batom Glassy traz textura cremosa e macia que desliza suavemente, garantindo visual radiante e envolvente desde a primeira aplicação.Desenvolvido para quem busca alta performance, sua fórmula inovadora combina a intensidade da pigmentação de um batom ao brilho iluminado de um gloss. Proporciona cobertura confortável e efeito espelhado para destacar o sorriso em qualquer ângulo.Quais os benefícios do Batom Glassy Lips Zoom In?Efeito glass espelhado que reflete a luz e realça os lábios em qualquer ângulo;Tom vinho profundo de alta cobertura com o acabamento sofisticado do gloss;Textura cremosa e macia;Embalagem exclusiva com prático mosquetão acoplado;Aplicador chubby com um formato anatômico.SOBRE A LINHA LUZ, CÂMERA, GLOW! A linha celebra os 16 anos de carreira de Niina Secrets na internet, resgatando a nostalgia dos vlogs clássicos com a inovação tecnológica de 2026. Com fórmulas veganas, selo Cruelty Free e embalagens funcionais, traz produtos práticos para destacar a beleza em qualquer ocasião.Dica da Niina:\"Para um visual noturno de impacto, aposte na cor vinho do Zoom In. O aplicador chubby garante um contorno limpo enquanto a textura traz aquele brilho espelhado que é o verdadeiro ponto de atenção. O mosquetão acoplado na embalagem é ideal para prender o acessório e retocar o visual com praticidade.\"O Batom Glassy Lips destaca o seu sorriso em um flash!Prepare o seu melhor ângulo, lábios espelhados e um olhar poderoso com a linha Luz, Câmera, Glow! de Niina Secrets.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
    "fotos": [
     "https://revendi.s3.amazonaws.com/catalog/5/96601.jpg?v=af38e38bf369"
    ],
-   "atualizadoEm": "2026-11-28T21:18:20.989Z"
+   "atualizadoEm": "2026-12-18T17:37:52.257Z"
   },
   "3368294": {
    "descricao": "O Body Spray Desodorante Absolu traz a sofisticação para a sua rotina de proteção diária. Inspirado no sucesso absoluto da perfumaria Eudora, é o aliado ideal para a mulher elegante e segura de si que deseja reafirmar sua presença e brilho próprio.Sua fórmula proporciona sensação de frescor imediato e proteção eficaz contra os odores. Com toque seco e de rápida absorção, não resseca a pele, promovendo conforto e sofisticação ao longo do dia inteiro.Quais os benefícios do Body Spray Eudora?Proteção ativa contra odores da transpiração;Sensação de frescor imediato para o corpo e axilas;Indicado para todo o corpo;Fórmula vegana, livre de alumínio e parabenos, e dermatologicamente testada.Eudora Absolu: desperte seu eu luxuoso.Perguntas FrequentesQual é a família olfativa?Pertence à família Chypre Amadeirado.Posso usar o Body Spray nas axilas e no corpo?Sim. A fórmula versátil e dermatologicamente testada do Body Spray Eudora Absolu foi desenvolvida para desodorizar as axilas e perfumar o corpo inteiro com segurança e frescor.O produto mancha ou pesa na pele?Não. Possui um toque seco e rápida absorção, proporcionando sensação de frescor imediato sem deixar resíduos pegajosos na pele.Qual a diferença entre o Eau de Parfum e o Body Spray? O Eau de Parfum possui uma altíssima concentração de essência, entregando intensidade, fixação prolongada e um rastro magnético. Já o Body Spray oferece uma perfumação sofisticada, porém mais leve e refrescante, com dupla ação: perfuma o corpo e protege as axilas contra os odores da transpiração. O maior sucesso da perfumaria Eudora, ainda mais sofisticada e intensa, também na versão Body Spray.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
@@ -53495,7 +53546,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/xg4fy5387t.jpg"
    ],
-   "atualizadoEm": "2026-12-17T19:23:41.281Z"
+   "atualizadoEm": "2026-12-18T03:08:36.548Z"
   },
   "3539234": {
    "descricao": "• este presente é uma celebração à alegria de estar com quem é mais especial para você.\n• lata musical contendo miníaturas dos deo parfum Ilía Clássica e Completa.\n• Ilía Clássico une notas florais com toque adocicado.\n• já o Ilía Completa traz a pataqueira da biodiversidade brasileira, em um floral aquoso.\n• a linda e exclusiva lata tem base giratória que toca música natalina.\n• a lata tem dimensões: 9,8 cm (d) x 18,8 cm (a).\n\ncontém:\n1 deo parfum ília clássico de 25 ml\n1 deo parfum ília completa de 25 ml\n1 lata musical natalina\n1 sacola de presente P com laço",
@@ -53503,6 +53554,69 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/d6p1hrey1z.jpg"
    ],
    "atualizadoEm": "2026-12-17T20:05:05.262Z"
+  },
+  "3545903": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/04ait1rz64.jpg"
+   ],
+   "atualizadoEm": "2026-12-18T17:06:17.571Z"
+  },
+  "3546578": {
+   "descricao": "Tododia Limão Siciliano e Flor de Gardênia perfuma com fragrância tropical. esse body splash de edição limitada é perfeito para usar em um dia ensolarado. sua fórmula hidrata suavemente a pele e promove sensação de leveza e bem estar.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/unhnljff9q.jpg"
+   ],
+   "atualizadoEm": "2026-12-18T18:12:07.595Z"
+  },
+  "3546616": {
+   "descricao": "o creme de Tododia Limão Siciliano e Flor de Gardênia tem aquele efeito geladinho que todo mundo ama. perfeito para aliviar a sensação de calor. sua fórmula com nutrição prebiótica recupera imediatamente a pele das agressões do mar e da piscina.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/2yhphxup6p.jpg"
+   ],
+   "atualizadoEm": "2026-12-18T18:46:49.194Z"
+  },
+  "3546781": {
+   "descricao": "• aumenta o volume labial e tem ação antissinais.\n• textura cremosa que proporciona uma aplicação confortável e uniforme.\n• tem FPS 25 e deixa os lábios macios, com cores sofisticadas e acabamento luminoso.\n• com complexo antioxidante: extrato de gergelim e vitamina E, que previne sinais e ajuda na firmeza.\n• manteiga de cacau: ajuda na produção de colágeno, na elasticidade e na nutrição dos lábios.\n• com ceramidas de passiflora restaura, recupera e hidrata os lábios por 24 horas.\n• aprovado por dermatologistas.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/qfaeeg8h5k.jpg"
+   ],
+   "atualizadoEm": "2026-12-18T18:21:25.131Z"
+  },
+  "3546909": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/bluamsuvtq.jpg"
+   ],
+   "atualizadoEm": "2026-12-18T18:31:21.254Z"
+  },
+  "3547199": {
+   "descricao": "• Um presente que transforma o banho e o pós-banho em uma verdadeira imersão de autocuidado e conforto.\n• Sabonetes em barra puro vegetal que limpam de forma delicada, preservando a hidratação natural.\n• Esponja de banho exclusiva que potencializa a espuma e promove uma leve esfoliação revigorante.\n• Creme desodorante nutritivo que se adapta às necessidades da pele, garantindo maciez o dia inteiro.\n• Fragrância clássica e suave de Algodão, com notas florais que prolongam a sensação de roupa limpa.\n• Combate o ressecamento, deixando a textura do corpo aveludada e protegida contra agressões externas.\n• Fórmulas com ingredientes naturais, promovendo saúde para a derme com toque seco e rápida absorção.\n• Composição perfeita embalada em um envelope presenteável, ideal para demonstrar carinho no dia a dia.\ncontém:\n- Creme Desodorante Nutritivo Para o Corpo Tododia Algodão 400 ml\n- Sabonetes em Barra Puro Vegetal Tododia Algodão 2 un de 90 g\n- Envelope de Natal tamanho M\n- Esponja de Banho",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/39e14yv352.jpg"
+   ],
+   "atualizadoEm": "2026-12-18T18:54:13.166Z"
+  },
+  "3547316": {
+   "descricao": "• seu creme para o corpo favorito mudou, mas continua com textura e fragrância deliciosas\n• pele ultra-hidratada por até 72 horas\n• feito com óleo bruto de castanha, rico em ômegas 6 e 9\n• hidratante corporal que combate os sinais intensos de ressecamento\n• reduz imediatamente o aspecto esbranquiçado\n• melhora a textura da pele desde a primeira aplicação\n• creme com ação desodorante\n• a linha Ekos Castanha contribui para a regeneração da Amazônia e ajuda a fortalecer a renda de 689 famílias guardiãs da floresta ligadas à colheita sustentável.\n\n*porcentagem de participantes com resultados positivos na avaliação do atributo mencionado.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/c9vcpzz11q.jpg"
+   ],
+   "atualizadoEm": "2026-12-18T19:04:32.355Z"
+  },
+  "3547383": {
+   "descricao": "Com o Shampoo 2 em 1 Mickey e Amigos, a hora do banho se torna ainda mais encantadora! Hidratação e muita magia, acompanhado da turma preferida das crianças, proporcionando fios mais macios e brilhantes.\n\nDeixa o cabelo macio e brilhante com aparência maleável.\n\nNão deixa o cabelo com aparência ou sensação de seco.\n\nLimpa e condiciona o cabelo de forma eficaz, facilitando a hora de pentear.\n\nFácil de enxaguar.\n\nSem Lágrimas.\n\nFórmula suave.\n\nDermatologicamente Testado.\n\nAdequado para uso diário.\n\nIdeal para todos os tipos de cabelo.\n\nModo de uso: Aplique uma pequena quantidade de shampoo no cabelo molhado e massageie o couro cabeludo da criança com movimentos circulares. Enxágue bem e repita o processo se necessário. Deve ser aplicada por um adulto ou com a supervisão de um adulto. Pode ser usado diariamente. Somente para uso externo. Mantenha fora do alcance de crianças menores de 6 anos, exceto sob supervisão de um adulto.\n\nPara crianças a partir de 3 anos.\n©Disney",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/obmqzz6dyk.jpg"
+   ],
+   "atualizadoEm": "2026-12-18T19:09:38.368Z"
+  },
+  "3547408": {
+   "descricao": "A Presilha de Cabelo Cerejas traz revestimento macio em pelúcia e delicadas cerejas brilhantes com folhas que formam um laço.\n\nIdeal para criar penteados presos ou semipresos, ela prende os fios com segurança e adiciona um toque doce, divertido e feminino aos seus looks do dia a dia.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/t551rxtqo5.jpg"
+   ],
+   "atualizadoEm": "2026-12-18T19:11:45.079Z"
   }
  }
 }

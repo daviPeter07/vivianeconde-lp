@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-17T20:14:28.754Z",
+ "sincronizadoEm": "2026-12-18T01:08:56.391Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,42 @@
   }
  ],
  "produtos": [
+  {
+   "id": 3216653,
+   "nome": "Desodorante spray corporal humor e paz masculino - 100 ml",
+   "sku": "155868",
+   "preco": 45,
+   "precoOriginal": 57.6,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hwx6eu6dch.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1481036,
+   "nome": "Desodorante colônia kaiak sonar masculino",
+   "sku": "155607",
+   "preco": 130,
+   "precoOriginal": 189.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nlw7udk0pp.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3188187,
+   "nome": "DEO PARFUM POWER STAY",
+   "sku": "266440",
+   "preco": 199.9,
+   "precoOriginal": 236.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d50u12bimo.jpg",
+   "categoriaId": 60061,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 3539234,
    "nome": "Presente Ilía com lata - 25 ml",
@@ -1879,7 +1915,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -2083,7 +2119,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ckbgepecqd.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -2431,7 +2467,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/7/94479.jpg?v=87dd93ce5ef6",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2515,7 +2551,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qc7cw2e787.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -3839,18 +3875,6 @@
    "kit": false
   },
   {
-   "id": 3188187,
-   "nome": "Avon Powerstay Batom Liq Matte Verm Can",
-   "sku": "266440",
-   "preco": 199.9,
-   "precoOriginal": 236.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d50u12bimo.jpg",
-   "categoriaId": 60061,
-   "marcaId": 2,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3016467,
    "nome": "Águas desodorante colônia lavanda 170ml - 170 ml",
    "sku": "95644",
@@ -4651,7 +4675,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/el41osm5di.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5003,18 +5027,6 @@
    "kit": false
   },
   {
-   "id": 3216653,
-   "nome": "Desodorante spray corporal humor e paz masculino - 100 ml",
-   "sku": "155868",
-   "preco": 30,
-   "precoOriginal": 57.6,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hwx6eu6dch.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3216611,
    "nome": "Deo Colônia Masculino Humor na Medida 75ml",
    "sku": null,
@@ -5143,7 +5155,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ca0enjg78u.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -8924,18 +8936,6 @@
    "categoriaId": 60064,
    "marcaId": 1,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1939527,
-   "nome": "Kit tododia flor de pera e melissa",
-   "sku": "208768",
-   "preco": 120,
-   "precoOriginal": 175.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/icy2ah1ajt.jpg",
-   "categoriaId": 60061,
-   "marcaId": 1,
-   "estoque": 5,
    "kit": false
   },
   {
@@ -14059,7 +14059,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jqehx6moat.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -17899,7 +17899,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/irod3jfh0r.jpg",
    "categoriaId": 60065,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -18715,7 +18715,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6uyh1p6b4t.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -19183,7 +19183,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1uf29kwq92.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -19303,7 +19303,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/58jxxeh2ui.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -20071,7 +20071,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/frr9e04wvq.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -20539,7 +20539,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ms4daegjcg.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21523,7 +21523,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8k97hp2tiv.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21751,7 +21751,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d6q0dnt54m.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -21775,7 +21775,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k2ran9qbk7.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -21787,7 +21787,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zygusepp0s.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -22099,7 +22099,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ntcdk81c8.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -22315,7 +22315,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/09yfopv1ue.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -23275,7 +23275,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nbw4lha39o.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -24871,7 +24871,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5bbrilqtwx.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -24883,7 +24883,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e7efj9zqen.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -24895,7 +24895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w9ll78eq2w.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -26059,18 +26059,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/amud4tdfwi.jpg",
    "categoriaId": 60064,
    "marcaId": 2,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1704075,
-   "nome": "Kit desodorante corporal luna feminino - 1 Desodorante corporal - 100 ml + 2 Refis desodorantes corporais - 100 ml",
-   "sku": "162027",
-   "preco": 72.9,
-   "precoOriginal": 146.7,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/793ju4xt54.jpg",
-   "categoriaId": 60054,
-   "marcaId": 1,
    "estoque": 1,
    "kit": false
   },
@@ -27523,7 +27511,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ox91z7diol.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -29131,7 +29119,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v0bzbhri0t.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -29779,7 +29767,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7zqsbq5cte.jpg",
    "categoriaId": 60066,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -30895,7 +30883,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dutk8foxtn.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31004,18 +30992,6 @@
    "categoriaId": 60058,
    "marcaId": 1,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1481036,
-   "nome": "Desodorante colônia kaiak sonar masculino",
-   "sku": "155607",
-   "preco": 130,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nlw7udk0pp.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -32167,7 +32143,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uegsirf5bg.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32191,7 +32167,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nqe847zlv5.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -36882,7 +36858,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/nlw7udk0pp.jpg"
    ],
-   "atualizadoEm": "2026-04-07T22:49:58.421Z"
+   "atualizadoEm": "2026-12-18T00:43:59.245Z"
   },
   "1481340": {
    "descricao": "Limpa sem ressecar e perfuma a pele com a fragrância envolvente de Romã e Flor de Amora.\nViva um banho cheio de sentidos com o Sabonete em Barra Puro Vegetal Tododia Romã e Flor de Amora. Sua fórmula gentil envolve uma cuidadosa combinação de ingredientes de origem natural que mantém a hidratação da sua pele e a deixa perfumada.",
@@ -41112,13 +41088,6 @@
    ],
    "atualizadoEm": "2026-05-15T15:11:42.561Z"
   },
-  "1704075": {
-   "descricao": "• protege contra odores da transpiração\n• potencializa a perfumação do desodorante colônia\n• embalagem leve e prática\n• fragrância chipre inconfundível de Luna\n• escolha mais prática e sustentável com o refil.\n\no kit vem com uma embalagem regular de 100 ml e dois refis de 100 ml cada.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/793ju4xt54.jpg"
-   ],
-   "atualizadoEm": "2026-05-15T15:13:11.079Z"
-  },
   "1704084": {
    "descricao": "A linha para Cabelos Quimicamente Danificados de Lumina mudou! Agora o seu Sistema de Reconstrução de Danos Extremos tem novas embalagens, nova fragrância e ainda mais tecnologia para cuidar do seu cabelo. Com BioProteína Tripla Ação e Ativo Reconstrutor, esse sistema promove reconstrução de até 89% dos danos extremos e prevenção de até 2,9 vezes dos danos futuros*. Este kit traz o Shampoo Reestruturante, que promove limpeza, reparação e rebalanceamento da fibra capilar, e o Condicionador Provitalidade, que promove 2 vezes mais reparação interna dos fios e deixa o cabelo 2 vezes mais fácil de pentear. Benefícios • Shampoo: limpeza, reparação e rebalanceamento da fibra capilar para cabelos mais fortes e resistentes desde a 1ª aplicação. • Condicionador: recuperação profunda e imediata dos danos, 2 vezes mais reparação interna dos fios e cabelos 2 vezes mais fáceis de pentear. Cabelos reparados e brilhantes desde a primeira aplicação. *Resultados obtidos com o uso da linha completa. Conteúdo: 1 Shampoo reestruturante 300 ml. 1 Condicionador provitalidade 300 ml",
    "fotos": [
@@ -43424,13 +43393,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/4vofi2r5kx.jpg"
    ],
    "atualizadoEm": "2026-06-19T18:23:34.448Z"
-  },
-  "1939527": {
-   "descricao": "• pele mais firme e ultramacia\n• creme com nutrição prebiótica, que age na microbiota fortalecendo os microrganismos de defesa da pele\n• fórmula que se adapta às mudanças da sua pele\n• body splash com perfumação leve e refrescante\n• uma fragrância floral aromática, que destaca notas cítricas refrescantes e notas florais delicadas.\n\ncontém\nbody splash desodorante colônia 200 ml\ne creme desodorante nutritivo para o corpo 400 ml.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/icy2ah1ajt.jpg"
-   ],
-   "atualizadoEm": "2026-10-05T17:28:31.996Z"
   },
   "1939549": {
    "descricao": "um presente completo para o homem que sabe o que quer.\n• deo parfum com fragrância amadeirada adocicada que combina o calor das especiarias com a profundidade das madeiras\n• com notas licorosas do cumaru, ingrediente natural da biodiversidade brasileira\n• fragrância marcante com perfumação duradoura e intensa\n• desodorante corporal que protege a pele dos odores da transpiração\n• 24h de proteção perfumada\n• com trava na tampa para facilitar o transporte\n• shampoo multifuncional para limpeza do cabelo e corpo\n• fórmula que hidrata, não resseca a pele e deixa os fios mais macios\n• sensação de pele e cabelos intensamente perfumados\n\ncontém:\n1 deo parfum 100 ml\n1 desodorante corporal 100 ml\n1 shampoo 2 em 1 100 ml",
@@ -51738,7 +51700,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/d50u12bimo.jpg"
    ],
-   "atualizadoEm": "2026-11-24T03:17:47.855Z"
+   "atualizadoEm": "2026-12-17T20:19:12.258Z"
   },
   "3188195": {
    "descricao": "Retribuir o carinho de quem traz leveza para a sua vida é o melhor jeito de celebrar o Natal.\nO presente Pur Blanca Original celebra a simplicidade dos momentos felizes através de um buquê clássico de frésia branca, peônia e sândalo.\nO kit traz a icônica colônia e uma loção corporal de textura leve e rápida absorção, proporcionando um toque suave, desodorização e frescor constante para renovar as energias.\nAcompanhado por uma sacola de presente especial.",
@@ -51892,7 +51854,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/hwx6eu6dch.jpg"
    ],
-   "atualizadoEm": "2026-11-13T14:41:18.786Z"
+   "atualizadoEm": "2026-12-18T00:45:10.067Z"
   },
   "3217320": {
    "descricao": "",

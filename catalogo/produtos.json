@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-18T20:17:09.939Z",
+ "sincronizadoEm": "2026-12-19T00:59:56.444Z",
  "categorias": [
   {
    "id": 61053,
@@ -3343,7 +3343,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tuz1y255f0.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3427,7 +3427,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nncrtusipn.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4819,7 +4819,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e9lrajmmes.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -5743,7 +5743,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2udu75s22g.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6223,7 +6223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6dqxuadv5f.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7207,7 +7207,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cfp9xwmitz.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -11479,7 +11479,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3dyqss3xzy.jpg",
    "categoriaId": 60337,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15271,7 +15271,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i16subkzkd.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {

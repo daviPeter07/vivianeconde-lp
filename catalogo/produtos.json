@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-19T00:59:56.444Z",
+ "sincronizadoEm": "2026-12-19T19:29:16.139Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,78 @@
  ],
  "produtos": [
   {
+   "id": 3555795,
+   "nome": "Kit Candy Menina",
+   "sku": "172347",
+   "preco": 30,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0wj5a7g2mj.jpg",
+   "categoriaId": 60061,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 1507772,
+   "nome": "Color Trend Brilho Glow para Lábios Glow de Baunilha",
+   "sku": "152792",
+   "preco": 15,
+   "precoOriginal": 19.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6rnlwa0l3f.jpg",
+   "categoriaId": 60063,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3555188,
+   "nome": "Presente Cuidados",
+   "sku": "172342",
+   "preco": 50,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/27mewe4e9m.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 3555022,
+   "nome": "Mini Presente Biografia Feminino",
+   "sku": "172368",
+   "preco": 70,
+   "precoOriginal": 92.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1la3ydgi9f.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 3216611,
+   "nome": "Deo Colônia Masculino Humor na Medida 75ml",
+   "sku": null,
+   "preco": 120,
+   "precoOriginal": 164.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9ssbxtd4x6.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3538089,
+   "nome": "Sérum Lifting Imediato Neo Dermo Multi-Effect Collection 20Ml",
+   "sku": "52167",
+   "preco": 99.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t2qoombxss.jpg",
+   "categoriaId": 60066,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
    "id": 3547408,
    "nome": "Presilha de Cabelo Cereja",
    "sku": "261667",
@@ -211,7 +283,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/duxmf4dt5l.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -223,7 +295,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dqwxhg5296.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -463,19 +535,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/inde51w81d.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3538089,
-   "nome": "Sérum Lifting Imediato Neo Dermo Multi-Effect Collection 20Ml",
-   "sku": "52167",
-   "preco": 99.99,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t2qoombxss.jpg",
-   "categoriaId": 60064,
-   "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1051,7 +1111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l0kl4ugcjk.jpg",
    "categoriaId": 60053,
    "marcaId": 8719,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -1351,7 +1411,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5xhhayyap7.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2395,7 +2455,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/390es6lilp.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3847,7 +3907,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lyj6aapfio.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -3871,7 +3931,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gc43sttici.jpg",
    "categoriaId": 60066,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4231,7 +4291,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yml8gcxq1v.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4435,7 +4495,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w0937ywlto.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -4735,7 +4795,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mxs6amxa3v.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -4747,7 +4807,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4yuljb4w6i.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4771,7 +4831,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9mwsxqmimq.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -5219,18 +5279,6 @@
    "kit": false
   },
   {
-   "id": 3216611,
-   "nome": "Deo Colônia Masculino Humor na Medida 75ml",
-   "sku": null,
-   "preco": 164.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9ssbxtd4x6.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 2,
-   "kit": false
-  },
-  {
    "id": 3216379,
    "nome": "Desodorante Corporal Natura Homem Essence - 100 ml",
    "sku": "103954",
@@ -5335,7 +5383,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6gjc73onkn.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -5683,7 +5731,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2sfndzau3i.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6115,7 +6163,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c1fm2tmlmb.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6127,7 +6175,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l4znua6iiq.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6367,7 +6415,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r1dcnp9f04.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6907,7 +6955,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tojt020ayg.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7568,18 +7616,6 @@
    "categoriaId": 60055,
    "marcaId": 2,
    "estoque": 0,
-   "kit": true
-  },
-  {
-   "id": 3013240,
-   "nome": "Combo Petit Libellule E Bolsa Holográfica",
-   "sku": "172358",
-   "preco": 85,
-   "precoOriginal": 107.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0kz7jlmqty.jpg",
-   "categoriaId": 60055,
-   "marcaId": 2,
-   "estoque": 1,
    "kit": true
   },
   {
@@ -9415,7 +9451,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uu03d4yvor.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9427,7 +9463,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/anv76fkvh1.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9571,7 +9607,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3txazkllgn.jpg",
    "categoriaId": 60066,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10183,7 +10219,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egdx0obrha.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 7,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -11491,7 +11527,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4drm5q25uf.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -12355,7 +12391,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vh6nuz4cuj.jpg",
    "categoriaId": 60308,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13039,7 +13075,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/734lp2dewb.jpg",
    "categoriaId": 60054,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13387,7 +13423,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1ve97v061d.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -13423,7 +13459,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yagpv8uwpu.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14119,7 +14155,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gceejq6df4.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -14911,7 +14947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5fmvkv9tsn.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -14935,7 +14971,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f4n4whffl3.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14959,7 +14995,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rem2yorqu7.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15475,7 +15511,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/n1nldyomnf.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15499,7 +15535,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8sk8c6y4w7.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -17023,7 +17059,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/csq7h38g0r.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18283,7 +18319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ya3ftdqlss.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18499,7 +18535,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j6cv3y6zga.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18511,7 +18547,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t0ezu9efvw.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18751,7 +18787,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5q8l3ylq2i.jpg",
    "categoriaId": 60055,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21787,7 +21823,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v5hk8e7h7i.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21907,7 +21943,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k2ran9qbk7.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21919,7 +21955,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zygusepp0s.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -26911,7 +26947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jrvd8qcyxz.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -28003,7 +28039,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fevuu1j10h.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -28077,18 +28113,6 @@
    "marcaId": 7,
    "estoque": 0,
    "kit": false
-  },
-  {
-   "id": 1507772,
-   "nome": "Color Trend Brilho Glow para Lábios Glow de Baunilha",
-   "sku": "152792",
-   "preco": 15,
-   "precoOriginal": 19.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6rnlwa0l3f.jpg",
-   "categoriaId": 60063,
-   "marcaId": 2,
-   "estoque": 1,
-   "kit": true
   },
   {
    "id": 1507828,
@@ -30403,7 +30427,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oblmfpf5xq.jpg",
    "categoriaId": 60308,
    "marcaId": 2,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -30415,7 +30439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8j5bvq5vx8.jpg",
    "categoriaId": 60308,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31027,7 +31051,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ktvg4oai0z.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31087,7 +31111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t2e2wr88ri.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31099,7 +31123,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/huc6sqmg4y.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 8,
+   "estoque": 7,
    "kit": false
   },
   {
@@ -31231,7 +31255,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cp4rlhwa5g.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31699,7 +31723,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oqlfmglrol.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31879,7 +31903,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/csjgj5pooj.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -38372,7 +38396,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/6rnlwa0l3f.jpg"
    ],
-   "atualizadoEm": "2026-04-16T04:04:51.712Z"
+   "atualizadoEm": "2026-12-19T19:08:31.353Z"
   },
   "1507793": {
    "descricao": "Diversão extra: Fazer você brilhar como um diamante!\nTransparente, mas longe de ser invisível, com suas partículas de glitter, o esmalte Top Glow funciona perfeitamente sozinho ou sobre outra cor. Uma camada de Color Trend Top Glow muda sua aparência de unha instantaneamente.\n\n•Acabamento: Uma camada transparente com brilhos e pérolas.\n•Eles brilham sozinho: Tente usá-los sozinhos, com sem cor por baixo e tem um resultado suave e ainda assim brilhante.\n•Eles brilham junto: Uma camada de Color Trend Top Glow muda sua aparência de unha instantaneamente.\n•Livre de crueldade;",
@@ -50739,13 +50763,6 @@
    ],
    "atualizadoEm": "2026-10-21T01:03:25.927Z"
   },
-  "3013240": {
-   "descricao": "",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/0kz7jlmqty.jpg"
-   ],
-   "atualizadoEm": "2026-10-21T01:08:19.424Z"
-  },
   "3013263": {
    "descricao": "",
    "fotos": [
@@ -51898,7 +51915,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/9ssbxtd4x6.jpg"
    ],
-   "atualizadoEm": "2026-11-13T14:35:52.897Z"
+   "atualizadoEm": "2026-12-19T17:34:55.356Z"
   },
   "3216653": {
    "descricao": "• com ação desodorante que protege contra os odores da transpiração\n• proporciona sensação de frescor e bem-estar para o corpo todo\n• mantém a hidratação natural da pele\n• fórmula não contém sal de alumínio\n• potencializa a perfumação do deo colônia\n• fragrância inspirada em um dos maiores sucessos da Perfumaria Natura\n• com válvula spray e trava de segurança na tampa, prático para levar na bolsa ou mochila",
@@ -53532,7 +53549,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/t2qoombxss.jpg"
    ],
-   "atualizadoEm": "2026-12-17T18:42:13.761Z"
+   "atualizadoEm": "2026-12-19T00:58:41.346Z"
   },
   "3538173": {
    "descricao": "Zaad Venture Eau De Parfum é uma fragrância amadeirada fresca criada para despertar o seu espírito explorador em busca de novas descobertas na imensidão do mundo.  A nova inspiração de aventura e experiência na natureza para Zaad O Boticário é a sua primeira aventura na América do Sul: a imensidão intocada da Patagônia, região fria de vegetação abundante, onde o vento incessante não encontra barreiras e carrega consigo as nuances intensas da natureza que permeiam o ar. Zaad Venture é uma fragrância fresca e elegante inspirada pela região patagônica, com a nuance aromática capturada da Bétula Prata, árvore que resiste ao frio intenso e decora as fascinantes cordilheiras. É dela que captamos o lado aromático inusitado, que contrasta a saída fresca aromática gelada e brilho especiado, destaque da fragrância, com a força amadeirada e elegante das notas de Musgo e Vetiver.O verde escolhido é inspirado pela cor da vegetação da região.Zaad Venture. Explore a imensidão da PatagôniaFamília Olfativa: Amadeirado Aromático.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
@@ -53617,6 +53634,27 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/t551rxtqo5.jpg"
    ],
    "atualizadoEm": "2026-12-18T19:11:45.079Z"
+  },
+  "3555022": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/1la3ydgi9f.jpg"
+   ],
+   "atualizadoEm": "2026-12-19T18:01:53.549Z"
+  },
+  "3555188": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/27mewe4e9m.jpg"
+   ],
+   "atualizadoEm": "2026-12-19T18:17:25.221Z"
+  },
+  "3555795": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/0wj5a7g2mj.jpg"
+   ],
+   "atualizadoEm": "2026-12-19T19:09:44.812Z"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-20T00:21:19.243Z",
+ "sincronizadoEm": "2026-12-20T19:45:24.076Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,126 @@
  ],
  "produtos": [
   {
+   "id": 3187809,
+   "nome": "Deo parfum essencial sentir intenso masculino - 100 ml",
+   "sku": "259411",
+   "preco": 220,
+   "precoOriginal": 289.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/41svbfttuj.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2686637,
+   "nome": "Kit Ilía Secreto De Natura",
+   "sku": "101110",
+   "preco": 90,
+   "precoOriginal": 117.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/sw0fcpgu7m.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 2,
+   "kit": true
+  },
+  {
+   "id": 2508651,
+   "nome": "ESSENCIAL DES COL MONTADO FEM 3X25ML - 3 un de 25 ml",
+   "sku": "197770",
+   "preco": 249.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x0sb8amix9.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 3188187,
+   "nome": "DEO PARFUM POWER STAY",
+   "sku": "266440",
+   "preco": 199.9,
+   "precoOriginal": 236.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qfacbca78f.jpg",
+   "categoriaId": 60061,
+   "marcaId": 2,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3251364,
+   "nome": "Conjunto Women'Secret Bruma Corporal Gold Seduction 85ml + Loção Corporal 90ml",
+   "sku": "2130697",
+   "preco": 120,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/65kzned413.jpg",
+   "categoriaId": 60061,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3506895,
+   "nome": "Combo La Victorie Intense Nat/26",
+   "sku": "97365",
+   "preco": 350,
+   "precoOriginal": 389.89,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ti6d82x6f.jpg",
+   "categoriaId": 60061,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2825724,
+   "nome": "Combo L'amour-Esse com 30ml",
+   "sku": "101823",
+   "preco": 320,
+   "precoOriginal": 348,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nfgb54zi7t.jpg",
+   "categoriaId": 60061,
+   "marcaId": 222,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 2244954,
+   "nome": "Combo Deleite",
+   "sku": "101033",
+   "preco": 75,
+   "precoOriginal": 81.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/grnnbznkxx.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 2721200,
+   "nome": "Combo Chocolatudo: Hidratante 400ml E Body Splash 200ml",
+   "sku": "101502",
+   "preco": 170,
+   "precoOriginal": 173.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bd44pvq2qk.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": true
+  },
+  {
+   "id": 3312955,
+   "nome": "Combo Cereja De Fases",
+   "sku": "346783",
+   "preco": 130,
+   "precoOriginal": 174.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ts6wwpri5y.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 5,
+   "kit": true
+  },
+  {
    "id": 3094313,
    "nome": "Una pó solto facial matte - 8 g",
    "sku": "165384",
@@ -191,18 +311,6 @@
    "kit": true
   },
   {
-   "id": 3506895,
-   "nome": "Combo La Victorie Intense Nat/26",
-   "sku": "97365",
-   "preco": 350,
-   "precoOriginal": 389.89,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/38hsz7d30e.jpg",
-   "categoriaId": 60061,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3555795,
    "nome": "Kit Candy Menina",
    "sku": "172347",
@@ -211,7 +319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0wj5a7g2mj.jpg",
    "categoriaId": 60061,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -223,7 +331,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6rnlwa0l3f.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -559,18 +667,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nlw7udk0pp.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3188187,
-   "nome": "DEO PARFUM POWER STAY",
-   "sku": "266440",
-   "preco": 199.9,
-   "precoOriginal": 236.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d50u12bimo.jpg",
-   "categoriaId": 60061,
-   "marcaId": 2,
    "estoque": 1,
    "kit": false
   },
@@ -1387,7 +1483,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/exgoll5kmv.jpg",
    "categoriaId": 61659,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1507,7 +1603,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9a2m2scsx6.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2239,7 +2335,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kcj2yoj7br.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -2275,7 +2371,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eci2j13anp.jpg",
    "categoriaId": 60308,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4511,18 +4607,6 @@
    "kit": true
   },
   {
-   "id": 3312955,
-   "nome": "Combo Cereja De Fases",
-   "sku": "346783",
-   "preco": 120,
-   "precoOriginal": 174.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ts6wwpri5y.jpg",
-   "categoriaId": 60061,
-   "marcaId": 7,
-   "estoque": 5,
-   "kit": true
-  },
-  {
    "id": 3312936,
    "nome": "Combo Acerola E Vai. Hidratante E Splash",
    "sku": "457834",
@@ -5060,18 +5144,6 @@
    "categoriaId": 60061,
    "marcaId": 8719,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3251364,
-   "nome": "Conjunto Women'Secret Bruma Corporal Gold Seduction 85ml + Loção Corporal 90ml",
-   "sku": "2130697",
-   "preco": 120,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3r9q071fvm.jpg",
-   "categoriaId": 60061,
-   "marcaId": 8719,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -5705,18 +5777,6 @@
    "preco": 82.9,
    "precoOriginal": 122.9,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/n371bwhn26.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3187809,
-   "nome": "Deo parfum essencial sentir intenso masculino - 100 ml",
-   "sku": "259411",
-   "preco": 194.9,
-   "precoOriginal": 289.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/41svbfttuj.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
    "estoque": 1,
@@ -9875,18 +9935,6 @@
    "kit": true
   },
   {
-   "id": 2825724,
-   "nome": "Combo L'amour-Esse com 30ml",
-   "sku": "101823",
-   "preco": 320,
-   "precoOriginal": 348,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/39kknodkso.jpg",
-   "categoriaId": 60061,
-   "marcaId": 222,
-   "estoque": 1,
-   "kit": true
-  },
-  {
    "id": 2825720,
    "nome": "Combo L'AMOur-Esse Com Loção",
    "sku": "101922",
@@ -10615,7 +10663,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ycdu6abux8.jpg",
    "categoriaId": 60060,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10879,7 +10927,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tm3h8b9xtu.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -11108,18 +11156,6 @@
    "categoriaId": 60061,
    "marcaId": 7,
    "estoque": 0,
-   "kit": true
-  },
-  {
-   "id": 2721200,
-   "nome": "Combo Chocolatudo: Hidratante 400ml E Body Splash 200ml",
-   "sku": "101502",
-   "preco": 170,
-   "precoOriginal": 173.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ygc1aa2vn0.jpg",
-   "categoriaId": 60061,
-   "marcaId": 7,
-   "estoque": 2,
    "kit": true
   },
   {
@@ -11972,18 +12008,6 @@
    "categoriaId": 60055,
    "marcaId": 292,
    "estoque": 1,
-   "kit": true
-  },
-  {
-   "id": 2686637,
-   "nome": "Kit Ilía Secreto De Natura",
-   "sku": "101110",
-   "preco": 90,
-   "precoOriginal": 117.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6ytvhzwfey.jpg",
-   "categoriaId": 60061,
-   "marcaId": 1,
-   "estoque": 2,
    "kit": true
   },
   {
@@ -14276,18 +14300,6 @@
    "categoriaId": 60058,
    "marcaId": 1,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2508651,
-   "nome": "ESSENCIAL DES COL MONTADO FEM 3X25ML - 3 un de 25 ml",
-   "sku": "197770",
-   "preco": 249.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jqehx6moat.jpg",
-   "categoriaId": 60061,
-   "marcaId": 1,
-   "estoque": 3,
    "kit": false
   },
   {
@@ -17791,7 +17803,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yzeatpc44z.jpg",
    "categoriaId": 60058,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -18213,18 +18225,6 @@
    "marcaId": 1,
    "estoque": 0,
    "kit": false
-  },
-  {
-   "id": 2244954,
-   "nome": "Combo Deleite",
-   "sku": "101033",
-   "preco": 75,
-   "precoOriginal": 81.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4erabv9ppt.jpg",
-   "categoriaId": 60061,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": true
   },
   {
    "id": 2174700,
@@ -22147,7 +22147,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/afo3vum5ez.jpg",
    "categoriaId": 60337,
    "marcaId": 222,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24367,7 +24367,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8m1xlpfz5r.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -28171,7 +28171,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xrw7irn7l6.jpg",
    "categoriaId": 61053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -29299,7 +29299,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lqeg6ftkwx.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -30499,7 +30499,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9e30v55z1p.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -45904,9 +45904,9 @@
   "2244954": {
    "descricao": "Hidratante 200ml e caixa com 2 sabonetes de 80g cada. todos na fragrância deleite de O Boticário.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/4erabv9ppt.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/grnnbznkxx.jpg"
    ],
-   "atualizadoEm": "2026-07-24T04:01:53.416Z"
+   "atualizadoEm": "2026-12-20T03:36:56.303Z"
   },
   "2245059": {
    "descricao": "Hidratante 400ml, esfoliante 150ml e Body Splash 200ml.",
@@ -47458,9 +47458,9 @@
   "2508651": {
    "descricao": "• miniaturas em tamanho que cabem na bolsa, nécessaire ou mochila\n• Essencial: é um poderoso buquê floral de jasmin e violeta com notas de madeiras preciosas. o toque final é da pitanga, ingrediente natural da biodiversidade brasileira\n• Essencial Exclusivo: é uma fragrância que exalta personalidade e elegância. traz um envolvente buquê floral de rosa, frésia e magnólia, realçado pelas notas de cassis e mandarina\n• Essencial Oud é o poder de um amadeirado para a mulher. a imponência do oud combinada com a sensualidade da copaíba. essa união ganha mais força pela feminilidade de intensas facetas florais.\n\ncontém\n1 deo parfum essencial feminino 25 ml\n1 deo parfum essencial exclusivo feminino 25 ml\n1 deo parfum essencial oud feminino 25 ml\ne 1 caixa personalizada exclusiva.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/jqehx6moat.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/x0sb8amix9.jpg"
    ],
-   "atualizadoEm": "2026-08-25T19:01:16.191Z"
+   "atualizadoEm": "2026-12-20T04:15:18.140Z"
   },
   "2508688": {
    "descricao": "• sabonete que limpa sem ressecar\n• perfuma o corpo com a fragrância envolvente de Ekos Tukumã\n• sabonete vegano que mantém a hidratação natural da pele\n• feito com óleo 100% vegetal extraído de forma sustentável\n• fórmula biodegradável exclusiva\n• a linha Ekos Tukumã contribui para regeneração da Amazônia e fortalece a renda de 702 famílias guardiãs da floresta ligadas à colheita sustentável.",
@@ -48634,9 +48634,9 @@
   "2686637": {
    "descricao": "óleo corporal, Sabonete e presilha de cabelo de 8cm.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/6ytvhzwfey.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/sw0fcpgu7m.jpg"
    ],
-   "atualizadoEm": "2026-09-14T14:19:56.730Z"
+   "atualizadoEm": "2026-12-20T13:03:51.145Z"
   },
   "2687894": {
    "descricao": "Escova de dentes com estojo, escova oval para cabelo, colônia 70ml e 1 sabonete avon 80g.",
@@ -49103,9 +49103,9 @@
   "2721200": {
    "descricao": "",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/ygc1aa2vn0.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/bd44pvq2qk.jpg"
    ],
-   "atualizadoEm": "2026-09-17T20:38:13.786Z"
+   "atualizadoEm": "2026-12-20T03:34:47.033Z"
   },
   "2721322": {
    "descricao": "",
@@ -49866,9 +49866,9 @@
   "2825724": {
    "descricao": "Eau de Parfum 30ml e Loção Hidratante 400ml",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/39kknodkso.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/nfgb54zi7t.jpg"
    ],
-   "atualizadoEm": "2026-09-29T04:17:50.437Z"
+   "atualizadoEm": "2026-12-20T03:45:48.175Z"
   },
   "2825725": {
    "descricao": "Eau de Parfum 30ml e sabonete 90g",
@@ -51729,7 +51729,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/41svbfttuj.jpg"
    ],
-   "atualizadoEm": "2026-11-10T15:03:02.454Z"
+   "atualizadoEm": "2026-12-20T16:27:29.501Z"
   },
   "3187826": {
    "descricao": "• versão mini para você levar aonde for.\n\n​\n• promove uma perfumação sofisticada e sensual.\n\n​\n• combina a potência do sândalo com o toque especiado do piper.\n\n​\n• dura até 10 horas na pele.\n\n​\n• feito com ingredientes nobres da perfumaria.\n\n​\n• a força das madeiras nobres ganha uma potência magnética com o calor do âmbar.\n\n​\n• o toque de cumaru envolve a pele e inspira os abraços demorados.\n​",
@@ -51790,9 +51790,9 @@
   "3188187": {
    "descricao": "Neste Natal, demonstre todo o seu afeto com um presente poderoso que acompanha o ritmo do dia a dia.\nEste kit traz a sofisticação do Deo Parfum Power Stay, o primeiro perfume nacional com performance comprovada de 22 horas de fixação graças à tecnologia exclusiva Scent Lock, combinada com as notas marcantes de Íris Vermelha e Praliné.\nPara completar o visual, o Batom Líquido Power Stay garante 16 horas de cor intensa sem desbotar.\nAcompanhado por uma sacola de presente especial.",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/d50u12bimo.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/qfacbca78f.jpg"
    ],
-   "atualizadoEm": "2026-12-17T20:19:12.258Z"
+   "atualizadoEm": "2026-12-20T04:07:49.246Z"
   },
   "3188195": {
    "descricao": "Retribuir o carinho de quem traz leveza para a sua vida é o melhor jeito de celebrar o Natal.\nO presente Pur Blanca Original celebra a simplicidade dos momentos felizes através de um buquê clássico de frésia branca, peônia e sândalo.\nO kit traz a icônica colônia e uma loção corporal de textura leve e rápida absorção, proporcionando um toque suave, desodorização e frescor constante para renovar as energias.\nAcompanhado por uma sacola de presente especial.",
@@ -52103,9 +52103,9 @@
   "3251364": {
    "descricao": "",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/3r9q071fvm.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/65kzned413.jpg"
    ],
-   "atualizadoEm": "2026-11-17T14:31:13.940Z"
+   "atualizadoEm": "2026-12-20T03:56:58.565Z"
   },
   "3251502": {
    "descricao": "INTIMATE DELIGHT, um poderoso símbolo de feminilidade, um reflexo de paixão e otimismo.\nFramboesa suculenta com um toque de pimenta rosa envolve as notas doces e sedutoras de flor de laranjeira e peônia. A moderna fava tonka e a sensual baunilha encerram a composição com uma adição vibrante e ousada. Uma fragrância para desfrutar de sua sensualidade e beleza únicas!\n\nPirâmide Olfativa:\nNotas de Topo: Morango, Framboesa, Pimenta Rosa\nNotas de coração: Peônia, Flor de Laranjeira, Jasmim do Egito\nNotas de fundo: Âmbar, Fava Tonka, Amêndoa, Baunilha.\n\nModo de Usar\nBorrife a 20cm da pele nas áreas quentes do corpo, como pescoço e pulsos e faça brumas sobre a cabeça.",
@@ -52413,7 +52413,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ts6wwpri5y.jpg"
    ],
-   "atualizadoEm": "2026-11-23T20:08:15.726Z"
+   "atualizadoEm": "2026-12-20T03:32:17.079Z"
   },
   "3313003": {
    "descricao": "",
@@ -53466,9 +53466,9 @@
   "3506895": {
    "descricao": "",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/38hsz7d30e.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/ti6d82x6f.jpg"
    ],
-   "atualizadoEm": "2026-12-19T20:34:36.390Z"
+   "atualizadoEm": "2026-12-20T03:49:49.759Z"
   },
   "3507037": {
    "descricao": "",

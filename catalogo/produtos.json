@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-19T19:29:16.139Z",
+ "sincronizadoEm": "2026-12-20T00:21:19.243Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,66 @@
   }
  ],
  "produtos": [
+  {
+   "id": 3094313,
+   "nome": "Una pó solto facial matte - 8 g",
+   "sku": "165384",
+   "preco": 119.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h0x52457py.jpg",
+   "categoriaId": 60063,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3557983,
+   "nome": "Lápis kajal para olhos preto 1,14 g - 1,14 g",
+   "sku": "70720",
+   "preco": 69.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yzoh00qh4i.jpg",
+   "categoriaId": 60063,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1931281,
+   "nome": "Natura una nude deo parfum feminino - 75 ml",
+   "sku": "205933",
+   "preco": 280,
+   "precoOriginal": 329.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ihokkse6e7.jpg",
+   "categoriaId": 60054,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3557442,
+   "nome": "Kit Barba COR.AGIO",
+   "sku": "182367",
+   "preco": 90,
+   "precoOriginal": 133.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/79oih3psxl.jpg",
+   "categoriaId": 60060,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 3506895,
+   "nome": "Combo La Victorie Intense Nat/26",
+   "sku": "97365",
+   "preco": 350,
+   "precoOriginal": 389.89,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/38hsz7d30e.jpg",
+   "categoriaId": 60061,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 3555795,
    "nome": "Kit Candy Menina",
@@ -547,7 +607,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/umxcx204a6.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -631,7 +691,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jvul4c1see.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -909,18 +969,6 @@
    "marcaId": 5,
    "estoque": 1,
    "kit": true
-  },
-  {
-   "id": 3506895,
-   "nome": "Combo La Victorie Intense Nat/26",
-   "sku": "97365",
-   "preco": 279.9,
-   "precoOriginal": 389.89,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/38hsz7d30e.jpg",
-   "categoriaId": 60061,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
   },
   {
    "id": 3506846,
@@ -3211,7 +3259,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/acoum2lcmk.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -3883,7 +3931,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eusk6reae8.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4471,7 +4519,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ts6wwpri5y.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": true
   },
   {
@@ -5755,7 +5803,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/am8m9yrirb.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": true
   },
   {
@@ -6713,18 +6761,6 @@
    "preco": 89.9,
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rn2atwwsal.jpg",
-   "categoriaId": 60063,
-   "marcaId": 1,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3094313,
-   "nome": "Una pó solto facial matte - 8 g",
-   "sku": "165384",
-   "preco": 99.9,
-   "precoOriginal": 119.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h0x52457py.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
    "estoque": 0,
@@ -9667,7 +9703,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r8qvemu5bq.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9823,7 +9859,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rpf33k804p.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -9859,7 +9895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t3wdow4ib9.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -9895,7 +9931,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a0kib84cpo.jpg",
    "categoriaId": 60054,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10219,7 +10255,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egdx0obrha.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -10243,7 +10279,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zjk27nrx0b.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -23243,18 +23279,6 @@
    "kit": false
   },
   {
-   "id": 1931281,
-   "nome": "Natura una nude deo parfum feminino - 75 ml",
-   "sku": "205933",
-   "preco": 259.9,
-   "precoOriginal": 329.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ihokkse6e7.jpg",
-   "categoriaId": 60054,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1931261,
    "nome": "Batom CC hidratante FPS 25 nude 2C - 3,8 g",
    "sku": "205340",
@@ -30511,7 +30535,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4shvl6s408.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -32587,7 +32611,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vusqnt5v8v.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 6,
+   "estoque": 5,
    "kit": false
   },
   {
@@ -43411,7 +43435,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ihokkse6e7.jpg"
    ],
-   "atualizadoEm": "2026-06-17T16:37:57.596Z"
+   "atualizadoEm": "2026-12-19T23:00:21.202Z"
   },
   "1931712": {
    "descricao": "GARRAFA COM TAMPA 3D 320ml PLÁSTICO MICKEY",
@@ -51238,7 +51262,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/h0x52457py.jpg"
    ],
-   "atualizadoEm": "2026-10-30T17:16:28.911Z"
+   "atualizadoEm": "2026-12-19T23:30:14.196Z"
   },
   "3094323": {
    "descricao": "Promove desfoque imediato de imperfeições com\nefeito matte. Sua fórmula aveludada forma um filme\nsobre a pele, uniformizando a textura e prolongando\na duração da maquiagem. O resultado é uma pele\nsequinha com acabamento soft matte.",
@@ -53444,7 +53468,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/38hsz7d30e.jpg"
    ],
-   "atualizadoEm": "2026-12-14T18:27:14.611Z"
+   "atualizadoEm": "2026-12-19T20:34:36.390Z"
   },
   "3507037": {
    "descricao": "",
@@ -53655,6 +53679,20 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/0wj5a7g2mj.jpg"
    ],
    "atualizadoEm": "2026-12-19T19:09:44.812Z"
+  },
+  "3557442": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/79oih3psxl.jpg"
+   ],
+   "atualizadoEm": "2026-12-19T22:15:43.395Z"
+  },
+  "3557983": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/yzoh00qh4i.jpg"
+   ],
+   "atualizadoEm": "2026-12-19T23:28:24.992Z"
   }
  }
 }

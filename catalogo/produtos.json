@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-20T19:45:24.076Z",
+ "sincronizadoEm": "2026-12-21T22:50:07.782Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,42 @@
  ],
  "produtos": [
   {
+   "id": 3569157,
+   "nome": "Combo Diamond De Eudora - 5 Itens",
+   "sku": "194362",
+   "preco": 290,
+   "precoOriginal": 330.95,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1a9gfysnl8.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 2,
+   "kit": true
+  },
+  {
+   "id": 3333355,
+   "nome": "BRINCO SOLITARIO COMPOSTO POR 2 CRISTAIS",
+   "sku": "524472",
+   "preco": 205,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gn3pko17s5.jpg",
+   "categoriaId": 81862,
+   "marcaId": 8959,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3566208,
+   "nome": "Lápis kajal para olhos marrom 1,14 g",
+   "sku": "70721",
+   "preco": 69.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8clhhxxr93.jpg",
+   "categoriaId": 60063,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
+  {
    "id": 3187809,
    "nome": "Deo parfum essencial sentir intenso masculino - 100 ml",
    "sku": "259411",
@@ -163,7 +199,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/sw0fcpgu7m.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -1291,7 +1327,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u5vt9tcik6.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -1315,7 +1351,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t73moqi8sa.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -1327,7 +1363,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o6hhm4syad.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -1399,7 +1435,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/elooyjgkbs.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1411,7 +1447,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -1567,7 +1603,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/csyoiu3elv.jpg",
    "categoriaId": 61053,
    "marcaId": 8719,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2083,7 +2119,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/5/89081.jpg?v=f8374bbb489d",
    "categoriaId": null,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2239,7 +2275,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w5kfivhk1k.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3983,18 +4019,6 @@
    "kit": false
   },
   {
-   "id": 3333355,
-   "nome": "BRINCO SOLITARIO COMPOSTO POR 2 CRISTAIS",
-   "sku": "524472",
-   "preco": 205,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/si0is5w7xg.jpg",
-   "categoriaId": 81862,
-   "marcaId": 8959,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3333309,
    "nome": "BRINCO FORMADO POR BOLA LISA. MED. 6MM D",
    "sku": "520350",
@@ -4279,7 +4303,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/swn7n22xc9.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -5239,7 +5263,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r0th8vhvr9.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5695,7 +5719,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y93rlm76st.jpg",
    "categoriaId": 60055,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7015,7 +7039,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wp25g2o04o.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7879,7 +7903,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/46srw6ad77.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -8347,7 +8371,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tkltgbqi7m.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -8395,7 +8419,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0fiijzbh8e.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9199,7 +9223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x8j3kd788.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10303,7 +10327,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egdx0obrha.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -10711,7 +10735,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/414vfvnrwb.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -11143,7 +11167,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/81hzhoimj6.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -12895,7 +12919,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ji6ry2hmuo.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -13459,7 +13483,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/felfq71q77.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13927,7 +13951,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oupei24czu.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -15415,7 +15439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iwkrxr3wtx.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15787,7 +15811,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a2bowdprob.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16111,7 +16135,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6fhs1wi0pd.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -16147,7 +16171,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y6hehla0a4.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -21439,7 +21463,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/it65amj6y.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21763,7 +21787,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4jincmeaz.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -22303,7 +22327,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ntcdk81c8.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -27487,7 +27511,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/864wdvhlsc.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -27787,7 +27811,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/44pgi9i5r2.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33859,7 +33883,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kva3z3ghjw.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -52544,9 +52568,9 @@
   "3333355": {
    "descricao": "Descrição\nElegante e moderno, este brinco solitário é composto por dois cristais deslumbrantes com detalhe liso ao centro. Seu design sofisticado destaca o brilho intenso, perfeito para dar um toque de glamour ao visual.\nEspecificações\nBrinco solitário com 2 cristai de 8 mm, (par) . Med 0,9 cm diâmetro",
    "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/si0is5w7xg.jpg"
+    "https://s3.us-east-1.amazonaws.com/revendi/products/gn3pko17s5.jpg"
    ],
-   "atualizadoEm": "2026-11-25T18:02:56.396Z"
+   "atualizadoEm": "2026-12-21T16:10:42.674Z"
   },
   "3333711": {
    "descricao": "Descrição\nClássico e sofisticado, este brinco de bola lisa de 8 mm é perfeito para um toque de elegância em qualquer ocasião. O banho em ouro 18k proporciona um brilho luxuoso e um acabamento impecável, tornando essa peça um essencial atemporal.\nEspecificações\nBrinco com duas esferas de 8 mm, (par). Med. 8 Mm diâmetro.",
@@ -53693,6 +53717,20 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/yzoh00qh4i.jpg"
    ],
    "atualizadoEm": "2026-12-19T23:28:24.992Z"
+  },
+  "3566208": {
+   "descricao": "• cor intensa por até 24 horas\n• pincel de esfumar integrado ao lápis\n• com tecnologia de partículas\n• combinação de pigmentos em alta concentração para um traço ultrapigmentado\n• textura ultracremosa que proporciona um traço preciso e sem falhas\n• dermatologicamente e oftalmologicamente testado.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/8clhhxxr93.jpg"
+   ],
+   "atualizadoEm": "2026-12-21T14:48:41.100Z"
+  },
+  "3569157": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/1a9gfysnl8.jpg"
+   ],
+   "atualizadoEm": "2026-12-21T20:15:26.845Z"
   }
  }
 }

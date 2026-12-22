@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-21T22:50:07.782Z",
+ "sincronizadoEm": "2026-12-22T21:14:01.617Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,126 @@
  ],
  "produtos": [
   {
+   "id": 3265643,
+   "nome": "Creme Hidratante Desodorante Corporal Eudora Noir 250G",
+   "sku": "88687",
+   "preco": 119.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9lfc8vq3wv.jpg",
+   "categoriaId": 60056,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2295822,
+   "nome": "Lapiseira Volumizadora Micro Injection Eudora Make Soft Rose 300mg",
+   "sku": "94212",
+   "preco": 35,
+   "precoOriginal": 50,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cvwff224cr.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3576740,
+   "nome": "Batom Hidratante Vermelho Arraso Eudora Make Kiss Me 3,7G",
+   "sku": "86534",
+   "preco": 39.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ofqcnqmkxd.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3576736,
+   "nome": "Batom Duo Vermelho Único Glam Micro Plump 1,8G",
+   "sku": "50481",
+   "preco": 33.9,
+   "precoOriginal": 67.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u6oat90p5e.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3576709,
+   "nome": "Gel Hidratante Facial This Really Does Put Me In A Better Mood Quem Disse Berenice? Friends 80G",
+   "sku": "90593",
+   "preco": 50.9,
+   "precoOriginal": 84.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eqx9omyz51.jpg",
+   "categoriaId": 60066,
+   "marcaId": 57,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3576690,
+   "nome": "Finalizador Capilar Siàge The Ultimates The Affinité 4D Elixir 90Ml",
+   "sku": "90186",
+   "preco": 84.9,
+   "precoOriginal": 94.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5bmqs5ifgy.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3576683,
+   "nome": "Pulse Power Desodorante Colônia 100Ml",
+   "sku": "58056",
+   "preco": 74.9,
+   "precoOriginal": 99.99,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1b0ka43mxv.jpg",
+   "categoriaId": 60053,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3576573,
+   "nome": "Toalha De Banho Com Capuz Boti Baby",
+   "sku": "73388",
+   "preco": 93.91,
+   "precoOriginal": 119.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9vmox79ksq.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3576556,
+   "nome": "Kit Boti Baby Casinha (3 Itens)",
+   "sku": "54886",
+   "preco": 133.9,
+   "precoOriginal": 167.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w6m7bpylir.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2463883,
+   "nome": "ERVA DOCE DES CREME 50G",
+   "sku": "199377",
+   "preco": 20,
+   "precoOriginal": 23.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kzdymtf7xx.jpg",
+   "categoriaId": 60308,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
    "id": 3569157,
    "nome": "Combo Diamond De Eudora - 5 Itens",
    "sku": "194362",
@@ -259,7 +379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nfgb54zi7t.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -1207,7 +1327,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fwq7jxqr7n.jpg",
    "categoriaId": 60056,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1219,7 +1339,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qq7bknkiba.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1231,7 +1351,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kyoi8olud5.jpg",
    "categoriaId": 60337,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1267,7 +1387,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e4st6tb9pt.jpg",
    "categoriaId": 60053,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1543,7 +1663,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4cquqe35sk.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -2119,7 +2239,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/5/89081.jpg?v=f8374bbb489d",
    "categoriaId": null,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2347,7 +2467,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e6pcbg5d1u.jpg",
    "categoriaId": 60061,
    "marcaId": 57,
-   "estoque": 3,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -2383,7 +2503,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -2579,18 +2699,6 @@
    "kit": false
   },
   {
-   "id": 3265643,
-   "nome": "Creme Hidratante Desodorante Corporal Eudora Noir 250G",
-   "sku": "88687",
-   "preco": 100,
-   "precoOriginal": 119.99,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9lfc8vq3wv.jpg",
-   "categoriaId": 60056,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3078366,
    "nome": "Kit Lily L'or",
    "sku": "274568",
@@ -2599,7 +2707,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ckbgepecqd.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -2947,7 +3055,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/7/94479.jpg?v=87dd93ce5ef6",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -3031,7 +3139,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qc7cw2e787.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -4219,7 +4327,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fandrfeto2.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4735,7 +4843,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1iojxuiute.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -5288,18 +5396,6 @@
    "categoriaId": 60061,
    "marcaId": 7,
    "estoque": 4,
-   "kit": false
-  },
-  {
-   "id": 2463883,
-   "nome": "ERVA DOCE DES CREME 50G",
-   "sku": "199377",
-   "preco": 19.12,
-   "precoOriginal": 23.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kzdymtf7xx.jpg",
-   "categoriaId": 60308,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -6403,7 +6499,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6dqxuadv5f.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6631,7 +6727,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/to90f0ke3b.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -6643,7 +6739,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oxpu2l5plb.jpg",
    "categoriaId": 60057,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6751,7 +6847,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/06hcwbb54n.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -7867,7 +7963,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w2535wf6z6.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -8755,7 +8851,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/shte3wierk.jpg",
    "categoriaId": 60060,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8851,7 +8947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l6gy5u6cbp.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9103,7 +9199,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/esw2pjwmy4.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9607,7 +9703,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/savprdnpty.jpg",
    "categoriaId": 60057,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9763,7 +9859,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ngbvh9d9ye.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10015,7 +10111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/z6fkedyi4s.jpg",
    "categoriaId": 60054,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10255,7 +10351,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dcm9gchrh8.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10327,7 +10423,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egdx0obrha.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -10423,7 +10519,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9obwyx12vp.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -10795,7 +10891,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6u2rn6nxpd.jpg",
    "categoriaId": 60063,
    "marcaId": 57,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -11563,7 +11659,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5jecw6jx9d.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -12091,7 +12187,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jid4y1ygpz.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15559,7 +15655,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0m02h92dmr.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16687,7 +16783,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5lhxngjcwm.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -16723,7 +16819,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dyibvxbx32.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -17831,18 +17927,6 @@
    "kit": false
   },
   {
-   "id": 2295822,
-   "nome": "Lapiseira Volumizadora Micro Injection Eudora Make Soft Rose 300mg",
-   "sku": "94212",
-   "preco": 39.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cvwff224cr.jpg",
-   "categoriaId": 60063,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 2295772,
    "nome": "Hidra Balm Rosa Niina Secrets 3,2g",
    "sku": "52584",
@@ -18919,7 +19003,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ubbaqipwrf.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -19327,7 +19411,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/blt53hekkn.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -21787,7 +21871,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4jincmeaz.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21859,7 +21943,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/sy4yu9v0ip.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -22375,7 +22459,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wt6tjqcyft.jpg",
    "categoriaId": 60055,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -23035,7 +23119,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/elso2jt5t2.jpg",
    "categoriaId": 60063,
    "marcaId": 57,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -24295,7 +24379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pvrq733hwa.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24535,7 +24619,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hlnm7xyew1.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -24883,7 +24967,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/db3zv1p91j.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -27811,7 +27895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/44pgi9i5r2.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -29083,7 +29167,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qbsct9r64r.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -30751,7 +30835,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eepw2rjnrx.jpg",
    "categoriaId": 60308,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32695,7 +32779,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6az7k2wdus.jpg",
    "categoriaId": 60056,
    "marcaId": 222,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33235,7 +33319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4znxlnoajp.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -46091,7 +46175,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/cvwff224cr.jpg"
    ],
-   "atualizadoEm": "2026-07-30T16:01:27.772Z"
+   "atualizadoEm": "2026-12-22T18:32:27.422Z"
   },
   "2295824": {
    "descricao": "O Hidra Balm Rosa Niina Secrets proporciona mais cuidados e coloração para os seus lábios no dia a dia. Compre já!",
@@ -47022,7 +47106,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/kzdymtf7xx.jpg"
    ],
-   "atualizadoEm": "2026-11-14T14:22:59.652Z"
+   "atualizadoEm": "2026-12-22T02:40:05.369Z"
   },
   "2463911": {
    "descricao": "agora com 72 horas de proteção contra o suor e mau odor. Com ativos de skincare: Ceramida, Vitamina 5 e Ômegas 3 e 6.\n• 3x mais proteção contra irritação após a depilação\n• 4x mais proteção contra o ressecamento\n• Acalma a pele\n• Tem secagem rápida.\n• Resultados visíveis e clinicamente comprovados\n• Com Tecnologia Prebiótica que controla as bactérias responsáveis pelo mau odor.\n•100% dos participantes da pesquisa apresentaram melhora na hidratação da pele.",
@@ -52171,7 +52255,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/9lfc8vq3wv.jpg"
    ],
-   "atualizadoEm": "2026-12-03T23:59:53.194Z"
+   "atualizadoEm": "2026-12-22T18:59:50.773Z"
   },
   "3265690": {
    "descricao": "O Batom Cremoso Eudora Metals traz uma combinação entre luxo e sofisticação para você brilhar! Inspirada na tendência do mix de metais ouro e prata, ela transforma sua maquiagem em uma verdadeira jóia.Pensada para realçar a beleza única dos seus lábios, a cor nude do Batom Cremoso Glam Metals une atemporalidade à sofisticação do ouro 24K, proporcionando um acabamento elegante e hidratante para você brilhar em qualquer ocasião.Sua fórmula exclusiva, enriquecida com ouro 24K, desliza suavemente nos lábios, proporcionando hidratação que dura por até 5 horas e um acabamento natural hidratante que realça a beleza natural dos seus lábios. Mais que um batom, Vermelho Precioso Glam Metals é um tratamento sofisticado para seus lábios:Possui fórmula infundida com ouro 24kPromove lábios hidratados e confortáveis Vem em embalagem com duplo acabamento dourado e prataÉ Vegano e Cruelty Free, porque beleza e consciência andam juntasSua embalagem poderosa, de duplo acabamento dourado e prateado, reflete a beleza única do brilho dos metais que você encontra dentro dela. Experimente a sensação única de vestir seus lábios com uma jóia da maquiagem Eudora Glam.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
@@ -53731,6 +53815,55 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/1a9gfysnl8.jpg"
    ],
    "atualizadoEm": "2026-12-21T20:15:26.845Z"
+  },
+  "3576556": {
+   "descricao": "Um presente inesquecível para quem quer surpreender e deixar os papais e o bebê muito felizes.Esse é o Kit Boti Baby Casinha! Inspirado no Fido, o passarinho que é a cara (e o bico) da linha, conta com três produtos essenciais para uma rotina completa de cuidados com seu bebê: SABONETE LÍQUIDO INFANTIL:O Sabonete Líquido de Glicerina Boti Baby limpa com suavidade da cabeça aos pés, fortalece a barreira de proteção natural da pele e é sem lágrimas. Recomendado por pediatras e dermatologistas.LOÇÃO BANHO E PÓS-BANHO:A Loção Banho & Pós Banho Boti Baby deixa a pele macia, hidrata profundamente e forma uma camada que protege a pele do ressecamento. Recomendado por pediatras e dermatologistas.COLÔNIA INFANTILA Boti Baby Colônia do Sol traz uma sensação de conforto e deixa a pele perfumada ao longo do dia. Em uma leve fragrância Musk, foi desenvolvida especialmente para a pele delicada do bebê. Recomendado por pediatras e dermatologistas.Quando o assunto é cuidados para bebê, Boti Baby inovou: agora mais tecnológica e segura, sem abrir mão do quentinho no coração de sempre, a linha infantil traz uma misturinha deliciosa de infância, carinho e cuidado.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto Vegano.Este Kit contém:01 Sabonete Líquido de Glicerina Boti Baby 200ml01 Loção Hidratante Banho e Pós-Banho Boti Baby 200ml01 Boti Baby Colônia do Sol 100ml",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/w6m7bpylir.jpg"
+   ],
+   "atualizadoEm": "2026-12-22T17:14:43.663Z"
+  },
+  "3576573": {
+   "descricao": "Com textura fofinha e tecido macio ao toque, a Toalha de Banho Boti Baby absorve bem a água na hora de secar o bebê, desde o primeiro banho. Além disso, é cheia de detalhes pensados para encantar: a toalha para bebê tem um capuz com o bordado que é a carinha do Fido e as aplicações das asas e patinhas do nosso passarinho mais amado.  É a companhia ideal para deixar o bebê aconchegante após o banho e tornar esse momento ainda mais divertido. Além disso, a toalha vem em uma embalagem ziplock super presenteável!Dimensões: 79 x 81 cmMaterial de Composição: Pode ser lavado à máquina ou à mão. Secar à sombra.Modo de Limpeza: Poliéster e Nylon.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/9vmox79ksq.jpg"
+   ],
+   "atualizadoEm": "2026-12-22T17:16:37.383Z"
+  },
+  "3576683": {
+   "descricao": "Pensado para homens que acreditam em si, Eudora Pulse Power te convida a despertar a confiança necessária para superar seus medos e ir além, rumo ao sucesso. Confiança é sobre saber o seu valor e buscar se posicionar, por isso, Pulse Power é uma fragrância vibrante e sofisticada que te impulsiona a conquistar seus objetivos.A fragrância te envolve com o frescor com Grapefruit, Noz-Moscada picante e Pimenta Preta, que despertam os sentidos. O corpo traz Folhas de Violeta aromáticas, a elegância da Lavanda e a intensidade do Gerânio, num floral cheio de personalidade. Por fim, o fundo revela a força do Musgo, a sofisticação do Cashmeran, o calor do Âmbar e a robustez do Cedro envoltos pelo toque aveludado de Suede.Família Olfativa: Amadeirado Aromático  Pulse Power, desperte a confiança necessária para ir além.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/1b0ka43mxv.jpg"
+   ],
+   "atualizadoEm": "2026-12-22T17:28:28.382Z"
+  },
+  "3576690": {
+   "descricao": "O Siàge The Ultimates The Affinité 4D Elixir, de Eudora, é um finalizador de tratamento luxuoso formulado com a exclusiva Biotecnologia Affinité 4D concentrada, indicado para todos os tipos de cabelos e qualquer nível de dano que buscam transformação imediata sem pesar.Com a inédita textura milk (fluida, leitosa e ultraleve), sua fórmula inteligente identifica os pontos fracos da fibra capilar, penetra rapidamente e reconstrói profundamente onde o cabelo mais precisa no mesmo gesto de finalizar, desfazendo os nós em segundos e entregando fios alinhados, com redução de volume e toque aveludado.Para quem é indicado o Finalizador Capilar Eudora Siàge The Ultimates The Affinité 4D Elixir? É indicado para todos os tipos de cabelos e para qualquer nível de dano, atendendo desde fios sem vida, rígidos ou com múltiplos danos até quem busca praticidade no pós-treino ou um item híbrido de alta performance para combinar com qualquer linha de Eudora Siàge.Como usar o Finalizador na rotina de cuidados? Aplique uma pequena quantidade em todo o comprimento e pontas dos cabelos úmidos ou secos e finalize como preferir. No caso de aplicação nos cabelos úmidos após a lavagem, seque como de costume. Não enxágue.Quais são os benefícios?Biotecnologia Affinité 4D Concentrada: sistema inteligente detector de danos que atua com maior concentração de ativos para reconstruir profundamente as camadas do fio; Desmaio imediato e proteção 360°: promove 72h de controle do frizz, 2x mais brilho*, 3x mais maciez instantânea, proteção térmica de até 250°C e contra raios UVA e UVB desde o 1º uso;Criação Olfativa Floral Frutado: traz a sofisticada assinatura olfativa de Siàge Resgate Imediato, com notas de Frutas Vermelhas, Gardênia, Sândalo e Baunilha, que se liga à queratina para 6h de perfumação;Formulação responsável: fórmula vegana, cruelty free, desenvolvida com ingredientes de alta performance e fragrância obtida de fontes éticas. O que a linha Siàge The Ultimates faz? A linha Siàge The Ultimat",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/5bmqs5ifgy.jpg"
+   ],
+   "atualizadoEm": "2026-12-22T17:29:11.484Z"
+  },
+  "3576709": {
+   "descricao": "I’ll be there for your skin! 💖Inspirado na cena icônica da Monica, Rachel e Phoebe vestidas de noiva, o Gel Hidratante Facial This Really Does Put Me In a Better Mood* Quem Disse Berenice? Friends entrega a hidratação profunda para um momento de autocuidado e relaxamento, digno de um episódio especial.E o melhor: esse gel refrescante facial vem em uma latinha super presenteável ilustrada com o famoso apartamento da Monica! Queremossss!!Controla o brilho da pele ao longo do dia,Para todos os tipos de pele,Hidrata a pele por 48 horas,Efeito primer instantâneo,Prepara a pele para a maquiagem,Pele macia e revitalizada e com aparência saudável,Sensação de pele refrescante,Não obstrui os poros,Não deixa a pele oleosa ou pegajosa,Textura em gel com rápida absorção.QDB & FRIENDS: a sua nova temporada de beleza acaba de começar!© & ™ WBEI. (s26)Nenhum produto Quem Disse, Berenice? é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.*Isso realmente me deixa de bom humor.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/eqx9omyz51.jpg"
+   ],
+   "atualizadoEm": "2026-12-22T17:30:50.381Z"
+  },
+  "3576736": {
+   "descricao": "O Batom Vermelho Único Glam Micro Plump é um duo que garante lábios volumosos em 5 minutos, boca exuberante de imediato e bem tratada a longo prazo. Com duas possibilidades de texturas, batom stick semi-matte e gloss plump de cor única, permite alcançar três tipos de efeitos com seus diferentes modos de uso: efeito vinílico, semi-mate ou gloss plump, depende de como você quiser usar!Sua poderosa Tecnologia Micro Plump, enriquecida com Bio Hialurônico e Gergelim Oriental, possui maior permeação na pele e efeitos duradouros.Desenvolvido com biotecnologia, entrega contorno, definição, efeito pumpling com micropigmentação e firmeza para os seus lábios. Confira mais benefícios deste batom:- 24 horas de hidratação profunda; - Aumento do volume labial;- Lábios mais preenchidos.Um batom vermelho sofisticado e versátil que não pode faltar no seu nécessaire e no seu dia a dia, conferindo beleza e flexibilidade de produções.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/u6oat90p5e.jpg"
+   ],
+   "atualizadoEm": "2026-12-22T17:33:38.138Z"
+  },
+  "3576740": {
+   "descricao": "O Batom Hidratante Vermelho Arraso Kiss Me representa a evolução da maquiagem com tratamento, unindo o acabamento fosco mais desejado de Eudora a uma fórmula nutritiva. Ideal para quem busca alta pigmentação em um tom Vermelho, ele desliza suavemente sem craquelar, garantindo lábios impecáveis e saudáveis.Quais os benefícios do Batom Hidratante Kiss Me?Efeito cremoso;Textura ultra confortável na boca;Não deixa os lábios ressecarem;Alta cobertura na primeira passada.Além disso, o Batom Hidratante Eudora Make é enriquecido com Vitamina E, que nutre e hidrata os lábios durante o uso.Crie looks únicos e modernos com um batom vibrante com as cores que estão em alta!Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/ofqcnqmkxd.jpg"
+   ],
+   "atualizadoEm": "2026-12-22T17:34:12.258Z"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-22T21:14:01.617Z",
+ "sincronizadoEm": "2026-12-23T01:56:02.820Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,18 @@
  ],
  "produtos": [
   {
+   "id": 1465585,
+   "nome": "Deo parfum Essencial Oud feminino, 100ML",
+   "sku": "76425",
+   "preco": 250,
+   "precoOriginal": 279.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/z8jfufwshh.jpg",
+   "categoriaId": 60054,
+   "marcaId": 1,
+   "estoque": 0,
+   "kit": false
+  },
+  {
    "id": 3265643,
    "nome": "Creme Hidratante Desodorante Corporal Eudora Noir 250G",
    "sku": "88687",
@@ -151,7 +163,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9lfc8vq3wv.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -235,7 +247,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9vmox79ksq.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -511,7 +523,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1la3ydgi9f.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -607,7 +619,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/duxmf4dt5l.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -667,7 +679,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/5/96599.jpg?v=93589507c71b",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -847,7 +859,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/inde51w81d.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1447,7 +1459,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u5vt9tcik6.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -1843,7 +1855,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1rvdmbj0mg.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2623,7 +2635,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/van56wy39h.jpg",
    "categoriaId": 60068,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4183,7 +4195,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lyj6aapfio.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -4291,7 +4303,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ni3agdgate.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4411,7 +4423,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/swn7n22xc9.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4495,7 +4507,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zqgj5vh3zk.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4567,7 +4579,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yml8gcxq1v.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4759,7 +4771,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w0937ywlto.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": true
   },
   {
@@ -5059,7 +5071,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mxs6amxa3v.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -5071,7 +5083,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4yuljb4w6i.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5095,7 +5107,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9mwsxqmimq.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -5395,7 +5407,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qc2a7gkb9m.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -5623,7 +5635,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6gjc73onkn.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -5959,7 +5971,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2sfndzau3i.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6163,7 +6175,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l1bvuob5gl.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6475,7 +6487,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/620qcvzy2g.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -7139,18 +7151,6 @@
    "kit": false
   },
   {
-   "id": 1465585,
-   "nome": "Deo parfum Essencial Oud feminino, 100ML",
-   "sku": "76425",
-   "preco": 220,
-   "precoOriginal": 279.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/z8jfufwshh.jpg",
-   "categoriaId": 60054,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1479746,
    "nome": "Deo parfum essencial masculino 100ML",
    "sku": "76420",
@@ -7171,7 +7171,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tojt020ayg.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -7543,7 +7543,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uc70z1drd4.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8515,7 +8515,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0fiijzbh8e.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9367,7 +9367,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k6maq5bpuq.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9667,7 +9667,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uu03d4yvor.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10375,7 +10375,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hfmj56flq1.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10423,7 +10423,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egdx0obrha.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -11107,7 +11107,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bj97dxsxln.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -11719,7 +11719,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4drm5q25uf.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -11899,7 +11899,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/azi6h0fz39.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -12319,7 +12319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q6o83b3sz2.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -13255,7 +13255,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/734lp2dewb.jpg",
    "categoriaId": 60054,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13603,7 +13603,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1ve97v061d.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -13639,7 +13639,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yagpv8uwpu.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -14335,7 +14335,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gceejq6df4.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -15115,7 +15115,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5fmvkv9tsn.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15139,7 +15139,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f4n4whffl3.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15163,7 +15163,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rem2yorqu7.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15331,7 +15331,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ery75ivrcd.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -17983,7 +17983,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qfvh2445lz.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -18463,7 +18463,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ya3ftdqlss.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -18571,7 +18571,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b7fld5y5mf.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -18679,7 +18679,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j6cv3y6zga.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -22087,7 +22087,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k2ran9qbk7.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -22099,7 +22099,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zygusepp0s.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -28171,7 +28171,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fevuu1j10h.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -30571,7 +30571,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8j5bvq5vx8.jpg",
    "categoriaId": 60308,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -31183,7 +31183,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ktvg4oai0z.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -31255,7 +31255,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/huc6sqmg4y.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 7,
+   "estoque": 8,
    "kit": false
   },
   {
@@ -31387,7 +31387,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cp4rlhwa5g.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -31855,7 +31855,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oqlfmglrol.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32263,7 +32263,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/au1h6njb3d.jpg",
    "categoriaId": 60337,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32335,7 +32335,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ioe59p9apc.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 7,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -32419,7 +32419,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kbazsc67xv.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -32947,7 +32947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jpj2qbfv8f.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33175,7 +33175,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3srff8oakk.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33451,7 +33451,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h3ct3wmkch.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -35154,7 +35154,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/z8jfufwshh.jpg"
    ],
-   "atualizadoEm": "2026-10-26T19:33:40.156Z"
+   "atualizadoEm": "2026-12-22T21:31:42.372Z"
   },
   "1465651": {
    "descricao": "coleção com as miniaturas mais amadas de Essencial.\neste presente de Natura Essencial vem com 3 produtos perfeitos para agradar e colecionar. uma seleção com as fragrâncias de sucesso embaladas em uma linda caixa decorada.\n\ncontém\ndeo parfum essencial feminino 25 ml\ndeo parfum essencial exclusivo feminino 25 ml\ndeo parfum essencial oud feminino 25 ml\ne caixa especial de presente.",

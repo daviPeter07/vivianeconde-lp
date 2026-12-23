@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-23T01:56:02.820Z",
+ "sincronizadoEm": "2026-12-23T21:01:22.702Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,42 @@
  ],
  "produtos": [
   {
+   "id": 3584824,
+   "nome": "Óleo fortalecedor finalizador patauá - 60 ml",
+   "sku": "122499",
+   "preco": 67,
+   "precoOriginal": 100,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yjpgdmlpi3.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3584780,
+   "nome": "Tónico capilar noturno Antiqueda Ekos Patauá 30ml - 30 ml",
+   "sku": "112763",
+   "preco": 65,
+   "precoOriginal": 79.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8s2b6fldx8.jpg",
+   "categoriaId": 60064,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3576740,
+   "nome": "Batom Hidratante Vermelho Arraso Eudora Make Kiss Me 3,7G",
+   "sku": "86534",
+   "preco": 39.99,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ofqcnqmkxd.jpg",
+   "categoriaId": 60063,
+   "marcaId": 5,
+   "estoque": 0,
+   "kit": false
+  },
+  {
    "id": 1465585,
    "nome": "Deo parfum Essencial Oud feminino, 100ML",
    "sku": "76425",
@@ -179,18 +215,6 @@
    "kit": false
   },
   {
-   "id": 3576740,
-   "nome": "Batom Hidratante Vermelho Arraso Eudora Make Kiss Me 3,7G",
-   "sku": "86534",
-   "preco": 39.99,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ofqcnqmkxd.jpg",
-   "categoriaId": 60063,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3576736,
    "nome": "Batom Duo Vermelho Único Glam Micro Plump 1,8G",
    "sku": "50481",
@@ -199,7 +223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u6oat90p5e.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -223,7 +247,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5bmqs5ifgy.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -475,7 +499,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/79oih3psxl.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -583,7 +607,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c9vcpzz11q.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -595,7 +619,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/39e14yv352.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -655,7 +679,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qfaeeg8h5k.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -967,7 +991,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/alqet3ujx3.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -1039,7 +1063,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lhizuxxhca.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -1075,7 +1099,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3o17t2lrdp.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1087,7 +1111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v9r2257m5r.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1231,7 +1255,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u79fwxr687.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -1291,7 +1315,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cj1pme1oh6.jpg",
    "categoriaId": 60058,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1423,7 +1447,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l0kl4ugcjk.jpg",
    "categoriaId": 60053,
    "marcaId": 8719,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1687,7 +1711,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1q3xbtg8he.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2239,7 +2263,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jji36dhyuq.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2359,7 +2383,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fzbfoo8sff.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2431,7 +2455,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h1gf916xan.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2479,7 +2503,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e6pcbg5d1u.jpg",
    "categoriaId": 60061,
    "marcaId": 57,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -2515,7 +2539,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -3595,7 +3619,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bqqhnsky5b.jpg",
    "categoriaId": 60063,
    "marcaId": 57,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4207,7 +4231,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/p8i136sgr9.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5023,7 +5047,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g2r20fe2fe.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5887,7 +5911,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/42p9c4y82a.jpg",
    "categoriaId": 61053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5899,7 +5923,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yb5ky4uxd6.jpg",
    "categoriaId": 61053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6115,7 +6139,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rdu10z3vdd.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -6187,7 +6211,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/n408glk0oj.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6475,7 +6499,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pss212agh7.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -6775,7 +6799,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qptqmt5wbe.jpg",
    "categoriaId": 60308,
    "marcaId": 2,
-   "estoque": 4,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -7303,7 +7327,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/da1cncetf7.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -7531,7 +7555,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5qstiuhaqy.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -8227,7 +8251,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e5msnnhvpg.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -8659,7 +8683,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/km1yoewhow.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -9079,7 +9103,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/le4x5hw0kd.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -9199,7 +9223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/esw2pjwmy4.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9307,7 +9331,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4f0lqc5fjo.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9559,7 +9583,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y8tom5rep6.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9691,7 +9715,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rdlwhoff94.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9943,7 +9967,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h5cryw6t7o.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -10255,7 +10279,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fxb2xs5ewv.jpg",
    "categoriaId": 60063,
    "marcaId": 57,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10471,7 +10495,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hr7de56swy.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10483,7 +10507,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8x47511pfr.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10543,7 +10567,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ovuzun58z7.jpg",
    "categoriaId": 60057,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10891,7 +10915,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6u2rn6nxpd.jpg",
    "categoriaId": 60063,
    "marcaId": 57,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -12163,7 +12187,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cyrp3vqde8.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 3,
    "kit": true
   },
   {
@@ -13075,7 +13099,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g63arn39le.jpg",
    "categoriaId": 60063,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13327,7 +13351,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3xyvzgi2g9.jpg",
    "categoriaId": 60060,
    "marcaId": 222,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13591,7 +13615,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/51acd6o6sx.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13603,7 +13627,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1ve97v061d.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -14347,7 +14371,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g6oz2b7lc7.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15775,7 +15799,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xr9fov39y9.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15847,7 +15871,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/urf5uyfock.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -17707,7 +17731,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8gouuu8on9.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -18547,7 +18571,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0b7hk36vwi.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -19003,7 +19027,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ubbaqipwrf.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -19147,7 +19171,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ios0fb5csb.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -21019,7 +21043,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zlq5otuglc.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -22615,7 +22639,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6kulpbtw0y.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24091,7 +24115,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9hfowuqvbr.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -24139,7 +24163,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l1r86phql0.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -24751,7 +24775,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ki420t7k4p.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -27895,7 +27919,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/44pgi9i5r2.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -30655,7 +30679,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0vfgw91nqb.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -30763,7 +30787,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rwbwhobicv.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -31531,7 +31555,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l4glgog5df.jpg",
    "categoriaId": 60337,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31903,7 +31927,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4gtnuwmwv3.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31951,7 +31975,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tlvzt06aaz.jpg",
    "categoriaId": 60059,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33943,7 +33967,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tu3u1dfrkn.jpg",
    "categoriaId": null,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -53863,7 +53887,21 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ofqcnqmkxd.jpg"
    ],
-   "atualizadoEm": "2026-12-22T17:34:12.258Z"
+   "atualizadoEm": "2026-12-23T13:21:11.772Z"
+  },
+  "3584780": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/8s2b6fldx8.jpg"
+   ],
+   "atualizadoEm": "2026-12-23T14:33:08.913Z"
+  },
+  "3584824": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/yjpgdmlpi3.jpg"
+   ],
+   "atualizadoEm": "2026-12-23T14:35:31.893Z"
   }
  }
 }

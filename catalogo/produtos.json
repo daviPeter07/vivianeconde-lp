@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-23T21:01:22.702Z",
+ "sincronizadoEm": "2026-12-24T02:09:03.123Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,18 @@
   }
  ],
  "produtos": [
+  {
+   "id": 1704101,
+   "nome": "Faces Batom Multimix Crem Sobre Mistic",
+   "sku": "167191",
+   "preco": 28,
+   "precoOriginal": 35,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/il916e9yka.jpg",
+   "categoriaId": 60063,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 3584824,
    "nome": "Óleo fortalecedor finalizador patauá - 60 ml",
@@ -451,7 +463,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ts6wwpri5y.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 6,
    "kit": true
   },
   {
@@ -1231,7 +1243,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d3ykqx1xbr.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -2539,7 +2551,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2743,7 +2755,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ckbgepecqd.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -3091,7 +3103,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/7/94479.jpg?v=87dd93ce5ef6",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -3535,7 +3547,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/acoum2lcmk.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -6019,7 +6031,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/am8m9yrirb.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 6,
    "kit": true
   },
   {
@@ -10543,7 +10555,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9obwyx12vp.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -11085,18 +11097,6 @@
    "marcaId": 1,
    "estoque": 0,
    "kit": true
-  },
-  {
-   "id": 1704101,
-   "nome": "Faces Batom Multimix Crem Sobre Mistic",
-   "sku": "167191",
-   "preco": 25,
-   "precoOriginal": 35,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/il916e9yka.jpg",
-   "categoriaId": 60063,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
   },
   {
    "id": 1572223,
@@ -13555,7 +13555,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/43an0ycuuy.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -21091,7 +21091,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yroie12lx7.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -32743,7 +32743,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vusqnt5v8v.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 6,
    "kit": false
   },
   {
@@ -41352,7 +41352,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/il916e9yka.jpg"
    ],
-   "atualizadoEm": "2026-09-19T18:19:40.672Z"
+   "atualizadoEm": "2026-12-24T02:03:43.075Z"
   },
   "1704135": {
    "descricao": "• O Sérum de Tratamento Finalizador Advance Techniques Nutrição Completa nutre profundamente os fios, sela a cutícula e elimina o frizz, deixando os cabelos visivelmente mais macios e brilhantes.\n• Sua fórmula leve, sem parabenos, é enriquecida com óleos nutritivos como argan e milho, além de betacaroteno, proporcionando hidratação e proteção contra o ressecamento.\n• Ideal para uso antes do secador ou como finalizador, garante fios fáceis de modelar e com acabamento impecável.",

@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-24T02:09:03.123Z",
+ "sincronizadoEm": "2026-12-24T20:59:43.530Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,66 @@
  ],
  "produtos": [
   {
+   "id": 3576556,
+   "nome": "Kit Boti Baby Casinha (3 Itens)",
+   "sku": "54886",
+   "preco": 165,
+   "precoOriginal": 167.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w6m7bpylir.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3576573,
+   "nome": "Toalha De Banho Com Capuz Boti Baby",
+   "sku": "73388",
+   "preco": 119.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9vmox79ksq.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 1473380,
+   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily Gardénia 250G",
+   "sku": "57890",
+   "preco": 115,
+   "precoOriginal": 149.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yg0s04sti4.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3592881,
+   "nome": "Batom Líquido Multifuncional Matte Blur Marrom 5Ml",
+   "sku": "97811",
+   "preco": 64.99,
+   "precoOriginal": null,
+   "foto": "https://revendi.s3.amazonaws.com/catalog/5/97811.jpg?v=e2fecce3c5c7",
+   "categoriaId": null,
+   "marcaId": 5,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3592880,
+   "nome": "Lapiseira Volumizadora Micro Injection Eudora Make Bare Brown 300Mg",
+   "sku": "94213",
+   "preco": 34.9,
+   "precoOriginal": null,
+   "foto": "https://revendi.s3.amazonaws.com/catalog/5/94213.jpg?v=56428d77b38c",
+   "categoriaId": null,
+   "marcaId": 5,
+   "estoque": 0,
+   "kit": false
+  },
+  {
    "id": 1704101,
    "nome": "Faces Batom Multimix Crem Sobre Mistic",
    "sku": "167191",
@@ -187,7 +247,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ofqcnqmkxd.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -235,7 +295,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u6oat90p5e.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -259,7 +319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5bmqs5ifgy.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -271,30 +331,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1b0ka43mxv.jpg",
    "categoriaId": 60053,
    "marcaId": 5,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3576573,
-   "nome": "Toalha De Banho Com Capuz Boti Baby",
-   "sku": "73388",
-   "preco": 93.91,
-   "precoOriginal": 119.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9vmox79ksq.jpg",
-   "categoriaId": 60055,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3576556,
-   "nome": "Kit Boti Baby Casinha (3 Itens)",
-   "sku": "54886",
-   "preco": 133.9,
-   "precoOriginal": 167.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/w6m7bpylir.jpg",
-   "categoriaId": 60055,
-   "marcaId": 7,
    "estoque": 1,
    "kit": false
   },
@@ -367,7 +403,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/sw0fcpgu7m.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -403,7 +439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/65kzned413.jpg",
    "categoriaId": 60061,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -439,7 +475,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/grnnbznkxx.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -511,7 +547,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/79oih3psxl.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -619,7 +655,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c9vcpzz11q.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -643,7 +679,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2yhphxup6p.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -691,7 +727,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qfaeeg8h5k.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -715,7 +751,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/5/96599.jpg?v=93589507c71b",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -835,7 +871,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/24aybunzco.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -1075,7 +1111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/lhizuxxhca.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -1111,7 +1147,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3o17t2lrdp.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -1123,7 +1159,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v9r2257m5r.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1183,7 +1219,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -1723,7 +1759,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1q3xbtg8he.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1891,7 +1927,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1rvdmbj0mg.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2167,7 +2203,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/offonq39b3.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -2275,7 +2311,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jji36dhyuq.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2395,7 +2431,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fzbfoo8sff.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2467,7 +2503,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h1gf916xan.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2551,7 +2587,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2671,7 +2707,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/van56wy39h.jpg",
    "categoriaId": 60068,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -2983,7 +3019,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j13lm913rv.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3188,18 +3224,6 @@
    "categoriaId": 60056,
    "marcaId": 7,
    "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 1473380,
-   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily Gardénia 250G",
-   "sku": "57890",
-   "preco": 149.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yg0s04sti4.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 0,
    "kit": false
   },
   {
@@ -3955,7 +3979,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i4m7t5sc1e.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3979,7 +4003,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/s5ls2pvbxh.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -4243,7 +4267,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/p8i136sgr9.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4543,7 +4567,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zqgj5vh3zk.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4579,7 +4603,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2v81w83k9v.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -4675,7 +4699,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/271kjwjybq.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -5047,7 +5071,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jozcs54977.jpg",
    "categoriaId": 60065,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5059,7 +5083,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g2r20fe2fe.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5443,7 +5467,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qc2a7gkb9m.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -5539,7 +5563,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/c8pz3lxyku.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5623,7 +5647,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l5lmahhb9o.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5923,7 +5947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/42p9c4y82a.jpg",
    "categoriaId": 61053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5935,7 +5959,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/yb5ky4uxd6.jpg",
    "categoriaId": 61053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -5983,7 +6007,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4c0udker8s.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6115,7 +6139,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/weji505vfu.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6151,7 +6175,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rdu10z3vdd.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6211,7 +6235,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l1bvuob5gl.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6223,7 +6247,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/n408glk0oj.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -6511,7 +6535,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pss212agh7.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -6691,7 +6715,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r1dcnp9f04.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -7339,7 +7363,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/da1cncetf7.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 4,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -7567,7 +7591,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5qstiuhaqy.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -7831,7 +7855,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/se80av32au.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -8263,7 +8287,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e5msnnhvpg.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -9007,7 +9031,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/v3juol28fu.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9343,7 +9367,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4f0lqc5fjo.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9595,7 +9619,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y8tom5rep6.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9691,7 +9715,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ycb0a018ua.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9715,7 +9739,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/anv76fkvh1.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9727,7 +9751,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rdlwhoff94.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -9979,7 +10003,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h5cryw6t7o.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -10375,7 +10399,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vaejehbmre.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10411,7 +10435,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hfmj56flq1.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10459,7 +10483,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/egdx0obrha.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10495,7 +10519,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/susx8u8kn6.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10507,7 +10531,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hr7de56swy.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10555,7 +10579,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9obwyx12vp.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10579,7 +10603,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ovuzun58z7.jpg",
    "categoriaId": 60057,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10867,7 +10891,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/414vfvnrwb.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -11131,7 +11155,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bj97dxsxln.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -12187,7 +12211,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cyrp3vqde8.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -12199,7 +12223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5b7lyfla4l.jpg",
    "categoriaId": 60060,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -13099,7 +13123,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g63arn39le.jpg",
    "categoriaId": 60063,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13351,7 +13375,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3xyvzgi2g9.jpg",
    "categoriaId": 60060,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -13615,7 +13639,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/51acd6o6sx.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13783,7 +13807,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1y25l55pjh.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -13927,7 +13951,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kfy669nv0i.jpg",
    "categoriaId": 60056,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -14071,7 +14095,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/oupei24czu.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -15355,7 +15379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ery75ivrcd.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15583,7 +15607,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1e5rl9isnf.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -15799,7 +15823,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xr9fov39y9.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -15871,7 +15895,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/urf5uyfock.jpg",
    "categoriaId": 60054,
    "marcaId": 8719,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15931,7 +15955,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a2bowdprob.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -17731,7 +17755,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8gouuu8on9.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18007,7 +18031,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qfvh2445lz.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -18283,7 +18307,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jkv5ka9wps.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -18595,7 +18619,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b7fld5y5mf.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -18631,7 +18655,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5t4q2tjqsw.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -19027,7 +19051,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ubbaqipwrf.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -19171,7 +19195,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ios0fb5csb.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -19267,7 +19291,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rv8tge1zn7.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -19303,7 +19327,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i4pfurnol4.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21043,7 +21067,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zlq5otuglc.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -22099,7 +22123,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0d3fisd00i.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -23359,7 +23383,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wetnklqe04.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -24115,7 +24139,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9hfowuqvbr.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24775,7 +24799,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ki420t7k4p.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -25591,7 +25615,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9o7tb33k4s.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -26035,7 +26059,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/cb9gj3wtq1.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -28195,7 +28219,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fevuu1j10h.jpg",
    "categoriaId": 60308,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -28255,7 +28279,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d5wokft46d.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -30439,7 +30463,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kx03vb3bs7.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -30667,7 +30691,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4shvl6s408.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 4,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -31855,7 +31879,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/a121tivth1.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -31927,7 +31951,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4gtnuwmwv3.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -31975,7 +31999,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tlvzt06aaz.jpg",
    "categoriaId": 60059,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32383,7 +32407,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/dhy53rcge4.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -33199,7 +33223,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3srff8oakk.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33379,7 +33403,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/346tn5gdl2.jpg",
    "categoriaId": 60054,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -33475,7 +33499,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h3ct3wmkch.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -35822,7 +35846,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/yg0s04sti4.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:44:02.712Z"
+   "atualizadoEm": "2026-12-24T14:52:43.304Z"
   },
   "1473387": {
    "descricao": "O creme acetinado Love Lily protege contra o ressecamento na pele com proteção, hidratação e muito amor.",
@@ -53845,14 +53869,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/w6m7bpylir.jpg"
    ],
-   "atualizadoEm": "2026-12-22T17:14:43.663Z"
+   "atualizadoEm": "2026-12-24T18:15:31.495Z"
   },
   "3576573": {
    "descricao": "Com textura fofinha e tecido macio ao toque, a Toalha de Banho Boti Baby absorve bem a água na hora de secar o bebê, desde o primeiro banho. Além disso, é cheia de detalhes pensados para encantar: a toalha para bebê tem um capuz com o bordado que é a carinha do Fido e as aplicações das asas e patinhas do nosso passarinho mais amado.  É a companhia ideal para deixar o bebê aconchegante após o banho e tornar esse momento ainda mais divertido. Além disso, a toalha vem em uma embalagem ziplock super presenteável!Dimensões: 79 x 81 cmMaterial de Composição: Pode ser lavado à máquina ou à mão. Secar à sombra.Modo de Limpeza: Poliéster e Nylon.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/9vmox79ksq.jpg"
    ],
-   "atualizadoEm": "2026-12-22T17:16:37.383Z"
+   "atualizadoEm": "2026-12-24T18:14:38.444Z"
   },
   "3576683": {
    "descricao": "Pensado para homens que acreditam em si, Eudora Pulse Power te convida a despertar a confiança necessária para superar seus medos e ir além, rumo ao sucesso. Confiança é sobre saber o seu valor e buscar se posicionar, por isso, Pulse Power é uma fragrância vibrante e sofisticada que te impulsiona a conquistar seus objetivos.A fragrância te envolve com o frescor com Grapefruit, Noz-Moscada picante e Pimenta Preta, que despertam os sentidos. O corpo traz Folhas de Violeta aromáticas, a elegância da Lavanda e a intensidade do Gerânio, num floral cheio de personalidade. Por fim, o fundo revela a força do Musgo, a sofisticação do Cashmeran, o calor do Âmbar e a robustez do Cedro envoltos pelo toque aveludado de Suede.Família Olfativa: Amadeirado Aromático  Pulse Power, desperte a confiança necessária para ir além.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
@@ -53902,6 +53926,20 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/yjpgdmlpi3.jpg"
    ],
    "atualizadoEm": "2026-12-23T14:35:31.893Z"
+  },
+  "3592880": {
+   "descricao": "Eudora convida você a transformar a sua rotina de maquiagem com uma definição que transborda atitude e sofisticação. A nova Lapiseira Volumizadora Micro Injection esculpe os lábios através de uma textura macia e confortável, entregando alta pigmentação com um deslize suave. Desperte o seu protagonismo com contornos redesenhados que expressam pura sofisticação.Quais os benefícios da Lapiseira Volumizadora?Volume instantâneo com efeito plump;Alta pigmentação com traço preciso que modela e desenha os contornos;Potencializa o efeito volumizador do seu Gloss de forma estratégica;Funciona como uma moldura sofisticada para manter o preenchimento e o brilho no lugar.Qual é a ação da Lapiseira Volumizadora Micro Injection? Sua fórmula de alta pigmentação esculpe e define os contornos da boca na hora, atuando como a moldura ideal para o visual entrar em cena. Preenche a boca de forma estratégica, entregando volume instantâneo, além de potencializar ao máximo o desempenho do gloss. Dica da marca: \"Comece desenhando o contorno a partir do arco do cupido para criar simetria. Preencha levemente as laterais antes de aplicar o gloss volumizador para fazer o volume e o brilho entrarem em cena com máxima potência.”Perguntas Frequentes:Como a Lapiseira ajuda a aumentar o volume? Seus componentes atuam na definição dos contornos labiais, proporcionando um efeito de preenchimento imediato.É obrigatório combinar a Lapiseira com o Gloss? Não, ela pode ser usada sozinha por sua cor intensa, mas o combo é o par obrigatório recomendado para duplicar a potência volumizadora.O produto é seguro para os lábios? Sim, a Lapiseira foi dermatologicamente testada para entregar uma textura leve e confortável nos lábios.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free. Produto Vegano.",
+   "fotos": [
+    "https://revendi.s3.amazonaws.com/catalog/5/94213.jpg?v=56428d77b38c"
+   ],
+   "atualizadoEm": "2026-12-24T13:34:21.732Z"
+  },
+  "3592881": {
+   "descricao": "Para quem busca inovar na rotina, o Batom Líquido Eudora Make Matte Blur traz a tendência do acabamento blur para o seu dia. Sua textura macia desliza facilmente, entregando um visual esfumado e natural.O ícone Matte Blur está de volta em uma edição limitada com nova embalagem e cores exclusivas. O resultado é um acabamento blur e sensação de lábios hidratados.Quais os benefícios do Eudora Make Matte Blur?Acabamento blur ultraconfortável com efeito segunda pele;Multifuncional, podendo ser aplicado nos lábios e nas bochechas;Extremo conforto na aplicação;Cobertura pigmentada que não craquela e nem resseca.Perguntas FrequentesComo aplicar o Matte Blur nos lábios? Deslize o aplicador do centro para as extremidades até alcançar o acabamento blur desejado.Posso usar o produto no rosto? Sim, ele é um item multifuncional. Aplique de 2 a 3 pequenos pontos nas maçãs do rosto e esfume bem.Eudora Make Matte Blur: o sucesso voltou, com nova embalagem e cores exclusivas.Nenhum produto Eudora é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://revendi.s3.amazonaws.com/catalog/5/97811.jpg?v=e2fecce3c5c7"
+   ],
+   "atualizadoEm": "2026-12-24T13:34:28.269Z"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-25T02:03:28.659Z",
+ "sincronizadoEm": "2026-12-25T21:03:13.500Z",
  "categorias": [
   {
    "id": 61053,
@@ -6847,7 +6847,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/23a0u4t664.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {

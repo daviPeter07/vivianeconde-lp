@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-24T20:59:43.530Z",
+ "sincronizadoEm": "2026-12-25T02:03:28.659Z",
  "categorias": [
   {
    "id": 61053,
@@ -1171,7 +1171,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/o4p75f7i3a.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -5467,7 +5467,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qc2a7gkb9m.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -5491,7 +5491,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i3eqnz1mxi.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -6751,7 +6751,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/m26jsoufxf.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -8491,7 +8491,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9evl95wd31.jpg",
    "categoriaId": 60055,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -9919,7 +9919,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ngbvh9d9ye.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -11947,7 +11947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/azi6h0fz39.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -17947,7 +17947,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ggqw6hgbxo.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32467,7 +32467,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kbazsc67xv.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -33319,7 +33319,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r41cmrkro0.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {

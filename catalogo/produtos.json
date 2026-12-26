@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-25T21:03:13.500Z",
+ "sincronizadoEm": "2026-12-26T19:52:38.394Z",
  "categorias": [
   {
    "id": 61053,
@@ -9799,7 +9799,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/aan547xs15.jpg",
    "categoriaId": 61329,
    "marcaId": 2,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -22303,7 +22303,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/afo3vum5ez.jpg",
    "categoriaId": 60337,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -29407,7 +29407,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y0lpex5zhe.jpg",
    "categoriaId": 61329,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {

@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-26T19:52:38.394Z",
+ "sincronizadoEm": "2026-12-27T01:09:31.612Z",
  "categorias": [
   {
    "id": 61053,
@@ -7363,7 +7363,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/da1cncetf7.jpg",
    "categoriaId": 60061,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -11144,18 +11144,6 @@
    "categoriaId": 60061,
    "marcaId": 7,
    "estoque": 0,
-   "kit": true
-  },
-  {
-   "id": 2736394,
-   "nome": "Kit Essencial Ato Feminino. Deo Corporal,  Sabonete E Presilha",
-   "sku": "101524",
-   "preco": 65,
-   "precoOriginal": 96.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/bj97dxsxln.jpg",
-   "categoriaId": 60061,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": true
   },
   {
@@ -15379,7 +15367,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ery75ivrcd.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -18031,7 +18019,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qfvh2445lz.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": true
   },
   {
@@ -21740,18 +21728,6 @@
    "categoriaId": 60061,
    "marcaId": 1,
    "estoque": 0,
-   "kit": true
-  },
-  {
-   "id": 2041678,
-   "nome": "PRESENTE NATURA ILÍA SER",
-   "sku": "202001",
-   "preco": 55,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/blcbd2ran7.jpg",
-   "categoriaId": 60061,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": true
   },
   {
@@ -33223,7 +33199,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3srff8oakk.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -44440,13 +44416,6 @@
    ],
    "atualizadoEm": "2026-06-28T23:47:12.919Z"
   },
-  "2041678": {
-   "descricao": "O presente contém: Deo Corporal Ilía Ser 100ml, Sabonete Florido 90g e uma Presilha para o cabelo.",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/blcbd2ran7.jpg"
-   ],
-   "atualizadoEm": "2026-06-30T18:55:30.153Z"
-  },
   "2041837": {
    "descricao": "O Presente contém: Miniatura Humor +Ânimo 25ml, Sabonete unitário 90g e uma Presilha para o cabelo.",
    "fotos": [
@@ -49332,13 +49301,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/789sapud7g.jpg"
    ],
    "atualizadoEm": "2026-09-19T18:04:27.501Z"
-  },
-  "2736394": {
-   "descricao": "Deo corporal 100ml, Sabonete ato de 110g e uma presilha para cabelo",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/bj97dxsxln.jpg"
-   ],
-   "atualizadoEm": "2026-09-19T18:07:50.341Z"
   },
   "2736439": {
    "descricao": "hidratante 400ml e Body Splash 200ml.",

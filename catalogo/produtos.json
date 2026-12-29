@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-29T00:25:26.376Z",
+ "sincronizadoEm": "2026-12-29T22:00:16.937Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,78 @@
  ],
  "produtos": [
   {
+   "id": 3619735,
+   "nome": "Mini Presente Frutas Vermelhas",
+   "sku": "234783",
+   "preco": 50,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/hlzidwy1vn.jpg",
+   "categoriaId": 60061,
+   "marcaId": 5,
+   "estoque": 3,
+   "kit": true
+  },
+  {
+   "id": 3619330,
+   "nome": "O.U.I Madeleine 862 La Chocolatine Eau De Parfum 75Ml",
+   "sku": "95830",
+   "preco": 389,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ksd4zywj6g.jpg",
+   "categoriaId": 60054,
+   "marcaId": 222,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3619056,
+   "nome": "Refil Condicionador Match Hidratação E Brilho 250Ml",
+   "sku": "83140",
+   "preco": 31.9,
+   "precoOriginal": null,
+   "foto": "https://revendi.s3.amazonaws.com/catalog/7/83140.jpg?v=4ee31baad069",
+   "categoriaId": null,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3619055,
+   "nome": "Dem Floratta Des Col Romanc/Verao 4Ml",
+   "sku": "57803",
+   "preco": 1.65,
+   "precoOriginal": null,
+   "foto": "https://revendi.s3.us-east-1.amazonaws.com/catalog/7/57803.jpg",
+   "categoriaId": null,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3619053,
+   "nome": "Refil Shampoo Match Hidratação E Brilho 250Ml",
+   "sku": "83156",
+   "preco": 30.9,
+   "precoOriginal": null,
+   "foto": "https://revendi.s3.amazonaws.com/catalog/7/83156.jpg?v=d629686eff23",
+   "categoriaId": null,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3619052,
+   "nome": "Sabonete Em Barra Cuide-Se Bem Nuvem 4X80G",
+   "sku": "51227",
+   "preco": 29.9,
+   "precoOriginal": null,
+   "foto": "https://revendi.s3.amazonaws.com/catalog/7/51227.jpg?v=53555ffd03bf",
+   "categoriaId": null,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
    "id": 1487934,
    "nome": "Gel 2 em 1 para barbear e pós barba kaiak",
    "sku": "115886",
@@ -187,7 +259,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g2r20fe2fe.jpg",
    "categoriaId": 60061,
    "marcaId": 222,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -307,7 +379,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/z8jfufwshh.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -343,7 +415,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u6oat90p5e.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -367,7 +439,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5bmqs5ifgy.jpg",
    "categoriaId": 60064,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1147,7 +1219,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fmaro74hrl.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -2635,7 +2707,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zo30n7sg6i.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -2839,7 +2911,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ckbgepecqd.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": true
   },
   {
@@ -3187,7 +3259,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/7/94479.jpg?v=87dd93ce5ef6",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -3271,7 +3343,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qc7cw2e787.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -6607,7 +6679,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6dqxuadv5f.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -9859,7 +9931,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fliwz15bl2.jpg",
    "categoriaId": 60066,
    "marcaId": 2,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -10015,7 +10087,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/opkxrsfa6f.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -10291,7 +10363,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0e6pzdspgt.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -12391,7 +12463,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q6o83b3sz2.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -13603,7 +13675,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/43an0ycuuy.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13831,7 +13903,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1y25l55pjh.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15607,7 +15679,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iwkrxr3wtx.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -17779,7 +17851,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8gouuu8on9.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -20767,7 +20839,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rnd0fd1zz9.jpg",
    "categoriaId": 60060,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -22039,7 +22111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qe4dwxbybp.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -23155,7 +23227,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/awdkibsuve.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -23395,7 +23467,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wetnklqe04.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -32383,7 +32455,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wvi6mq3cvt.jpg",
    "categoriaId": 60058,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -53921,6 +53993,48 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/4tzcqc6ckx.jpg"
    ],
    "atualizadoEm": "2026-12-28T19:43:11.934Z"
+  },
+  "3619052": {
+   "descricao": "O Sabonete Em Barra Cuide-se Bem Nuvem é o item ideal para adocicar seus momentos de autocuidado.Com nova fórmula, você experimentará a pele mais macia e com um cheirinho fresco e confortável mesmo após o banho neste sabonete O Boticário, para um momento de autocuidado leve e confortável quevai te deixar nas nuvens.Confira mais benefícios:Pele mais macia, perfumada e aveludada;Limpa delicadamente sem ressecar;Vegano;Livre de parabenos, silicones e petrolatos.Com 96% de ingredientes naturais, este item da linha Nuvem oferece uma opção de limpeza perfumada para um dia a dia com mais amor próprio e cuidado. Aproveite o seu momento relaxante do banho com esses sabonetes que, além de lindos e super fofos, vão te deixar com um cheirinho doce e envolvente. Excelente opção de presente amigo secreto até 50 reais e outros tipos de presente criativo.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://revendi.s3.amazonaws.com/catalog/7/51227.jpg?v=53555ffd03bf"
+   ],
+   "atualizadoEm": "2026-12-29T18:46:46.028Z"
+  },
+  "3619053": {
+   "descricao": "A ciência de Match cuida do seu cabelo e também do planeta: a embalagem refil é mais sustentável e usa 70% menos plástico. O Refil Shampoo Match Hidratação e Brilho garante limpeza suave sem ressecar os fios.﻿Recomendado para fios sem brilho e ressecados, o uso combinado da linha oferece hidratação e brilho para o cabelo, entregando resultados que recuperam a saúde capilar:  -24h de brilho e 3x mais maciez; -Efeito Hidra-Reflect: penetra na fibra hidratando instantaneamente e remodelando as células cuticulares para um brilho espelhado; -Sela a camada protetora da fibra impedindo a perda de hidratação natural; -Cutículas saudáveis para cabelos brilhantes, macios e sedosos.Especialista em como dar brilho no cabelo, a linha traz dois ativos comprovados cientificamente e aprimorados em laboratório: o Biocristal Quartzo, um mineral cristalino que reflete brilho espelhado; e o Óleo de Avocado com ação nutritiva e hidratante.Vegano, este shampoo de hidratação é uma evolução de Match. Com alta perfumação, revoluciona ainda mais, para trazer toda credibilidade da ciência a favor da beleza e do tratamento capilar.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
+   "fotos": [
+    "https://revendi.s3.amazonaws.com/catalog/7/83156.jpg?v=d629686eff23"
+   ],
+   "atualizadoEm": "2026-12-29T18:46:50.233Z"
+  },
+  "3619055": {
+   "descricao": "",
+   "fotos": [
+    "https://revendi.s3.us-east-1.amazonaws.com/catalog/7/57803.jpg"
+   ],
+   "atualizadoEm": "2026-12-29T18:46:52.307Z"
+  },
+  "3619056": {
+   "descricao": "A ciência de Match cuida do seu cabelo e também do planeta: a embalagem refil é mais sustentável e usa 70% menos plástico. O Refil Condicionador Match Hidratação e Brilho desembaraça e sela as cutículas capilares, garantindo fios mais macios e brilhantes.Recomendado para fios sem brilho e ressecados, o uso combinado da linha oferece hidratação e brilho para o cabelo, entregando resultados imediatos que recuperam a saúde capilar:  -24h de brilho e 3x mais maciez; -Efeito Hidra-Reflect: penetra na fibra hidratando instantaneamente e remodelando as células cuticulares para um brilho espelhado; -Sela a camada protetora da fibra impedindo a perda de hidratação natural; -Cutículas saudáveis para cabelos brilhantes, macios e sedosos.Especialista em como dar brilho no cabelo, a linha traz dois ativos comprovados cientificamente e aprimorados em laboratório: o Biocristal Quartzo, um mineral cristalino que reflete brilho espelhado; e o Óleo de Avocado com ação nutritiva e hidratante.Vegano, este condicionador de hidratação é uma evolução de match. Com alta perfumação, revoluciona ainda mais, para trazer toda credibilidade da ciência a favor da beleza e do tratamento capilar.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.",
+   "fotos": [
+    "https://revendi.s3.amazonaws.com/catalog/7/83140.jpg?v=4ee31baad069"
+   ],
+   "atualizadoEm": "2026-12-29T18:46:55.333Z"
+  },
+  "3619330": {
+   "descricao": "A busca constante por momentos de puro conforto e prazer encontra sua máxima expressão na arte de viver francesa. Madeleine 862 La Chocolatine nasce para inaugurar um novo capítulo de indulgência e conforto, transformando o universo da alta confeitaria em uma assinatura marcante para a pele. Esta criação olfativa celebra o encontro entre a cremosidade das flores brancas e a gourmandise da icônica sobremesa francesa Pain au Chocolat.Uma combinação que revela o contraste perfeito entre o chocolate derretido e o calor da massa folhada recém-saída do forno — um acorde que desperta memórias de prazer, aconchego e elegância em cada nota. É um verdadeiro deleite olfativo, criado para envolver os sentidos em uma experiência irresistivelmente tentadora. O resultado é uma experiência Oriental Gourmand madura, quente e profundamente sensorial.No topo, o frescor instigante da pimenta rosa e da framboesa se junta ao exclusivo Acorde de Pain au Chocolat, abrindo espaço para um corpo floral e gourmand, enriquecido pelo lendário Acorde Madeleine. No fundo, as notas de baunilha, praliné e madeiras escuras garantem uma presença marcante e aveludada.Assinada pelo renomado perfumista Pierre Aulas, esta fragrância leva em seu DNA o exclusivo L’Essence de Grasse, um óleo essencial colhido no Sul da França que combina rosa, lavanda, mimosa, folhas de violeta e sálvia, representando o ápice do savoir-faire da alta perfumaria francesa.Madeleine 862 La Chocolatine: O melhor do pain au chocolat em uma fragrância.Família Olfativa: Oriental Gourmand.Nenhum produto O.U.i Paris é testado em animais, ou seja, este item possui selo Cruelty Free.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/ksd4zywj6g.jpg"
+   ],
+   "atualizadoEm": "2026-12-29T19:10:03.806Z"
+  },
+  "3619735": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/hlzidwy1vn.jpg"
+   ],
+   "atualizadoEm": "2026-12-29T19:46:01.074Z"
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-27T20:19:00.196Z",
+ "sincronizadoEm": "2026-12-29T00:25:26.376Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,54 @@
   }
  ],
  "produtos": [
+  {
+   "id": 1487934,
+   "nome": "Gel 2 em 1 para barbear e pós barba kaiak",
+   "sku": "115886",
+   "preco": 55,
+   "precoOriginal": 67.5,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q62znjdtxm.jpg",
+   "categoriaId": 61053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1497378,
+   "nome": "NATURA KAIAK TRADICIONAL 25ML",
+   "sku": "14672",
+   "preco": 50,
+   "precoOriginal": 65.7,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rged7tk0pq.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 5,
+   "kit": false
+  },
+  {
+   "id": 3611747,
+   "nome": "Presente Kaiak",
+   "sku": "192347",
+   "preco": 90,
+   "precoOriginal": 133.2,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/4tzcqc6ckx.jpg",
+   "categoriaId": 60060,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 1697095,
+   "nome": "Comb Oui Jardin/Grasse Rose",
+   "sku": "94912",
+   "preco": 290,
+   "precoOriginal": 378,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g2r20fe2fe.jpg",
+   "categoriaId": 60061,
+   "marcaId": 222,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 3576556,
    "nome": "Kit Boti Baby Casinha (3 Itens)",
@@ -5075,18 +5123,6 @@
    "kit": false
   },
   {
-   "id": 1697095,
-   "nome": "Comb Oui Jardin/Grasse Rose",
-   "sku": "94912",
-   "preco": 290,
-   "precoOriginal": 335.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/g2r20fe2fe.jpg",
-   "categoriaId": 60061,
-   "marcaId": 222,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3302563,
    "nome": "Paleta Multifuncional Luminous Niina Secrets Cor 02 12G",
    "sku": "96202",
@@ -5467,7 +5503,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qc2a7gkb9m.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -8311,7 +8347,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8utmla518c.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -13639,7 +13675,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1ve97v061d.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -30203,18 +30239,6 @@
    "kit": false
   },
   {
-   "id": 1497378,
-   "nome": "NATURA KAIAK TRADICIONAL 25ML",
-   "sku": "14672",
-   "preco": 50,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/rged7tk0pq.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 5,
-   "kit": false
-  },
-  {
    "id": 1497339,
    "nome": "NATURA KAIAK VIBE 25ML",
    "sku": "27156",
@@ -30644,18 +30668,6 @@
    "categoriaId": 60053,
    "marcaId": 1,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1487934,
-   "nome": "Gel 2 em 1 para barbear e pós barba kaiak",
-   "sku": "115886",
-   "preco": 37,
-   "precoOriginal": 65.7,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q62znjdtxm.jpg",
-   "categoriaId": 61053,
-   "marcaId": 1,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -34087,7 +34099,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/e29owvi1hu.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -34099,7 +34111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/98e1fy80tq.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   }
  ],
@@ -37789,7 +37801,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/q62znjdtxm.jpg"
    ],
-   "atualizadoEm": "2026-04-09T00:02:02.979Z"
+   "atualizadoEm": "2026-12-28T19:45:12.566Z"
   },
   "1487946": {
    "descricao": "Desfrute da sensação revigorante de frescor e bem-estar proporcionada pelo Desodorante Corporal Kaiak Natura. Para garantir mais proteção e perfumação ao longo do seu dia, desenvolvemos o Desodorante Corporal Kaiak, inspirado em um dos maiores sucessos da perfumaria Natura. Com uma fórmula inovadora, ele combina tecnologia desodorante avançada, protegendo você dos odores da transpiração, com uma fragrância ideal para seu cotidiano. Você ainda pode optar pela versão refil, garantindo mais economia e sustentabilidade. Experimente o Desodorante Corporal Natura Kaiak e sinta a diferença no seu dia a dia.",
@@ -38160,7 +38172,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/rged7tk0pq.jpg"
    ],
-   "atualizadoEm": "2026-04-10T19:19:34.539Z"
+   "atualizadoEm": "2026-12-28T19:43:57.766Z"
   },
   "1497476": {
    "descricao": "• limpa, hidrata e renova a pele\n• cuidado diário com um toque revigorante\n• fragrância aromática\n• notas amadeiradas e frescas.",
@@ -41170,7 +41182,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/g2r20fe2fe.jpg"
    ],
-   "atualizadoEm": "2026-11-22T20:15:36.332Z"
+   "atualizadoEm": "2026-12-28T16:02:39.151Z"
   },
   "1697130": {
    "descricao": "Se envolva na textura luxuosa e 2X mais da sua fragrância favorita¹, agora na versão creme ultra perfumado!",
@@ -53902,6 +53914,13 @@
     "https://revendi.s3.amazonaws.com/catalog/5/97811.jpg?v=e2fecce3c5c7"
    ],
    "atualizadoEm": "2026-12-24T13:34:28.269Z"
+  },
+  "3611747": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/4tzcqc6ckx.jpg"
+   ],
+   "atualizadoEm": "2026-12-28T19:43:11.934Z"
   }
  }
 }

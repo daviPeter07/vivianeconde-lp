@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-30T02:31:43.265Z",
+ "sincronizadoEm": "2026-12-30T21:47:06.649Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,30 @@
   }
  ],
  "produtos": [
+  {
+   "id": 3625475,
+   "nome": "Presente natura una infinito",
+   "sku": "264613",
+   "preco": 350,
+   "precoOriginal": 427.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pxb1gqojq9.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3625441,
+   "nome": "Sabonete em barra massageador puro vegetal andiroba - 2 un de 100 g",
+   "sku": "162087",
+   "preco": 30,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ho68luf49p.jpg",
+   "categoriaId": 60058,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 2437124,
    "nome": "Perfume Grès Cabotine - Eau de Toilette Feminino",
@@ -1171,7 +1195,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/alqet3ujx3.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -1519,7 +1543,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b393cba155.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 10,
+   "estoque": 9,
    "kit": false
   },
   {
@@ -2299,7 +2323,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2sujsrpda9.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -6535,7 +6559,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/foaa3hiq03.jpg",
    "categoriaId": 60058,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -7711,7 +7735,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5qstiuhaqy.jpg",
    "categoriaId": 60058,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -15403,7 +15427,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b2uexa6ho3.jpg",
    "categoriaId": 60063,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -15523,7 +15547,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/wk8fs6vyw0.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -20491,7 +20515,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2p0rz4rrnf.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -21931,7 +21955,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8m1kvq1v0y.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": true
   },
   {
@@ -25615,7 +25639,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/isf4mtsjgo.jpg",
    "categoriaId": 60056,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -28027,7 +28051,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/44pgi9i5r2.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -31351,7 +31375,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t2e2wr88ri.jpg",
    "categoriaId": 60053,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -34087,7 +34111,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ie8z4t544e.jpg",
    "categoriaId": 60054,
    "marcaId": 1,
-   "estoque": 0,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -54035,6 +54059,20 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/hlzidwy1vn.jpg"
    ],
    "atualizadoEm": "2026-12-29T19:46:01.074Z"
+  },
+  "3625441": {
+   "descricao": "• novo Natura Ekos Andiroba, mesma fragrância e textura, mais potência para a sua pele\n• potência anticansaço, restaura a pele e ajuda a alivar as tensões do corpo\n• com espuma cremosa, ideal para um banho relaxante\n• perfuma a pele com notas verdes e frescas\n• 100% vegetal e com óleo de andiroba\n• preserva a barreira natural de proteção da pele.\n\n*você poderá receber o produto com a embalagem antiga, mediante disponibilidade de estoque.",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/ho68luf49p.jpg"
+   ],
+   "atualizadoEm": "2026-12-30T16:03:53.685Z"
+  },
+  "3625475": {
+   "descricao": "• A combinação perfeita para quem deseja expressar elegância absoluta e mistério em todos os momentos.\n• Hidratante corporal que proporciona nutrição intensa e deixa a pele com um toque acetinado e luminoso.\n• Textura sedosa que desliza facilmente, preparando o corpo e prolongando a duração da perfumação.\n• O Deo Parfum traz o exclusivo acorde do Inifinito, revelando nuances adocicadas, amadeiradas e florais intensas.\n• Ritual de perfumação em camadas, garantindo uma assinatura olfativa potente que não passa despercebida.\n• As notas sofisticadas promovem um aumento na autoestima e são perfeitas para ocasiões muito especiais.\n• Embalagens majestosas que decoram a penteadeira e exalam o prestígio da linha Una.\n• Excelente presente para mulheres exuberantes, embalado graciosamente em uma sacola exclusiva.\ncontém:\n- Desodorante Perfume Una Infinito 75 ml\n- Sacola de Presente de Natal com laço tamanho P\n- UNA Desodorante Hidratante Corporal Infinito 200g",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/pxb1gqojq9.jpg"
+   ],
+   "atualizadoEm": "2026-12-30T16:07:12.876Z"
   }
  }
 }

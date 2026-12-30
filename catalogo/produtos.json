@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-29T22:00:16.937Z",
+ "sincronizadoEm": "2026-12-30T02:31:43.265Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,30 @@
   }
  ],
  "produtos": [
+  {
+   "id": 2437124,
+   "nome": "Perfume Grès Cabotine - Eau de Toilette Feminino",
+   "sku": "2102880",
+   "preco": 250,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xy7rmvcz4q.jpg",
+   "categoriaId": 60054,
+   "marcaId": 8719,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3506895,
+   "nome": "Combo La Victorie Intense Nat/26",
+   "sku": "97365",
+   "preco": 360,
+   "precoOriginal": 409.8,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ti6d82x6f.jpg",
+   "categoriaId": 60061,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": false
+  },
   {
    "id": 3619735,
    "nome": "Mini Presente Frutas Vermelhas",
@@ -560,18 +584,6 @@
    "categoriaId": 60061,
    "marcaId": 8719,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3506895,
-   "nome": "Combo La Victorie Intense Nat/26",
-   "sku": "97365",
-   "preco": 350,
-   "precoOriginal": 389.89,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ti6d82x6f.jpg",
-   "categoriaId": 60061,
-   "marcaId": 5,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -15775,7 +15787,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/m2jazzpqqm.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -15968,18 +15980,6 @@
    "categoriaId": 60056,
    "marcaId": 8719,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2437124,
-   "nome": "Perfume Grès Cabotine - Eau de Toilette Feminino",
-   "sku": "2102880",
-   "preco": 235,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/xy7rmvcz4q.jpg",
-   "categoriaId": 60054,
-   "marcaId": 8719,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -19423,7 +19423,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i4pfurnol4.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -22915,7 +22915,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r2eug14tqo.jpg",
    "categoriaId": 60063,
    "marcaId": 2,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -24907,7 +24907,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/53ycgpl33c.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -25219,7 +25219,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jzysyxw1be.jpg",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -47053,7 +47053,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/xy7rmvcz4q.jpg"
    ],
-   "atualizadoEm": "2026-08-17T15:01:24.705Z"
+   "atualizadoEm": "2026-12-30T01:53:31.411Z"
   },
   "2437139": {
    "descricao": "O que é e para que serve a Victoria'S Secret Pure Seduction Loção Corporal 236Ml?\nÉ uma loção corporal que oferece hidratação intensa aliada a uma fragrância marcante e feminina, inspirada na sensualidade e confiança. Serve para hidratar profundamente a pele, deixando-a macia, aveludada e perfumada com notas envolventes de ameixa vermelha e frésia, proporcionando uma sensação duradoura de frescor e feminilidade.",
@@ -53670,7 +53670,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ti6d82x6f.jpg"
    ],
-   "atualizadoEm": "2026-12-20T03:49:49.759Z"
+   "atualizadoEm": "2026-12-30T00:38:44.389Z"
   },
   "3507037": {
    "descricao": "",

@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-31T02:06:48.297Z",
+ "sincronizadoEm": "2026-12-31T21:42:34.144Z",
  "categorias": [
   {
    "id": 61053,
@@ -143,6 +143,798 @@
  ],
  "produtos": [
   {
+   "id": 1461883,
+   "nome": "Floratta Flores Secretas Desodorante Colônia 75ml",
+   "sku": "48307",
+   "preco": 179.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2n75abi8v9.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1722022,
+   "nome": "Floratta Romance de Verão Desodorante Colônia 75ml",
+   "sku": "58372",
+   "preco": 179.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uwr68aq0w0.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461873,
+   "nome": "Floratta Gold Desodorante Colônia 75ml",
+   "sku": "48315",
+   "preco": 106.9,
+   "precoOriginal": 179.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fdsz56u89j.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461902,
+   "nome": "Floratta My Blue Desodorante Colônia 75ml",
+   "sku": "52493",
+   "preco": 179.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/urezptc978.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1461863,
+   "nome": "Floratta Rose Bouquet Desodorante Colônia 75ml",
+   "sku": "48296",
+   "preco": 179.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iawurawoso.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1782052,
+   "nome": "Floratta Rose Desodorante Colônia 75ml",
+   "sku": "48313",
+   "preco": 179.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8k97hp2tiv.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1486852,
+   "nome": "FLORATTA ROSE SUCRÉE EAU DE PARFUM 75ML",
+   "sku": "88135",
+   "preco": 239.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/axynwqx55w.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1722050,
+   "nome": "Creme Hidratante Desodorante Corporal Floratta Rose 200Ml",
+   "sku": "48646",
+   "preco": 74.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/clsgb6cbwf.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 1722139,
+   "nome": "Floratta Fleur D`Éclipse Eau De Parfum 75ml",
+   "sku": "52507",
+   "preco": 239.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f3l0o14dbi.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461885,
+   "nome": "Floratta Red Desodorante Colônia 75Ml",
+   "sku": "48303",
+   "preco": 179.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jzzot54mtx.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 5,
+   "kit": false
+  },
+  {
+   "id": 2051476,
+   "nome": "Floratta Red Blossom Desodorante Colônia 75Ml",
+   "sku": "58373",
+   "preco": 179.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/js0thtuz3o.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 2135466,
+   "nome": "Body Spray Desodorante Floratta Red 100Ml",
+   "sku": "85483",
+   "preco": 52.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q3rhbhg1bb.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1925720,
+   "nome": "Creme Intenso Hidratante Desodorante Corporal Floratta Red Passion 200G",
+   "sku": "94966",
+   "preco": 129.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8ugkmwp913.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 4,
+   "kit": false
+  },
+  {
+   "id": 1456361,
+   "nome": "Floratta Red Passion Eau De Parfum 75ml",
+   "sku": "87896",
+   "preco": 239.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/awdkibsuve.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3456138,
+   "nome": "Spray Perfumado Para Cabelos Hadyia 50Ml",
+   "sku": "95166",
+   "preco": 159.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3dwtsx7lv1.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3393342,
+   "nome": "Hadiya  Creme Hidratante Desodorante Corporal 200g",
+   "sku": "97183",
+   "preco": 189.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/prpew30d8j.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1456377,
+   "nome": "Coffee Woman Seduction Desodorante Colônia 100ml",
+   "sku": "49252",
+   "preco": 234.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pyuvy1a43.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1633908,
+   "nome": "Coffee Woman Addictive Oriental Frutal Desodorante Colônia 100Ml",
+   "sku": "81384",
+   "preco": 234.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r96uyz0de.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1512841,
+   "nome": "Coffee Woman Unique Floriental Gourmand Desodorante Colônia 100ml",
+   "sku": "49154",
+   "preco": 234.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/krr2bi0qhg.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 2779918,
+   "nome": "Coffee Woman Duo Oriental Amadeirado Desodorante Colônia 100ml",
+   "sku": "49250",
+   "preco": 174.9,
+   "precoOriginal": 234.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2udu75s22g.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1990878,
+   "nome": "Liz D’Essence Desodorante Colônia 100Ml",
+   "sku": "88895",
+   "preco": 149.9,
+   "precoOriginal": 184.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tgere3n8dv.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 3153126,
+   "nome": "Liz Flora Desodorante Colônia 100ml",
+   "sku": "59466",
+   "preco": 184.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q5et1mh6yn.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1461603,
+   "nome": "Liz Desodorante Colônia 100ml",
+   "sku": "76700",
+   "preco": 184.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/m26jsoufxf.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1510382,
+   "nome": "Liz Aura Desodorante Colônia 100ml",
+   "sku": "86990",
+   "preco": 184.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j8oz6nxpde.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461522,
+   "nome": "Glamour Diva Desodorante Colônia 75ml",
+   "sku": "81108",
+   "preco": 209.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7iffbqk2nh.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1461564,
+   "nome": "Glamour Secrets Black Desodorante Colônia 75ml",
+   "sku": "74103",
+   "preco": 209.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nue8wymqup.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1513207,
+   "nome": "Refil Glamour Desodorante Colônia 75ml",
+   "sku": "84255",
+   "preco": 144.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b2ewq8lptj.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1461572,
+   "nome": "Glamour Desodorante Colônia 75ml",
+   "sku": "74096",
+   "preco": 144.9,
+   "precoOriginal": 209.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j13lm913rv.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1969630,
+   "nome": "L'Eau De Lily Desodorante Colônia 75Ml",
+   "sku": "83971",
+   "preco": 229.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5sq2ym4jva.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1474186,
+   "nome": "Splash Desodorante Colônia Lily 200ml",
+   "sku": "84182",
+   "preco": 132.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ltfwfugo8g.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 4,
+   "kit": false
+  },
+  {
+   "id": 1473711,
+   "nome": "Desodorante Antitranspirante Aerosol Lily 75g/125ml",
+   "sku": "48696",
+   "preco": 49.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t4k17zcftp.jpg",
+   "categoriaId": 60308,
+   "marcaId": 7,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 2014318,
+   "nome": "Lily Eau De Parfum  30Ml",
+   "sku": "85902",
+   "preco": 169.9,
+   "precoOriginal": 189.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0mgsj24m6s.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1473589,
+   "nome": "Lily Absolu Eau de Parfum 75ml",
+   "sku": "85699",
+   "preco": 324.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h6qoz1oozi.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1473596,
+   "nome": "Love Lily Eau de Parfum 75ml",
+   "sku": "77517",
+   "preco": 324.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7trsm8istg.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1473606,
+   "nome": "Lily Lumière Eau de Parfum 75ml",
+   "sku": "77989",
+   "preco": 324.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eq0955s14y.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1473619,
+   "nome": "Lily Eau de Parfum 75ml",
+   "sku": "89331",
+   "preco": 294.9,
+   "precoOriginal": 324.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9v8n9is4jk.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1474123,
+   "nome": "Creme de Banho Acetinado Lily 250ml",
+   "sku": "94515",
+   "preco": 69.9,
+   "precoOriginal": 104.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ti8wfg62tr.jpg",
+   "categoriaId": 60058,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1461890,
+   "nome": "Floratta Blue Desodorante Colônia 75ml",
+   "sku": "48310",
+   "preco": 134.9,
+   "precoOriginal": 179.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4jincmeaz.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3038031,
+   "nome": "Kit Presente Lily 20 Anos Edição Comemorativa (6 itens)",
+   "sku": "94650",
+   "preco": 699.9,
+   "precoOriginal": 730.4,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/okq4x13ch9.jpg",
+   "categoriaId": 60061,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3038257,
+   "nome": "Lily L’Or Elixir Eau De Parfum 75ml",
+   "sku": "94479",
+   "preco": 359.9,
+   "precoOriginal": null,
+   "foto": "https://revendi.s3.amazonaws.com/catalog/7/94479.jpg?v=87dd93ce5ef6",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1678397,
+   "nome": "Refil Creme Acetinado Desodorante Hidratante Corporal Lily Absolu 250G",
+   "sku": "94759",
+   "preco": 104.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5zma7h1cyn.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1474047,
+   "nome": "Refil Creme Acetinado Hidratante Desodorante Corporal Lily Lumière 250g",
+   "sku": "94761",
+   "preco": 104.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pr5sjuxznm.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1474027,
+   "nome": "Refil Creme Acetinado Hidratante Desodorante Corporal Lily 200g",
+   "sku": "94758",
+   "preco": 104.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1473402,
+   "nome": "Creme Acetinado Hidratante Desodorante Corporal Leau de Lily Soleil 250g",
+   "sku": "89446",
+   "preco": 134.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8rsudrwsns.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1473372,
+   "nome": "Creme Acetinado Desodorante Hidratante Corporal Lily Absolu 250g",
+   "sku": "77685",
+   "preco": 154.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iwkrxr3wtx.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1473358,
+   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily Lumière 250g",
+   "sku": "77990",
+   "preco": 154.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ow9kyk5ssz.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1473387,
+   "nome": "Creme Acetinado Desodorante Hidratante Corporal Love Lily 250g",
+   "sku": "48058",
+   "preco": 154.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uams8ss4gr.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1473412,
+   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily Cashmere 250g",
+   "sku": "85239",
+   "preco": 154.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x3htvqj2ux.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1473423,
+   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily 250g",
+   "sku": "88203",
+   "preco": 154.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fpm6jq2j1w.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 4,
+   "kit": false
+  },
+  {
+   "id": 3038151,
+   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily L’Or Elixir 200g",
+   "sku": "86809",
+   "preco": 169.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qc7cw2e787.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 1894704,
+   "nome": "Condicionador Acetinado Lily 250ml",
+   "sku": "87918",
+   "preco": 72.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qjrr6e3p1c.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1474117,
+   "nome": "Shampoo Acetinado Lily 250ml",
+   "sku": "87920",
+   "preco": 67.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vj78uml69f.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 3456164,
+   "nome": "Óleo Elixir Acetinado Capilar Lily 50Ml",
+   "sku": "90502",
+   "preco": 129.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1460435,
+   "nome": "Body Splash Desodorante Colônia Dream Viagem Encantada 200ml",
+   "sku": "47908",
+   "preco": 125,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 1471523,
+   "nome": "Body Splash Desodorante Colônia Dream Céu de Baunilha 200ml",
+   "sku": "76621",
+   "preco": 125,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l6n2hscvcc.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 3,
+   "kit": false
+  },
+  {
+   "id": 1471526,
+   "nome": "Body Splash Desodorante Colônia Dream Amor No Ar 200ml",
+   "sku": "48634",
+   "preco": 125,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7ao1sv6n7s.jpg",
+   "categoriaId": 60054,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 1571926,
+   "nome": "Shampoo Match Nutrição Profunda 300Ml",
+   "sku": "90704",
+   "preco": 34.9,
+   "precoOriginal": 47.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6lp0t1m3cu.jpg",
+   "categoriaId": 60064,
+   "marcaId": 7,
+   "estoque": 0,
+   "kit": false
+  },
+  {
+   "id": 1461948,
+   "nome": "Arbo Desodorante Colônia 100ml",
+   "sku": "52898",
+   "preco": 194.9,
+   "precoOriginal": null,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i2jwe07jeg.jpg",
+   "categoriaId": 60053,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 3632551,
+   "nome": "Presente Ilía",
+   "sku": "542867",
+   "preco": 80,
+   "precoOriginal": 96.2,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ewwr9w2f3m.jpg",
+   "categoriaId": 60061,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
+  {
+   "id": 2237421,
+   "nome": "GARGANTILHA FORMADA POR CORRENTE DE ELO",
+   "sku": "532420",
+   "preco": 350,
+   "precoOriginal": 370,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iv57axy8lv.jpg",
+   "categoriaId": 81862,
+   "marcaId": 8959,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1479708,
+   "nome": "Deo parfum essencial oud masculino 100ml",
+   "sku": "76424",
+   "preco": 220,
+   "precoOriginal": 289.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0fvebgcaui.jpg",
+   "categoriaId": 60053,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1512817,
+   "nome": "Sophie Hello Colônia Infantil 100ml",
+   "sku": "70668",
+   "preco": 110,
+   "precoOriginal": 119.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u2d9p3rf1v.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1512803,
+   "nome": "Sophie Like Colônia Infantil 100ml",
+   "sku": "70669",
+   "preco": 110,
+   "precoOriginal": 119.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/s5sarh7ka8.jpg",
+   "categoriaId": 60055,
+   "marcaId": 7,
+   "estoque": 1,
+   "kit": false
+  },
+  {
+   "id": 1760826,
+   "nome": "Geléia Iluminadora Corporal Lily Glow 250G",
+   "sku": "33427",
+   "preco": 160,
+   "precoOriginal": 189.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gcsdbpfg1q.jpg",
+   "categoriaId": 60056,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 2569975,
+   "nome": "Esfoliante Corporal NativaSpa Ameixa Intensa 180g",
+   "sku": "95802",
+   "preco": 70,
+   "precoOriginal": 82.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mu9prnvvul.jpg",
+   "categoriaId": 60059,
+   "marcaId": 7,
+   "estoque": 2,
+   "kit": false
+  },
+  {
+   "id": 2653458,
+   "nome": "Combo Reconstrói Fios - 4 Itens",
+   "sku": "101104",
+   "preco": 230,
+   "precoOriginal": 261,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5a7wdnind1.jpg",
+   "categoriaId": 60064,
+   "marcaId": 5,
+   "estoque": 1,
+   "kit": true
+  },
+  {
    "id": 3630263,
    "nome": "Presente Kaiak Extremo",
    "sku": "456879",
@@ -163,7 +955,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pxb1gqojq9.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -1343,18 +2135,6 @@
    "kit": false
   },
   {
-   "id": 3456138,
-   "nome": "Spray Perfumado Para Cabelos Hadyia 50Ml",
-   "sku": "95166",
-   "preco": 129.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/3dwtsx7lv1.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3522371,
    "nome": "Mimo Deleite",
    "sku": "162347",
@@ -1376,42 +2156,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1460435,
-   "nome": "Body Splash Desodorante Colônia Dream Viagem Encantada 200ml",
-   "sku": "47908",
-   "preco": 120,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 3,
-   "kit": false
-  },
-  {
-   "id": 1471523,
-   "nome": "Body Splash Desodorante Colônia Dream Céu de Baunilha 200ml",
-   "sku": "76621",
-   "preco": 120,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l6n2hscvcc.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 3,
-   "kit": false
-  },
-  {
-   "id": 1471526,
-   "nome": "Body Splash Desodorante Colônia Dream Amor No Ar 200ml",
-   "sku": "48634",
-   "preco": 120,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7ao1sv6n7s.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
    "kit": false
   },
   {
@@ -1808,18 +2552,6 @@
    "categoriaId": 60064,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3456164,
-   "nome": "Óleo Elixir Acetinado Capilar Lily 50Ml",
-   "sku": "90502",
-   "preco": 110,
-   "precoOriginal": 129.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 2,
    "kit": false
   },
   {
@@ -2239,18 +2971,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/k9fu5o6jyj.jpg",
    "categoriaId": 60064,
    "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1474123,
-   "nome": "Creme de Banho Acetinado Lily 250ml",
-   "sku": "94515",
-   "preco": 104.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ti8wfg62tr.jpg",
-   "categoriaId": 60058,
-   "marcaId": 7,
    "estoque": 1,
    "kit": false
   },
@@ -2759,18 +3479,6 @@
    "kit": false
   },
   {
-   "id": 1474027,
-   "nome": "Refil Creme Acetinado Hidratante Desodorante Corporal Lily 200g",
-   "sku": "48062",
-   "preco": 100,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3420529,
    "nome": "Desodorante Antitranspirante Aerosol Men Clinical Ultra Protect 90G/150Ml",
    "sku": "47149",
@@ -2915,42 +3623,6 @@
    "kit": false
   },
   {
-   "id": 1461883,
-   "nome": "Floratta Flores Secretas Desodorante Colônia 75ml",
-   "sku": "48307",
-   "preco": 175,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2n75abi8v9.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 1722022,
-   "nome": "Floratta Romance de Verão Desodorante Colônia 75ml",
-   "sku": "58372",
-   "preco": 175,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uwr68aq0w0.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1461873,
-   "nome": "Floratta Gold Desodorante Colônia 75ml",
-   "sku": "48315",
-   "preco": 175,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fdsz56u89j.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 3078366,
    "nome": "Kit Lily L'or",
    "sku": "274568",
@@ -3011,30 +3683,6 @@
    "kit": false
   },
   {
-   "id": 1461902,
-   "nome": "Floratta My Blue Desodorante Colônia 75ml",
-   "sku": "52493",
-   "preco": 175,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/urezptc978.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 1461863,
-   "nome": "Floratta Rose Bouquet Desodorante Colônia 75ml",
-   "sku": "48296",
-   "preco": 139.9,
-   "precoOriginal": 175,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iawurawoso.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1461829,
    "nome": "Desodorante Body Spray Floratta Rose 100ml",
    "sku": "49025",
@@ -3059,54 +3707,6 @@
    "kit": false
   },
   {
-   "id": 1486852,
-   "nome": "FLORATTA ROSE SUCRÉE EAU DE PARFUM 75ML",
-   "sku": "88135",
-   "preco": 229.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/axynwqx55w.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 2051476,
-   "nome": "Floratta Red Blossom Desodorante Colônia 75Ml",
-   "sku": "58373",
-   "preco": 139.9,
-   "precoOriginal": 174.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/js0thtuz3o.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2135466,
-   "nome": "Body Spray Desodorante Floratta Red 100Ml",
-   "sku": "85483",
-   "preco": 38.9,
-   "precoOriginal": 52.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q3rhbhg1bb.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3393342,
-   "nome": "Hadiya Copiar link Adicionar aos favoritos Creme Hidratante Desodorante Corporal 200g",
-   "sku": "97183",
-   "preco": 144.9,
-   "precoOriginal": 189.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/prpew30d8j.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 2185939,
    "nome": "Hadiya Eau De Parfum 75Ml",
    "sku": "87951",
@@ -3116,30 +3716,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1512841,
-   "nome": "Coffee Woman Unique Floriental Gourmand Desodorante Colônia 100ml",
-   "sku": "49154",
-   "preco": 189.9,
-   "precoOriginal": 229.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/krr2bi0qhg.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1461522,
-   "nome": "Glamour Diva Desodorante Colônia 75ml",
-   "sku": "81108",
-   "preco": 199.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7iffbqk2nh.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
    "kit": false
   },
   {
@@ -3164,30 +3740,6 @@
    "categoriaId": 60056,
    "marcaId": 7,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1461564,
-   "nome": "Glamour Secrets Black Desodorante Colônia 75ml",
-   "sku": "74103",
-   "preco": 199.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/nue8wymqup.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1461572,
-   "nome": "Glamour Desodorante Colônia 75ml",
-   "sku": "74096",
-   "preco": 199.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j13lm913rv.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
    "kit": false
   },
   {
@@ -3227,90 +3779,6 @@
    "kit": false
   },
   {
-   "id": 2014318,
-   "nome": "Lily Eau De Parfum Nova Versão 30Ml",
-   "sku": "74722",
-   "preco": 189.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0mgsj24m6s.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1473619,
-   "nome": "Lily Eau de Parfum 75ml",
-   "sku": "89331",
-   "preco": 319.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/9v8n9is4jk.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1473606,
-   "nome": "Lily Lumière Eau de Parfum 75ml",
-   "sku": "77989",
-   "preco": 319.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eq0955s14y.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1473596,
-   "nome": "Love Lily Eau de Parfum 75ml",
-   "sku": "77517",
-   "preco": 319.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/7trsm8istg.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1473589,
-   "nome": "Lily Absolu Eau de Parfum 75ml",
-   "sku": "85699",
-   "preco": 284.9,
-   "precoOriginal": 319.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/h6qoz1oozi.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 3038031,
-   "nome": "Kit Presente Lily 20 Anos Edição Comemorativa (6 itens)",
-   "sku": "94650",
-   "preco": 699.9,
-   "precoOriginal": 719.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/okq4x13ch9.jpg",
-   "categoriaId": 60061,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3038257,
-   "nome": "Lily L’Or Elixir Eau De Parfum 75ml",
-   "sku": "94479",
-   "preco": 359.9,
-   "precoOriginal": null,
-   "foto": "https://revendi.s3.amazonaws.com/catalog/7/94479.jpg?v=87dd93ce5ef6",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
    "id": 1474197,
    "nome": "Sabonete em Barra Perfumado Lily 2x90g",
    "sku": "88911",
@@ -3330,30 +3798,6 @@
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y5va2zkn5s.jpg",
    "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1474117,
-   "nome": "Shampoo Acetinado Lily 250ml",
-   "sku": "87920",
-   "preco": 64.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/vj78uml69f.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1474047,
-   "nome": "Refil Creme Acetinado Hidratante Desodorante Corporal Lily Lumière 250g",
-   "sku": "80849",
-   "preco": 99.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pr5sjuxznm.jpg",
-   "categoriaId": 60056,
    "marcaId": 7,
    "estoque": 0,
    "kit": false
@@ -3383,42 +3827,6 @@
    "kit": false
   },
   {
-   "id": 3038151,
-   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily L’Or Elixir 200g",
-   "sku": "86809",
-   "preco": 169.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qc7cw2e787.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 3,
-   "kit": false
-  },
-  {
-   "id": 1473423,
-   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily 250g",
-   "sku": "88203",
-   "preco": 149.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fpm6jq2j1w.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 4,
-   "kit": false
-  },
-  {
-   "id": 1473402,
-   "nome": "Creme Acetinado Hidratante Desodorante Corporal Leau de Lily Soleil 250g",
-   "sku": "89446",
-   "preco": 129.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8rsudrwsns.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 1461668,
    "nome": "Creme Desodorante Hidratante Corporal Liz 250g",
    "sku": "77183",
@@ -3428,42 +3836,6 @@
    "categoriaId": 60056,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 3153126,
-   "nome": "Liz Flora Desodorante Colônia 100ml",
-   "sku": "59466",
-   "preco": 174.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/q5et1mh6yn.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1990878,
-   "nome": "Liz D’Essence Desodorante Colônia 100Ml",
-   "sku": "88895",
-   "preco": 174.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/tgere3n8dv.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 1510382,
-   "nome": "Liz Aura Desodorante Colônia 100ml",
-   "sku": "86990",
-   "preco": 174.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/j8oz6nxpde.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -3740,18 +4112,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 6,
-   "kit": false
-  },
-  {
-   "id": 1461948,
-   "nome": "Arbo Desodorante Colônia 100ml",
-   "sku": "74438",
-   "preco": 184.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/i2jwe07jeg.jpg",
-   "categoriaId": 60053,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -6239,18 +6599,6 @@
    "kit": true
   },
   {
-   "id": 2779918,
-   "nome": "Coffee Woman Duo Oriental Amadeirado Desodorante Colônia 100ml",
-   "sku": "49250",
-   "preco": 229.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/2udu75s22g.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 3181508,
    "nome": "Quasar Vision Desodorante Colônia 100ml",
    "sku": "50662",
@@ -6897,18 +7245,6 @@
    "marcaId": 5,
    "estoque": 0,
    "kit": true
-  },
-  {
-   "id": 1461603,
-   "nome": "Liz Desodorante Colônia 100ml",
-   "sku": "76700",
-   "preco": 174.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/m26jsoufxf.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
   },
   {
    "id": 3117928,
@@ -8648,18 +8984,6 @@
    "categoriaId": 60055,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1512803,
-   "nome": "Sophie Like Colônia Infantil 100ml",
-   "sku": "70669",
-   "preco": 100,
-   "precoOriginal": 119.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/s5sarh7ka8.jpg",
-   "categoriaId": 60055,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -11207,18 +11531,6 @@
    "kit": false
   },
   {
-   "id": 1474186,
-   "nome": "Splash Desodorante Colônia Lily 200ml",
-   "sku": "84182",
-   "preco": 125,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ltfwfugo8g.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 4,
-   "kit": false
-  },
-  {
    "id": 1939453,
    "nome": "Sabonete em barra puro vegetal cereja negra e praliné - Caixa com 5 unidades de 90 g cada",
    "sku": "174494",
@@ -12537,18 +12849,6 @@
    "marcaId": null,
    "estoque": 1,
    "kit": false
-  },
-  {
-   "id": 2653458,
-   "nome": "Combo Reconstrói Fios - 4 Itens",
-   "sku": "101104",
-   "preco": 220,
-   "precoOriginal": 261,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5a7wdnind1.jpg",
-   "categoriaId": 60064,
-   "marcaId": 5,
-   "estoque": 1,
-   "kit": true
   },
   {
    "id": 2653337,
@@ -13988,18 +14288,6 @@
    "categoriaId": 60057,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 2569975,
-   "nome": "Esfoliante Corporal NativaSpa Ameixa Intensa 180g",
-   "sku": "95802",
-   "preco": 82.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/mu9prnvvul.jpg",
-   "categoriaId": 60059,
-   "marcaId": 7,
-   "estoque": 2,
    "kit": false
   },
   {
@@ -15671,54 +15959,6 @@
    "kit": false
   },
   {
-   "id": 1473358,
-   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily Lumière 250g",
-   "sku": "77990",
-   "preco": 149.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ow9kyk5ssz.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 1473412,
-   "nome": "Creme Acetinado Hidratante Desodorante Corporal Lily Cashmere 250g",
-   "sku": "85239",
-   "preco": 149.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x3htvqj2ux.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
-   "id": 1473387,
-   "nome": "Creme Acetinado Desodorante Hidratante Corporal Love Lily 250g",
-   "sku": "48058",
-   "preco": 149.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/uams8ss4gr.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1473372,
-   "nome": "Creme Acetinado Desodorante Hidratante Corporal Lily Absolu 250g",
-   "sku": "77685",
-   "preco": 149.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iwkrxr3wtx.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1926051,
    "nome": "Condicionador Suave Boti Baby 400Ml",
    "sku": "51803",
@@ -15740,18 +15980,6 @@
    "categoriaId": 60055,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1633908,
-   "nome": "Coffee Woman Addictive Oriental Frutal Desodorante Colônia 100Ml",
-   "sku": "81384",
-   "preco": 229,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/r96uyz0de.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -15799,7 +16027,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qldyx6za33.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 2,
+   "estoque": 1,
    "kit": false
   },
   {
@@ -17471,18 +17699,6 @@
    "kit": false
   },
   {
-   "id": 1456377,
-   "nome": "Coffee Woman Seduction Desodorante Colônia 100ml",
-   "sku": "48139",
-   "preco": 190,
-   "precoOriginal": 220,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pyuvy1a43.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 1471538,
    "nome": "Body Splash Desodorante Colônia Nativa Spa Cereja Rouge 200ml",
    "sku": "58135",
@@ -17515,18 +17731,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/55qojmj9uj.jpg",
    "categoriaId": 60054,
    "marcaId": 57,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1969630,
-   "nome": "L'Eau De Lily Desodorante Colônia 75Ml",
-   "sku": "83971",
-   "preco": 220,
-   "precoOriginal": 230,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5sq2ym4jva.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
    "estoque": 0,
    "kit": false
   },
@@ -18749,18 +18953,6 @@
    "preco": 190,
    "precoOriginal": 243,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/737bnnka0g.jpg",
-   "categoriaId": 81862,
-   "marcaId": 8959,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 2237421,
-   "nome": "GARGANTILHA FORMADA POR CORRENTE DE ELO",
-   "sku": "532420",
-   "preco": 350,
-   "precoOriginal": 370,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/iv57axy8lv.jpg",
    "categoriaId": 81862,
    "marcaId": 8959,
    "estoque": 1,
@@ -21983,30 +22175,6 @@
    "kit": true
   },
   {
-   "id": 1782052,
-   "nome": "Floratta Rose Desodorante Colônia 75ml",
-   "sku": "48313",
-   "preco": 175,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8k97hp2tiv.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1461885,
-   "nome": "Floratta Red Desodorante Colônia 75Ml",
-   "sku": "48303",
-   "preco": 175,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/jzzot54mtx.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 5,
-   "kit": false
-  },
-  {
    "id": 1461869,
    "nome": "Floratta Cerejeira Em Flor Desodorante Colônia 75Ml",
    "sku": "48142",
@@ -22016,30 +22184,6 @@
    "categoriaId": 60054,
    "marcaId": 7,
    "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1461890,
-   "nome": "Floratta Blue Desodorante Colônia 75ml",
-   "sku": "48310",
-   "preco": 175,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/y4jincmeaz.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1722050,
-   "nome": "Creme Hidratante Desodorante Corporal Floratta Rose 200Ml",
-   "sku": "48646",
-   "preco": 69.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/clsgb6cbwf.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 3,
    "kit": false
   },
   {
@@ -23243,18 +23387,6 @@
    "kit": false
   },
   {
-   "id": 1456361,
-   "nome": "Floratta Red Passion Eau De Parfum 75ml",
-   "sku": "87896",
-   "preco": 230,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/awdkibsuve.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
-  },
-  {
    "id": 1512420,
    "nome": "Colônia Homem-Aranha 150ml",
    "sku": "219311",
@@ -23507,18 +23639,6 @@
    "kit": false
   },
   {
-   "id": 1894704,
-   "nome": "Condicionador Acetinado Lily 250ml",
-   "sku": "87918",
-   "preco": 69.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/qjrr6e3p1c.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 1931820,
    "nome": "Gel Creme Facial Hidratante Matificante",
    "sku": "136027",
@@ -23648,18 +23768,6 @@
    "categoriaId": 60056,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1925720,
-   "nome": "Creme Intenso Hidratante Desodorante Corporal Floratta Red Passion 200G",
-   "sku": "94966",
-   "preco": 119.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/8ugkmwp913.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 4,
    "kit": false
   },
   {
@@ -24535,7 +24643,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/pvrq733hwa.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -25811,18 +25919,6 @@
    "kit": false
   },
   {
-   "id": 1678397,
-   "nome": "Refil Creme Acetinado Desodorante Hidratante Corporal Lily Absolu 250G",
-   "sku": "77689",
-   "preco": 99.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/5zma7h1cyn.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 1762914,
    "nome": "Presente Biografia Encontros Masculino",
    "sku": "202013",
@@ -25833,18 +25929,6 @@
    "marcaId": 1,
    "estoque": 0,
    "kit": true
-  },
-  {
-   "id": 1760826,
-   "nome": "Geléia Iluminadora Corporal Lily Glow 250G",
-   "sku": "33427",
-   "preco": 189.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/gcsdbpfg1q.jpg",
-   "categoriaId": 60056,
-   "marcaId": 7,
-   "estoque": 2,
-   "kit": false
   },
   {
    "id": 1760728,
@@ -26131,18 +26215,6 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d94gqjz7f3.jpg",
    "categoriaId": 60064,
    "marcaId": 222,
-   "estoque": 1,
-   "kit": false
-  },
-  {
-   "id": 1722139,
-   "nome": "Floratta Fleur D`Éclipse Eau De Parfum 75ml",
-   "sku": "52507",
-   "preco": 229.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/f3l0o14dbi.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
    "estoque": 1,
    "kit": false
   },
@@ -27971,18 +28043,6 @@
    "kit": false
   },
   {
-   "id": 1479708,
-   "nome": "Deo parfum essencial oud masculino",
-   "sku": "76424",
-   "preco": 200,
-   "precoOriginal": 289.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/0fvebgcaui.jpg",
-   "categoriaId": 60053,
-   "marcaId": 1,
-   "estoque": 1,
-   "kit": false
-  },
-  {
    "id": 1577620,
    "nome": "Desodorante antitranspirante em creme tododia sem perfume",
    "sku": "96515",
@@ -28157,18 +28217,6 @@
    "preco": 37.9,
    "precoOriginal": null,
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/1jendrjf6y.jpg",
-   "categoriaId": 60064,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1571926,
-   "nome": "Shampoo Match Nutrição Profunda 300Ml",
-   "sku": "90704",
-   "preco": 35.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6lp0t1m3cu.jpg",
    "categoriaId": 60064,
    "marcaId": 7,
    "estoque": 0,
@@ -29267,18 +29315,6 @@
    "kit": false
   },
   {
-   "id": 1513207,
-   "nome": "Refil Glamour Desodorante Colônia 75ml",
-   "sku": "84255",
-   "preco": 139.9,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b2ewq8lptj.jpg",
-   "categoriaId": 60054,
-   "marcaId": 7,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 1512975,
    "nome": "Desodorante Antitranspirante Aerosol Coffee Woman Seduction 75G/125Ml",
    "sku": "48780",
@@ -29288,18 +29324,6 @@
    "categoriaId": 60308,
    "marcaId": 7,
    "estoque": 0,
-   "kit": false
-  },
-  {
-   "id": 1512817,
-   "nome": "Sophie Hello Colônia Infantil 100ml",
-   "sku": "70668",
-   "preco": 95,
-   "precoOriginal": 119.9,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/u2d9p3rf1v.jpg",
-   "categoriaId": 60055,
-   "marcaId": 7,
-   "estoque": 1,
    "kit": false
   },
   {
@@ -32783,18 +32807,6 @@
    "kit": false
   },
   {
-   "id": 1473711,
-   "nome": "Desodorante Antitranspirante Aerosol Lily 75g/125ml",
-   "sku": "48696",
-   "preco": 39.99,
-   "precoOriginal": null,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/t4k17zcftp.jpg",
-   "categoriaId": 60308,
-   "marcaId": 7,
-   "estoque": 3,
-   "kit": false
-  },
-  {
    "id": 1471479,
    "nome": "Desodorante colônia frescor maracujá natureza dos sonhos feminino",
    "sku": "222447",
@@ -34502,7 +34514,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/awdkibsuve.jpg"
    ],
-   "atualizadoEm": "2026-06-23T14:38:24.731Z"
+   "atualizadoEm": "2026-12-31T19:08:22.148Z"
   },
   "1456371": {
    "descricao": "Confira o Coffee Woman Duo Desodorante Colônia de O Boticário, com fragrância suave e em perfeita harmonia com você. Compre online!",
@@ -34516,7 +34528,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/pyuvy1a43.jpg"
    ],
-   "atualizadoEm": "2026-08-05T05:09:31.164Z"
+   "atualizadoEm": "2026-12-31T18:51:39.517Z"
   },
   "1456385": {
    "descricao": "Coffee Woman Sense quer que você reviva o frio na barriga do primeiro encontro com aquela pessoa especial. Essa fragrância Oriental Especiada desperta a vontade de continuar cheirando a pele.\n\nCoffee Woman Sense é uma fragrância feminina que traz uma receita envolvente, que combina notas florais de Pétala de Rosa, com o exclusivo Acorde Ativador do Desejo. Esse Acorde, que tem nuances amadeiradas e um toque sedutor de Café Caramelizado, é comprovado cientificamente por aguçar os sentidos.\n\nCoffee Sense acredita que num relacionamento, sempre há pele para novas descobertas.\n\nPara você ou para dar de presente para alguém especial, Coffee Woman Sense ressalta a sedução e o magnetismo.\n\nNenhum produto do Grupo Boticário é testado em animais.\n\nFamília Olfativa: Oriental Especiado Frutal",
@@ -34649,7 +34661,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg"
    ],
-   "atualizadoEm": "2026-12-15T14:01:00.919Z"
+   "atualizadoEm": "2026-12-31T17:19:38.877Z"
   },
   "1460502": {
    "descricao": "o Desodorante Colônia Humor a Dois Masculino é uma fragrância envolvente e descontraída, perfeita para homens que apreciam o lado divertido da vida. com notas frescas e amadeiradas, este perfume é ideal para usar em momentos a dois, proporcionando um toque de irreverência e charme.",
@@ -34768,7 +34780,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/7iffbqk2nh.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:09:31.629Z"
+   "atualizadoEm": "2026-12-31T18:16:14.982Z"
   },
   "1461535": {
    "descricao": "A fragrância icônica de Una Blush em uma edição especial com embalagem colecionável.inspirado no elegante retorno do brilho à maquiagem e perfumaria, o Deo Parfum Una Blush traz a sofisticação da flor de laranjeira e um toque único do breu branco, resina amazônica natural da biodiversidade brasileira. uma fragrância marcante ideal para ocasiões especiais.",
@@ -34789,14 +34801,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/nue8wymqup.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:07:44.424Z"
+   "atualizadoEm": "2026-12-31T18:13:36.474Z"
   },
   "1461572": {
    "descricao": "A fragrância feminina de Glamour com notas florais levemente adocicadas v te dar um toque a mais de charme.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/j13lm913rv.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:06:20.180Z"
+   "atualizadoEm": "2026-12-31T18:07:34.663Z"
   },
   "1461585": {
    "descricao": "Una a sofisticação do brilho ao infinito das cores.Una Infinito é a fragrância inspirada nas misteriosas combinações da Galáxia, essa fragrância carrega consigo uma explosão de brilho criada pela combinação da cremosa ameixa negra à notas amadeiradas e cítricas. intenso e adocicado para combinar com o look da sua maquiagem da Coleção Infinito.",
@@ -34817,7 +34829,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/m26jsoufxf.jpg"
    ],
-   "atualizadoEm": "2026-11-02T17:49:10.718Z"
+   "atualizadoEm": "2026-12-31T18:33:30.319Z"
   },
   "1461607": {
    "descricao": "Inspirado na autoconfiança da Peônia, Magnific Pink Peônia é um Floral Gourmand viciante e sedutor.",
@@ -35027,7 +35039,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/iawurawoso.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:53:26.111Z"
+   "atualizadoEm": "2026-12-31T19:26:42.574Z"
   },
   "1461869": {
    "descricao": "A fragrância delicada e apaixonante para a mulher que acredita que cada momento da vida pode ser renovado.",
@@ -35041,14 +35053,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/fdsz56u89j.jpg"
    ],
-   "atualizadoEm": "2026-12-04T15:21:00.159Z"
+   "atualizadoEm": "2026-12-31T19:38:03.305Z"
   },
   "1461883": {
    "descricao": "Floratta Flores Secretas é ideal para encher os dias da mulher romântica com uma fragrância mega delicada.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/2n75abi8v9.jpg"
    ],
-   "atualizadoEm": "2026-12-04T15:22:14.243Z"
+   "atualizadoEm": "2026-12-31T19:42:08.056Z"
   },
   "1461884": {
    "descricao": "Fragrância feminina delicada e marcante da família olfativa Chipre Floral Ambarado. Um verdadeiro convite para dizer sim à simplicidade do amor! Compre Online!",
@@ -35062,14 +35074,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/jzzot54mtx.jpg"
    ],
-   "atualizadoEm": "2026-06-30T01:31:29.973Z"
+   "atualizadoEm": "2026-12-31T19:20:03.012Z"
   },
   "1461890": {
    "descricao": "O clássico Desodorante Colônia Floratta Blue combina Floral e Musk, despertando leveza, conforto e romantismo.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/y4jincmeaz.jpg"
    ],
-   "atualizadoEm": "2026-06-30T01:30:48.433Z"
+   "atualizadoEm": "2026-12-31T17:45:33.412Z"
   },
   "1461895": {
    "descricao": "sinta o choque ultragelado que impulsiona.\n\n• frescor e bem estar de uma Perfumaria Kaiak\n\n• combinação de anis, notas aquosas, estoraque, jasmim e lavanda\n\n• para todos os momentos\n\n• embalagem feita de material reciclado.",
@@ -35083,7 +35095,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/urezptc978.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:56:54.631Z"
+   "atualizadoEm": "2026-12-31T19:33:03.956Z"
   },
   "1461918": {
    "descricao": "O creme desodorante Hidratante refrescante kaiak aventura é um convite para sentir a refrescância de um mergulho.  Fórmula cremosa e ingredientes mentolados.",
@@ -35153,7 +35165,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/i2jwe07jeg.jpg"
    ],
-   "atualizadoEm": "2026-12-02T01:04:39.936Z"
+   "atualizadoEm": "2026-12-31T17:09:34.211Z"
   },
   "1461949": {
    "descricao": "Um eau de parfum masculino que nasce a partir do dna de zaad, em uma aventura pela intensidade olfativa.",
@@ -35846,14 +35858,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/l6n2hscvcc.jpg"
    ],
-   "atualizadoEm": "2026-12-15T14:00:52.383Z"
+   "atualizadoEm": "2026-12-31T17:18:40.966Z"
   },
   "1471526": {
    "descricao": "Sinta o amor no ar o dia todo com a fragrância floral amadeirada confortável e suave de Dream Body Splash.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/7ao1sv6n7s.jpg"
    ],
-   "atualizadoEm": "2026-12-15T14:00:43.682Z"
+   "atualizadoEm": "2026-12-31T17:17:16.883Z"
   },
   "1471538": {
    "descricao": "Body Splash para o dia a dia com fragrância instigante e indulgente, com o exclusivo acorde sexy cherry.",
@@ -35909,14 +35921,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ow9kyk5ssz.jpg"
    ],
-   "atualizadoEm": "2026-08-17T17:00:44.861Z"
+   "atualizadoEm": "2026-12-31T17:30:24.158Z"
   },
   "1473372": {
    "descricao": "Seu creme favorito com a fragrância que você ama em uma embalagem linda e com os benefícios de sempre.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/iwkrxr3wtx.jpg"
    ],
-   "atualizadoEm": "2026-08-17T16:56:52.941Z"
+   "atualizadoEm": "2026-12-31T17:30:54.746Z"
   },
   "1473380": {
    "descricao": "Com a perfumação de Lily Gardénia, este creme com textura acetinada deixa a sua pele macia e desodorizada.",
@@ -35930,63 +35942,63 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/uams8ss4gr.jpg"
    ],
-   "atualizadoEm": "2026-08-17T16:57:19.224Z"
+   "atualizadoEm": "2026-12-31T17:29:57.976Z"
   },
   "1473402": {
    "descricao": "Textura aveludada e sofisticada com a mesma fragrância do EDT L’euau de Lily Soleil , deixando a pele macia e perfumada.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/8rsudrwsns.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:40:12.219Z"
+   "atualizadoEm": "2026-12-31T17:33:53.486Z"
   },
   "1473412": {
    "descricao": "O toque acetinado e único de Lily agora em uma versão marcante e envolvente com fragrância Luly Cashmere.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/x3htvqj2ux.jpg"
    ],
-   "atualizadoEm": "2026-08-17T16:59:36.897Z"
+   "atualizadoEm": "2026-12-31T17:29:16.560Z"
   },
   "1473423": {
    "descricao": "Seu hidratante preferido em nova textura e embalagem sofisticada, para envolver sua pele todos os dias. Compre online e receba rápido!",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/fpm6jq2j1w.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:43:26.228Z"
+   "atualizadoEm": "2026-12-31T17:28:32.035Z"
   },
   "1473589": {
    "descricao": "Absolutamente apaixonante, a fragrância feminina Floriental Frutal traz a delicadeza e intensidade do Lírio de Grasse.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/h6qoz1oozi.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:58:13.700Z"
+   "atualizadoEm": "2026-12-31T17:51:03.656Z"
   },
   "1473596": {
    "descricao": "Fragrância feminina Floriental Rosa com a sofisticação do Lírio e a presença do exclusivo acorde Grand Rose.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/7trsm8istg.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:00:04.638Z"
+   "atualizadoEm": "2026-12-31T17:50:16.845Z"
   },
   "1473606": {
    "descricao": "Conheça Lily Lumiére, fragrância marcante, feminina e floral de alta fixação, e ilumine sua melhor versão.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/eq0955s14y.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:00:44.507Z"
+   "atualizadoEm": "2026-12-31T17:49:38.163Z"
   },
   "1473619": {
    "descricao": "Fragrância feminina romântica que traz o encanto dos Lírios em uma nova embalagem cheia de sofisticação.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/9v8n9is4jk.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:01:39.425Z"
+   "atualizadoEm": "2026-12-31T17:47:19.435Z"
   },
   "1473711": {
    "descricao": "O Desodorante Antitranspirante Aerosol Lily oferece proteção e mantém sua pele intensamente perfumada.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/t4k17zcftp.jpg"
    ],
-   "atualizadoEm": "2026-04-06T19:10:22.673Z"
+   "atualizadoEm": "2026-12-31T17:58:23.599Z"
   },
   "1473738": {
    "descricao": "Mantém a pele perfumada por até 24h e a protege as axilas contra o mau odor da transpiração por até 48h.",
@@ -36056,7 +36068,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/kn0yd90bzs.jpg"
    ],
-   "atualizadoEm": "2026-12-04T17:40:32.696Z"
+   "atualizadoEm": "2026-12-31T17:35:41.039Z"
   },
   "1474037": {
    "descricao": "sua pele restaurada e hidratada por até 72 horas.\n\n• novo Natura Ekos Andiroba, mesma fragrância e textura, mais potência para a sua pele\n\n• versão refil mais econômica e sustentável\n\n• 70% afirmam aliviar a sensação de cansaço no corpo*\n\n• 55% afirmam aliviar a sensação de inchaço no corpo*\n\n• pele mais nutrida e com aspecto saudável\n\n• textura cremosa e rápida absorção\n\n• proporciona um ritual de cuidado e bem estar prazeroso\n\n• rica em óleo bruto de andiroba\n\n• perfuma a pele com notas verdes e frescas\n\n*estudo realizado com 120 consumidores após 7 dias de uso do produto.\n\nvocê poderá receber o produto com a embalagem antiga, mediante disponibilidade de estoque.",
@@ -36077,7 +36089,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/pr5sjuxznm.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:47:10.616Z"
+   "atualizadoEm": "2026-12-31T17:38:50.951Z"
   },
   "1474051": {
    "descricao": "Com a perfumação de Lily Gardénia, este refil vem com o creme com textura acetinada e sua fragrância favorita.",
@@ -36091,14 +36103,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/vj78uml69f.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:50:42.483Z"
+   "atualizadoEm": "2026-12-31T17:23:33.533Z"
   },
   "1474123": {
    "descricao": "O creme com toque acetinado de Lily entrega, além de hidratação, perfumação e autocuidado durante o banho.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ti8wfg62tr.jpg"
    ],
-   "atualizadoEm": "2026-12-11T14:56:52.018Z"
+   "atualizadoEm": "2026-12-31T17:46:08.507Z"
   },
   "1474140": {
    "descricao": "Com proteção térmica, este sérum entrega 2x mais brilho e perfumação por até 8 horas, com toque acetinado.",
@@ -36119,7 +36131,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/ltfwfugo8g.jpg"
    ],
-   "atualizadoEm": "2026-09-21T22:26:34.142Z"
+   "atualizadoEm": "2026-12-31T18:00:05.179Z"
   },
   "1474197": {
    "descricao": "Sabonete decorado com sofisticação com a clássica fragrância Lily. Ideal para presentear ou se presentear.",
@@ -37120,7 +37132,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/0fvebgcaui.jpg"
    ],
-   "atualizadoEm": "2026-04-23T19:41:50.181Z"
+   "atualizadoEm": "2026-12-31T14:38:42.676Z"
   },
   "1479730": {
    "descricao": "Essencial Exclusivo Masculino é uma fragrância que combina sofisticação e intensidade. com notas amadeiradas e especiadas, é perfeito para o homem que busca uma presença marcante e distinta. ideal para ocasiões especiais e para o dia a dia.",
@@ -37610,7 +37622,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/axynwqx55w.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:49:22.705Z"
+   "atualizadoEm": "2026-12-31T19:24:42.107Z"
   },
   "1486889": {
    "descricao": "Creme corporal com textura cremosa e hidratação intensa que mantém a pele perfumada com fragrância da linha.",
@@ -38961,7 +38973,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/j8oz6nxpde.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:33:57.518Z"
+   "atualizadoEm": "2026-12-31T18:30:12.631Z"
   },
   "1510402": {
    "descricao": "Hidratação, perfumação e cuidados com a pele do corpo inteiro com um cheirinho de pêssego inesquecível.",
@@ -39115,21 +39127,21 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/s5sarh7ka8.jpg"
    ],
-   "atualizadoEm": "2026-10-14T19:00:24.582Z"
+   "atualizadoEm": "2026-12-31T13:57:28.330Z"
   },
   "1512817": {
    "descricao": "",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/u2d9p3rf1v.jpg"
    ],
-   "atualizadoEm": "2026-04-13T20:44:09.522Z"
+   "atualizadoEm": "2026-12-31T13:57:50.029Z"
   },
   "1512841": {
    "descricao": "",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/krr2bi0qhg.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:42:35.395Z"
+   "atualizadoEm": "2026-12-31T18:40:12.504Z"
   },
   "1512975": {
    "descricao": "",
@@ -39150,7 +39162,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/b2ewq8lptj.jpg"
    ],
-   "atualizadoEm": "2026-04-13T21:17:38.703Z"
+   "atualizadoEm": "2026-12-31T18:08:42.392Z"
   },
   "1513221": {
    "descricao": "",
@@ -40235,7 +40247,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/6lp0t1m3cu.jpg"
    ],
-   "atualizadoEm": "2026-04-22T19:52:17.231Z"
+   "atualizadoEm": "2026-12-31T17:14:42.016Z"
   },
   "1571933": {
    "descricao": "Entrega 3x mais brilho, 10x menos frizz e redução das pontas duplas, tudo isso com absorção imediata.",
@@ -40788,7 +40800,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/r96uyz0de.jpg"
    ],
-   "atualizadoEm": "2026-08-17T16:52:09.584Z"
+   "atualizadoEm": "2026-12-31T18:50:02.551Z"
   },
   "1633913": {
    "descricao": "Marcante, equilibra o frescor do Cardamomo, com o dulçor viciante do Âmbar e do café, a estrela da criação.",
@@ -41040,7 +41052,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/5zma7h1cyn.jpg"
    ],
-   "atualizadoEm": "2026-05-23T15:48:16.882Z"
+   "atualizadoEm": "2026-12-31T17:41:11.961Z"
   },
   "1678414": {
    "descricao": "Refil de Malbec, com a mesma fragrância masculina inesquecível e ideal para o homem sedutor e marcante.",
@@ -41677,14 +41689,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/uwr68aq0w0.jpg"
    ],
-   "atualizadoEm": "2026-12-04T15:21:41.018Z"
+   "atualizadoEm": "2026-12-31T19:41:19.542Z"
   },
   "1722050": {
    "descricao": "O Creme Hidratante Desodorante Corporal Floratta Rose oferece hidratação e envolve a pele com delicadeza.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/clsgb6cbwf.jpg"
    ],
-   "atualizadoEm": "2026-06-30T01:30:28.723Z"
+   "atualizadoEm": "2026-12-31T19:22:53.853Z"
   },
   "1722065": {
    "descricao": "O creme da vaquinha em uma versão muito mais chocolatuda textura cremosa, indulgente e em edição limitada!",
@@ -41719,7 +41731,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/f3l0o14dbi.jpg"
    ],
-   "atualizadoEm": "2026-05-18T15:59:24.745Z"
+   "atualizadoEm": "2026-12-31T19:21:24.574Z"
   },
   "1722187": {
    "descricao": "Limpeza eficaz para corpo e cabelos com a mesma fragrância oriental icônica de Iconique 001. Deixe-se envolver!",
@@ -41922,7 +41934,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/gcsdbpfg1q.jpg"
    ],
-   "atualizadoEm": "2026-05-22T20:48:59.007Z"
+   "atualizadoEm": "2026-12-31T13:56:26.169Z"
   },
   "1760884": {
    "descricao": "O Sabonete em Barra Corporal Cuide-se Bem Deleite Especial vem com o cheirinho mais amado de Deleite agora em um novo formato, em edição especial!\n\nAproveite o seu momento relaxante do banho com esse sabonete em barra que, além de lindo e superfofo, vai te deixar com um cheirinho envolvente e cremoso.\n\n-Espuma cremosa;\n\n-Pele macia e aveludada;\n\n-Limpa delicadamente sem ressecar a pele;\n\nCom 97% ingredientes de origem natural** e embalagem com papel reciclado, este sabonete corporal Cuide-se Bem é um verdadeiro mimo para aqueles dias em que você só quer se sentir envolvido por doces momentos!\n\nSOBRE DELEITE CHOCOLATUDO\n\nEm edição limitada, a linha Deleite Chocolatudo é para você aproveitar o cheirinho doce do chocolate* e o cuidado que merece. Um verdadeiro mimo para aqueles dias em que você só quer se sentir envolvido por doces momentos!\n\nNenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free. Produto vegano.\n\n**Cálculo de ingredientes de origem natural baseado na ISO 16128.",
@@ -41978,7 +41990,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/8k97hp2tiv.jpg"
    ],
-   "atualizadoEm": "2026-06-30T01:32:15.113Z"
+   "atualizadoEm": "2026-12-31T19:25:39.409Z"
   },
   "1782066": {
    "descricao": "Gloss labial com cheirinho de uva que desliza confortavelmente e deixa os lábios bonitos e macios.",
@@ -43376,7 +43388,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/qjrr6e3p1c.jpg"
    ],
-   "atualizadoEm": "2026-06-17T20:03:19.414Z"
+   "atualizadoEm": "2026-12-31T17:24:13.348Z"
   },
   "1894722": {
    "descricao": "Toque aveludado e perfumação intensa com o calor da baunilha. Um ritual de prazer sensorial para sua pele.",
@@ -43542,7 +43554,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/8ugkmwp913.jpg"
    ],
-   "atualizadoEm": "2026-06-16T19:37:51.978Z"
+   "atualizadoEm": "2026-12-31T19:10:28.033Z"
   },
   "1925902": {
    "descricao": "O código para você se abrir ao prazer, sem julgamentos!Ideal para mulheres que querem descobrir e a explorar a sensualidade à flor da pele, o Creme Aveludado Hidratante Desodorante Corporal Her Code contém fórmula de rápida absorção formando um filme protetor que nutre intensamente a pele, deixando-a macia, aveludada, desodorizada e perfumada. Uma ótima opção de presente para mulher!-Mesma fragrância Her Code;-Hidrata por 48 horas;-Textura densa e sofisticada; -Deixa a pele macia e ultra perfumada.Com o acorde olfativo Código Secreto, traz uma combinação de ingredientes únicos e instigantes que despertam prazer, sensualidade e mistério. Um efeito licoroso e inebriante combinado à indulgência das Frutas Vermelhas, com a sofisticação do Jasmim, envelopado com notas de Sândalo. Família Olfativa: Amadeirado Frutal,Her code. O prazer é feminino. O prazer é todo seu.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
@@ -43913,7 +43925,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/5sq2ym4jva.jpg"
    ],
-   "atualizadoEm": "2026-08-05T05:02:27.740Z"
+   "atualizadoEm": "2026-12-31T18:02:52.797Z"
   },
   "1969675": {
    "descricao": "Leve e versátil, o Nécessaire Rosa Cuide-se Bem é puro charme, enquanto organiza e protege seus objetos. Com design moderno, a parte externa é aquele rosa delicado da linha Cuide-se Bem Deleite, e a parte interna, o azul confortável da linha Cuide-se em Nuvem.Em um tamanho ideal para levar os seus itens de corpo e banho de Cuide-se Bem o Boticário, vem com bolsos interno e externo para organização.Super funcional, combina com tudo! O item ideal para complementar um presente ou presentear!Dimensões: 25 x6x18,5 cmMATERIAL DE COMPOSIÇÃO: Poliuretano, Acetato de Vinila, Poliéster, Nylon, Liga de zinco, Borracha.MODO DE LIMPEZA: Limpar com pano úmido e secar à sombra.*Os itens que acompanham o nécessaire na imagem são ilustrativos, sendo vendidos separadamente.",
@@ -44074,7 +44086,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/tgere3n8dv.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:34:06.192Z"
+   "atualizadoEm": "2026-12-31T18:36:12.484Z"
   },
   "1990931": {
    "descricao": "Cada mulher é feita de camadas de experiências que somam brilho, força e beleza. Através do momento do autocuidado, o Creme Hidratante Desodorante Corporal Liz D’essence celebra o brilho da sua trajetória através de uma hidratação potente para a sua pele.Quais são os benefícios do Creme Hidratante Desodorante Corporal Liz D’essence?• Mesma fragrância do desodorante colônia• Textura leve e de rápida absorção• Não deixa a pele pegajosaQual a pirâmide olfativa da fragrância?Fragrância feminina com especiarias, a saída apresenta um Blend de pimentas adocicadas que confere uma vibração quente e levemente picante, harmonizada com a Raiz de angélica. O coração da fragrância revela a sofisticação da Base Delaire Íris Nobre, que preserva a faceta exclusiva e elegante da flor, unida à luminosidade cítrica-floral da Flor de laranjeira. O fundo é estruturado com a Base Delaire Mousse de Saxe, complementada pela cremosidade da Baunilha e a profundidade amadeirada do Patchouli.Liz D'Essence: reconheça a sua essência e honre o brilho da sua trajetória! Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
@@ -44368,7 +44380,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/0mgsj24m6s.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:01:51.402Z"
+   "atualizadoEm": "2026-12-31T17:54:52.034Z"
   },
   "2022635": {
    "descricao": "",
@@ -44655,7 +44667,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/js0thtuz3o.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:47:25.695Z"
+   "atualizadoEm": "2026-12-31T19:19:04.841Z"
   },
   "2051490": {
    "descricao": "Já pensou em manter sua pele hidratada o tempo todo com seu creme preferido sempre à sua disposição? O Refil Loção Desodorante Hidratante Cuide-se Bem Nuvem traz uma nova volumetria para tornar seu autocuidado mais prático aonde você for!Com ativos mais hidratantes, o hidratante desodorante corporal da linha Nuvem entrega hidratação para uma pele bem tratada e bem resolvida.Esta loção corporal tem textura leve e toque aveludado com Manteiga de Karité e Glicerol, cuidando da sua pele enquanto a mantém perfumada com a fragrância fresca de Cuide-se Bem Nuvem. Confira mais benefícios:-Pele macia, perfumada e desodorizada;-Rápida absorção;-48h de hidratação; -Vegano;-Livre de parabenos, silicones e petrolatos.Com 95,2% de ingredientes naturais, este item também traz 69% menos plástico em relação ao frasco original, oferecendo uma opção de hidratação prática e sustentável.O Refil Loção Desodorante Hidratante Cuide-se Bem Nuvem é ideal para uma rotina mais leve e cheia de cuidados.Nenhum produto do Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.",
@@ -45096,7 +45108,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/q3rhbhg1bb.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:46:06.407Z"
+   "atualizadoEm": "2026-12-31T19:17:34.052Z"
   },
   "2142364": {
    "descricao": "O Presente Contém: Body Splash Kaiak Urbe 100ml e Perfume Kaiak Urbe 100ml.",
@@ -45915,7 +45927,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/iv57axy8lv.jpg"
    ],
-   "atualizadoEm": "2026-07-23T15:33:25.481Z"
+   "atualizadoEm": "2026-12-31T14:43:01.442Z"
   },
   "2237434": {
    "descricao": "ANEL SKINNY GEOMETRICOS COM 1 CRISTAL OC\nOBS: IAMGEM ILUSTRATIVA",
@@ -48113,7 +48125,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/mu9prnvvul.jpg"
    ],
-   "atualizadoEm": "2026-09-01T16:02:49.862Z"
+   "atualizadoEm": "2026-12-31T13:52:16.016Z"
   },
   "2570121": {
    "descricao": "Óleo Glorioso Hidratante Desodorante Corporal Nativa Spa Ameixa Intensa 200ml\nO Óleo Glorioso Hidratante Desodorante Corporal Nativa Spa Ameixa Intensa traz a nova fragrância, mais intensa e mais absoluta: agora com o dobro de ameixa mais amada do Brasil para o ápice da perfumação*.\n\nConheça todos benefícios do Óleo Corporal Ameixa:\n\n-Pele perfumada, com hidratação imediata,\n\n-Com Óleo De Amêndoas e Óleo de Quinoa**, que estimula a produção de colágeno natural em até 77%*\n\n-Mantém a pele hidratada e nutrida mesmo após o banho,\n\n-Pele mais firme,\n\n-Melhora o ressecamento até das áreas mais ásperas,\n\n-Perfumação intensa,\n\n-Forma barreira protetora na pele,\n\n-Fórmula amiga das água*com matérias-primas biodegradáveis, que se acumula menos nos tecidos dos animais aquáticos e é menos tóxica à fauna aquática;\n\nA fragrância Ameixa se apresenta com maior intensidade desde as notas de saída, com o dobro da concentração das ameixas mais nobres, aliadas com fundo rico em madeiras cremosas. Uma fragrância que fica, com cheiro marcante, para a mulher que não passa despercebida e deixa a sua marca.",
@@ -48750,7 +48762,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/5a7wdnind1.jpg"
    ],
-   "atualizadoEm": "2026-09-10T14:37:01.778Z"
+   "atualizadoEm": "2026-12-31T13:51:36.905Z"
   },
   "2663597": {
    "descricao": "EEsfoliante 200ml e Hidratante 200ml. Macadâmia Natura",
@@ -49506,7 +49518,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/2udu75s22g.jpg"
    ],
-   "atualizadoEm": "2026-11-09T19:55:10.938Z"
+   "atualizadoEm": "2026-12-31T18:38:31.230Z"
   },
   "2779963": {
    "descricao": "Balm labial com cor suave e dermatologicamente e pediatricamente testado, para crianças a partir de 3 anos .",
@@ -51333,14 +51345,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/okq4x13ch9.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:56:14.619Z"
+   "atualizadoEm": "2026-12-31T17:44:36.446Z"
   },
   "3038151": {
    "descricao": "Creme Acetinado Hidratante Desodorante Corporal Lily L’Or Elixir 200g\nA sofisticação de um Elixir traduzida em um creme acetinado corporal.\n\nLily acredita que quando a mulher é protagonista da própria vida, ela se torna a sua melhor versão. O Creme Acetinado Lily L’Or Elixir possui a mesma fragrância do Eau De ParfumLily L’Or Elixir, que combina a luminosidade dos lírios e a cremosidade da Baunilha De Madagascar, em uma criação sofisticada e marcante.\n\nEste creme acetinado Lily  é ideal para o uso combinado com o eau de parfum feminino, intensificando a perfumação e prolongando a perfumação na pele.\n\nConfira os benefícios:\n\n- Mesma fragrância do Elixir de Lily - Intensa, marcante e que deixa rastro,\n\n- Prolonga a perfumação quando usado com o EDP,\n\n- 48 horas de Hidratação,\n\n- Textura cremosa e toque acetinado.\n\nUma exclusividade para o seu dia a dia, um ritual premium com o toque acetinado Lily e fragrância que deixa rastro na pele.",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/qc7cw2e787.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:45:06.511Z"
+   "atualizadoEm": "2026-12-31T17:27:23.512Z"
   },
   "3038257": {
    "descricao": "Lily L’Or Elixir Eau De Parfum 75ml\nChegou o Lily L’or elixir, o primeiro elixir de O Boticário. A alta perfumaria de Lily na máxima intensidade.\n\nLily L’Or Elixir Eau De Parfum é a expressão máxima da excelência olfativa. O brilho dos Lírios iluminados sob o sol se funde à força da Vanilla de Madagascar – cultivada no terroir mais precioso do mundo – revelando uma fragrância elegante e de intensidade exclusiva.\n\nO processo de co-enfleurage, que há 20 anos assina o DNA dessa fragrância feminina floral, traz pela primeira vez a fusão do Óleo Essencial Do Lírio com a nobreza olfativa do Lírio Dourado por meio de uma extração artesanal e exclusiva, que eleva ao ápice da sofisticação o bouquet floral branco, para ocasiões especiais.\n\nO que é Elixir?\n\nVersão concentrada do DNA Lily, Com 2x mais óleos essenciais*, entrega a maior concentração olfativa da história de Lily EDP e garante até 12 horas de fixação**.É uma co-criação artística com alto investimento em matérias primas feita pela mão de ícones da perfumaria .\n\nPara os renomados perfumistas Yves Cassar, Anne Flipo e Tanguy Guesnet, recriar a fragrância Lily em celebração aos seus 20 anos foi mais do que um desafio, foi uma honra poder revisitar um ícone da perfumaria e sua assinatura. O processo de criação despertou a emoção de revelar sua luz sob um novo olhar.\n\nO frasco exclusivo foi desenhado e produzido na França, berço da perfumaria mundial. Um eau de parfum feminino para exaltar mulheres com intensidade e personalidade únicas.",
@@ -51348,7 +51360,7 @@
     "https://revendi.s3.amazonaws.com/catalog/7/94479.jpg?v=87dd93ce5ef6",
     "https://s3.us-east-1.amazonaws.com/revendi/products/mtb7mzl3p5.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:55:19.543Z"
+   "atualizadoEm": "2026-12-31T17:42:49.526Z"
   },
   "3038334": {
    "descricao": "Batom e embalagem inspirados na tendência do color blocking. Tom rosa moderno e vibrante direto das passarelas para sua make.",
@@ -51710,7 +51722,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/q5et1mh6yn.jpg"
    ],
-   "atualizadoEm": "2026-12-02T19:34:26.611Z"
+   "atualizadoEm": "2026-12-31T18:34:56.351Z"
   },
   "3153142": {
    "descricao": "Com nova embalagem, o Body Splash Cuide-se Bem Pessegura traz uma fragrância aveludada que prolonga o cheirinho pós-banho.",
@@ -53106,7 +53118,7 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/prpew30d8j.jpg"
    ],
-   "atualizadoEm": "2026-12-02T20:43:53.913Z"
+   "atualizadoEm": "2026-12-31T19:01:17.555Z"
   },
   "3393559": {
    "descricao": "Para ser utilizado antes ou depois da química, esse shampoo prepara os fios, entregando limpeza sem ressecar.",
@@ -53337,14 +53349,14 @@
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/3dwtsx7lv1.jpg"
    ],
-   "atualizadoEm": "2026-12-16T00:17:27.218Z"
+   "atualizadoEm": "2026-12-31T19:03:37.393Z"
   },
   "3456164": {
    "descricao": "A expressão máxima da excelência olfativa de Lily em um ritual de nutrição para os seus cabelos. Com a fragrância de Lily, o Óleo Elixir Acetinado Capilar Lily nutre os fios, garante brilho acetinado, blindagem contra o frizz por 150h e proteção térmica até 250°C.Confira todos os benefícios do óleo capilar Lily :-Para todos os tipos de cabelo,-150h de controle do frizz,-Brilho e perfumação prolongada,-Óleo de Lírio Dourado e Blend de Óleos Preciosos.A fusão do Óleo de Lírio Dourado com um blend de óleos preciosos garante 100% mais luminosidade nos fios¹. Uma experiência sensorial que nutre profundamente, deixando os cabelos com o toque aveludado e a fragrância intensa e duradoura de Lily.Um ritual sofisticado para os cuidados capilares.Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.1. Resultados obtidos através do uso combinado dos produtos (Lily Shampoo/Champô NutriçãoIluminadora+ Lily L’Or Máscara Condicionante Nutrição Iluminadora + Lily Óleo Elixir Acetinado Capilar) em comparação a shampoo/champô sem agentes condicionantes.PERGUNTAS FREQUENTESComo usar o ritual capilar Lily para garantir 100% mais luminosidade e 72h de nutrição?Para alcançar 100% mais luminosidade e até 72 horas de nutrição, siga o ritual completo de três etapas: aplique o Shampoo Nutrição Iluminadora nos cabelos molhados massageando suavemente até formar espuma cremosa e enxágue; passe a Máscara Condicionante Nutrição Iluminadora no comprimento e pontas deixando agir pelo tempo indicado; e finalize com algumas gotas do Óleo Elixir Acetinado Capilar Lily nos fios úmidos ou secos para proteção térmica e brilho radiante.A fragrância é muito doce ou enjoativa?Não. Lily L’Or equilibra a doçura sofisticada da Vanilla de Madagascar com a luminosidade límpida do bouquet floral branco de lírios. O resultado é um dulçor acolhedor, sofisticado e maduro, sem notas pesadas ou excessivamente açucaradas.O Óleo Elixir Acetinado Capilar Lily pesa nos fios ou deixa",
    "fotos": [
     "https://s3.us-east-1.amazonaws.com/revendi/products/774axnseal.jpg"
    ],
-   "atualizadoEm": "2026-12-13T16:17:00.949Z"
+   "atualizadoEm": "2026-12-31T17:22:24.845Z"
   },
   "3456261": {
    "descricao": "Men leva o cuidado sem enrolação para outros momentos da rotina do homem. O Shampoo E Condicionador Anticaspa 2 em 1 Men tem fórmula de alto desempenho e fragrância refrescante, com fórmula multifuncional.  Conheça os benefícios do Shampoo e Condicionador Anticaspa:-Elimina as caspas visíveis¹ -Controla a oleosidade sem ressecar os fios, -Ajuda a acalmar o couro cabeludo¹-Entrega fragrância fresca Fougére Aromático- 2 em 1: limpa e condiciona.Completo, descomplicado e prático. Ideal para o homem autêntico que não abre mão do autocuidado nas atividades físicas.SOBRE MEN CABELOSO Boticário Men entrega soluções multifuncionais, completas e práticas para o cuidado capilar diário do homem, trazendo a combinação ideal entre performance e fragrância refrescante..Nenhum produto O Boticário é testado em animais, ou seja, este item possui selo Cruelty Free.1 Resultados obtidos através de teste de eficácia percebida após 21 dias de uso do produto.",
@@ -54073,6 +54085,13 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/d46e7vbwbn.jpg"
    ],
    "atualizadoEm": "2026-12-31T01:02:18.121Z"
+  },
+  "3632551": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/ewwr9w2f3m.jpg"
+   ],
+   "atualizadoEm": "2026-12-31T14:53:18.702Z"
   }
  }
 }

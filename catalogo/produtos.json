@@ -1,6 +1,6 @@
 {
  "origem": "https://espacodaviviconde.estoqueproprio.com.br",
- "sincronizadoEm": "2026-12-30T21:47:06.649Z",
+ "sincronizadoEm": "2026-12-31T02:06:48.297Z",
  "categorias": [
   {
    "id": 61053,
@@ -142,6 +142,18 @@
   }
  ],
  "produtos": [
+  {
+   "id": 3630263,
+   "nome": "Presente Kaiak Extremo",
+   "sku": "456879",
+   "preco": 80,
+   "precoOriginal": 101.9,
+   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/d46e7vbwbn.jpg",
+   "categoriaId": 60060,
+   "marcaId": 1,
+   "estoque": 1,
+   "kit": true
+  },
   {
    "id": 3625475,
    "nome": "Presente natura una infinito",
@@ -583,7 +595,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/x0sb8amix9.jpg",
    "categoriaId": 60061,
    "marcaId": 1,
-   "estoque": 3,
+   "estoque": 2,
    "kit": false
   },
   {
@@ -907,7 +919,7 @@
    "foto": "https://revendi.s3.amazonaws.com/catalog/5/96599.jpg?v=93589507c71b",
    "categoriaId": 60063,
    "marcaId": 5,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -967,7 +979,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/6daubm1wq4.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -1375,7 +1387,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/zbbxz6kt2k.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -1387,7 +1399,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/l6n2hscvcc.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 4,
+   "estoque": 3,
    "kit": false
   },
   {
@@ -1543,7 +1555,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/b393cba155.jpg",
    "categoriaId": 60053,
    "marcaId": 7,
-   "estoque": 9,
+   "estoque": 8,
    "kit": false
   },
   {
@@ -3283,7 +3295,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/okq4x13ch9.jpg",
    "categoriaId": 60061,
    "marcaId": 7,
-   "estoque": 1,
+   "estoque": 0,
    "kit": false
   },
   {
@@ -3391,7 +3403,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/fpm6jq2j1w.jpg",
    "categoriaId": 60056,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -15503,18 +15515,6 @@
    "kit": false
   },
   {
-   "id": 1465122,
-   "nome": "Acqua Gel Desodorante Hidratante Pós-sol Perfumado Kaiak FEM",
-   "sku": "194824",
-   "preco": 35,
-   "precoOriginal": 43.8,
-   "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/ery75ivrcd.jpg",
-   "categoriaId": 60056,
-   "marcaId": 1,
-   "estoque": 0,
-   "kit": false
-  },
-  {
    "id": 1467337,
    "nome": "Natura Hidratante Para As Mãos Biografia Feminino 40g",
    "sku": "32054",
@@ -22147,7 +22147,7 @@
    "foto": "https://s3.us-east-1.amazonaws.com/revendi/products/eihg84pne.jpg",
    "categoriaId": 60054,
    "marcaId": 7,
-   "estoque": 5,
+   "estoque": 4,
    "kit": false
   },
   {
@@ -35259,13 +35259,6 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/3srff8oakk.jpg"
    ],
    "atualizadoEm": "2026-04-04T02:32:48.405Z"
-  },
-  "1465122": {
-   "descricao": "A fragrância irresistível de Kaiak em uma fórmula hidratante que refresca a pele. O Creme Desodorante Hidratante Corporal Refrescante para Banho Kaiak feminino possui fórmula cremosa e ingrediente mentolado que hidrata, refresca e perfuma a pele. Sua fragrância cítrica floral é inspirada no irresistível Desodorante Colônia da linha e convida a sentir na pele o frescor vibrante numa tarde de sol.\n\nBenefícios:\n• Hidratação prática e refrescante para o banho.\n• Textura cremosa.\n• Com ingrediente mentolado.\n• Inspirado no Desodorante Colônia Kaiak.\n• Pele naturalmente iluminada.\n• Perfuma o corpo com fragrância cítrica floral.\n• Produto vegano.\n\nConteúdo: 100 ml.\n\nSem garantia",
-   "fotos": [
-    "https://s3.us-east-1.amazonaws.com/revendi/products/ery75ivrcd.jpg"
-   ],
-   "atualizadoEm": "2026-08-18T15:14:14.532Z"
   },
   "1465142": {
    "descricao": "Sensação de frescor e bem-estar para o corpo todo com fragrâncias inspiradas nos maiores sucessos da Perfumaria Natura.\nNão há nada melhor que a sensação de bem-estar e frescor que você sente quando se cuida. O Desodorante Corporal Kaiak Aventura Feminino foi desenvolvido para manter você protegida e perfumada ao longo do dia, com fragrância inspirada em um dos maiores sucessos da perfumaria Natura. Sua fórmula combina tecnologia desodorante que protege contra os odores da transpiração com perfumação que é perfeita para o seu dia a dia. Sensação de frescor e bem-estar para o corpo todo.",
@@ -54073,6 +54066,13 @@
     "https://s3.us-east-1.amazonaws.com/revendi/products/pxb1gqojq9.jpg"
    ],
    "atualizadoEm": "2026-12-30T16:07:12.876Z"
+  },
+  "3630263": {
+   "descricao": "",
+   "fotos": [
+    "https://s3.us-east-1.amazonaws.com/revendi/products/d46e7vbwbn.jpg"
+   ],
+   "atualizadoEm": "2026-12-31T01:02:18.121Z"
   }
  }
 }
